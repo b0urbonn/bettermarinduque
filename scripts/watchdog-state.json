@@ -4,77 +4,77 @@
       "name": "DILG Full Disclosure Policy Portal",
       "hash": "1bfb7d30a54c7fa441b7b07179fb600c34407923cf8aba6ceecb2421752cdb35",
       "httpStatus": 422,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": "HTTP 422"
     },
     "https://www.coa.gov.ph": {
       "name": "Commission on Audit",
       "hash": "6d7ca52cc67f7cddbd08f21fbd924fba12b51640bbe6961a310a746dfa6b61e6",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-09T12:11:05.118Z",
+      "lastError": null
     },
     "https://www.philgeps.gov.ph": {
       "name": "PhilGEPS",
-      "hash": "b204bf1c104c838febc1f8d693c8c310310275888a1b1a973a3ee5a17fdad10d",
+      "hash": "db4d5784455bc0d0558f2127639408358dcb6a65302810bedeaddbea8d069877",
       "httpStatus": 200,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": null
     },
     "https://www.foi.gov.ph": {
       "name": "Freedom of Information",
       "hash": "e57d307b09fe3b74d8dd0f3976031d02b40e72df8e80685c0e33084b335c3fa1",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-09T12:11:05.118Z",
+      "lastError": null
     },
     "https://transparency.dpwh.gov.ph/": {
       "name": "DPWH Infrastructure Projects Portal",
-      "hash": "e750130e1d9254bf0bdb2f4558b1301ce65d77690edfdbe86b590268f7c9f3a1",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
-      "lastError": "HTTP 401"
+      "hash": "6069c9b47fc72540234efec5e37774f6f1a8290e1479c643ea3b90bb61e66503",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-09T12:11:05.118Z",
+      "lastError": null
     },
     "https://sumbongsapangulo.ph": {
       "name": "Sumbong sa Pangulo",
-      "hash": "6e7b9aebe35dfef67df1aefb8ff6c024265c84a808266ec4b874d6358034df9c",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
-      "lastError": "HTTP 401"
+      "hash": "1b67cc1d5924c23417eba61124eb96b0624f406194c0d2777cf10398c2645454",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-09T12:11:05.118Z",
+      "lastError": null
     },
     "https://transparency.bettergov.ph": {
       "name": "BetterGov.ph Transparency",
       "hash": "ba0ca5f6f2f42f59079212355adb8a0984851d3cb41cf1d326b1280f870c1cb3",
       "httpStatus": 200,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": null
     },
     "https://lovethephilippines.com/places/marinduque": {
       "name": "Love the Philippines — Marinduque",
       "hash": "d20303b34eeb357bf95343b4f3706337c5bbde424d8eb47951c2a8f56adf5909",
       "httpStatus": 200,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": null
     },
     "https://marinduque.gov.ph": {
       "name": "Provincial Government of Marinduque",
       "hash": "ff7de6f3ae28b51749765611a15b963993231c24237cb9eb8bb0a1c411b90edf",
       "httpStatus": 200,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": null
     },
     "https://compass.dbm.gov.ph/nta": {
       "name": "DBM COMPASS National Tax Allotment",
-      "hash": "e8b93951af5a645cba5efa45cddd31afef91041d101678f8856c689c461bec04",
+      "hash": "32fed26bd1229fdc253108c4cd5cf2514da9618bd38927674bdad44f79809435",
       "httpStatus": 200,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": null
     },
     "https://budget.bettergov.ph/api/v1/hgab/2027": {
       "name": "BetterGov.ph Budget API (FY 2027)",
       "hash": "011db0724c9a37094c72cc8648e166aca5666e2a30aa7d43d2b9e0f85a55761c",
       "httpStatus": 200,
-      "checkedAt": "2026-12-08T11:29:25.882Z",
+      "checkedAt": "2026-12-09T12:11:05.118Z",
       "lastError": null
     }
   }
