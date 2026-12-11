@@ -4,77 +4,77 @@
       "name": "DILG Full Disclosure Policy Portal",
       "hash": "1bfb7d30a54c7fa441b7b07179fb600c34407923cf8aba6ceecb2421752cdb35",
       "httpStatus": 422,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
+      "checkedAt": "2026-12-11T15:57:10.054Z",
       "lastError": "HTTP 422"
     },
     "https://www.coa.gov.ph": {
       "name": "Commission on Audit",
       "hash": "6d7ca52cc67f7cddbd08f21fbd924fba12b51640bbe6961a310a746dfa6b61e6",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-11T15:57:10.054Z",
+      "lastError": null
     },
     "https://www.philgeps.gov.ph": {
       "name": "PhilGEPS",
-      "hash": "92b45c8d0edd52a3165344a61b54195481e73ad12f0f5a86cdce75e8c5235a7c",
+      "hash": "a20e4002161b6de1c43fd6d1dd354f4ac6564ed72e498092c7bcda1c3701291d",
       "httpStatus": 200,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
+      "checkedAt": "2026-12-11T15:57:10.054Z",
       "lastError": null
     },
     "https://www.foi.gov.ph": {
       "name": "Freedom of Information",
       "hash": "e57d307b09fe3b74d8dd0f3976031d02b40e72df8e80685c0e33084b335c3fa1",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-11T15:57:10.054Z",
+      "lastError": null
     },
     "https://transparency.dpwh.gov.ph/": {
       "name": "DPWH Infrastructure Projects Portal",
-      "hash": "6069c9b47fc72540234efec5e37774f6f1a8290e1479c643ea3b90bb61e66503",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
-      "lastError": "HTTP 401"
+      "hash": "27875081efc19bc57987da5c9876490f80146c55f308460bb415f7d71f870f59",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-11T15:57:10.054Z",
+      "lastError": null
     },
     "https://sumbongsapangulo.ph": {
       "name": "Sumbong sa Pangulo",
-      "hash": "1b67cc1d5924c23417eba61124eb96b0624f406194c0d2777cf10398c2645454",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
-      "lastError": "HTTP 401"
+      "hash": "6e7b9aebe35dfef67df1aefb8ff6c024265c84a808266ec4b874d6358034df9c",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-11T15:57:10.054Z",
+      "lastError": null
     },
     "https://transparency.bettergov.ph": {
       "name": "BetterGov.ph Transparency",
       "hash": "ba0ca5f6f2f42f59079212355adb8a0984851d3cb41cf1d326b1280f870c1cb3",
       "httpStatus": 200,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
+      "checkedAt": "2026-12-11T15:57:10.054Z",
       "lastError": null
     },
     "https://lovethephilippines.com/places/marinduque": {
       "name": "Love the Philippines — Marinduque",
-      "hash": "0a0bac202fbf29c0623ae32e4b5b8d79076854365ed76b3dd876e7eb8bdd7acd",
+      "hash": "ff8b3346b031f010a2fb701619e5bce807950bce593012057cff5c2bfd0bd947",
       "httpStatus": 200,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
+      "checkedAt": "2026-12-11T15:57:10.054Z",
       "lastError": null
     },
     "https://marinduque.gov.ph": {
       "name": "Provincial Government of Marinduque",
       "hash": "ff7de6f3ae28b51749765611a15b963993231c24237cb9eb8bb0a1c411b90edf",
-      "httpStatus": 200,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
-      "lastError": null
+      "httpStatus": 422,
+      "checkedAt": "2026-12-11T15:57:10.054Z",
+      "lastError": "HTTP 422"
     },
     "https://compass.dbm.gov.ph/nta": {
       "name": "DBM COMPASS National Tax Allotment",
-      "hash": "db22cd982cb78d35924cefc7756ba5607d5681eec940e013a532118e2b9f5a69",
+      "hash": "a021d42d3ccd9873f42b4f54b914e62eb6a44e8b1a35cd7c7eaf78cbf3d99dd3",
       "httpStatus": 200,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
+      "checkedAt": "2026-12-11T15:57:10.054Z",
       "lastError": null
     },
     "https://budget.bettergov.ph/api/v1/hgab/2027": {
       "name": "BetterGov.ph Budget API (FY 2027)",
       "hash": "011db0724c9a37094c72cc8648e166aca5666e2a30aa7d43d2b9e0f85a55761c",
       "httpStatus": 200,
-      "checkedAt": "2026-12-10T14:56:19.272Z",
+      "checkedAt": "2026-12-11T15:57:10.054Z",
       "lastError": null
     }
   }
