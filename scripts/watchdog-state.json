@@ -4,77 +4,77 @@
       "name": "DILG Full Disclosure Policy Portal",
       "hash": "1bfb7d30a54c7fa441b7b07179fb600c34407923cf8aba6ceecb2421752cdb35",
       "httpStatus": 422,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": "HTTP 422"
     },
     "https://www.coa.gov.ph": {
       "name": "Commission on Audit",
       "hash": "6d7ca52cc67f7cddbd08f21fbd924fba12b51640bbe6961a310a746dfa6b61e6",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://www.philgeps.gov.ph": {
       "name": "PhilGEPS",
-      "hash": "c7e743cf222f5cde6365cb01dba875d9b7a42e1993eb51c392da6190a5a533cf",
+      "hash": "d3eb8c8d5dcc4e7191b263417184ddbdadb5e50301eece78caa3fabd60f05baa",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://www.foi.gov.ph": {
       "name": "Freedom of Information",
       "hash": "e57d307b09fe3b74d8dd0f3976031d02b40e72df8e80685c0e33084b335c3fa1",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://transparency.dpwh.gov.ph/": {
       "name": "DPWH Infrastructure Projects Portal",
       "hash": "6069c9b47fc72540234efec5e37774f6f1a8290e1479c643ea3b90bb61e66503",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://sumbongsapangulo.ph": {
       "name": "Sumbong sa Pangulo",
       "hash": "6e7b9aebe35dfef67df1aefb8ff6c024265c84a808266ec4b874d6358034df9c",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://transparency.bettergov.ph": {
       "name": "BetterGov.ph Transparency",
       "hash": "ba0ca5f6f2f42f59079212355adb8a0984851d3cb41cf1d326b1280f870c1cb3",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://lovethephilippines.com/places/marinduque": {
       "name": "Love the Philippines — Marinduque",
-      "hash": "d20303b34eeb357bf95343b4f3706337c5bbde424d8eb47951c2a8f56adf5909",
+      "hash": "0a0bac202fbf29c0623ae32e4b5b8d79076854365ed76b3dd876e7eb8bdd7acd",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://marinduque.gov.ph": {
       "name": "Provincial Government of Marinduque",
       "hash": "ff7de6f3ae28b51749765611a15b963993231c24237cb9eb8bb0a1c411b90edf",
-      "httpStatus": 422,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
-      "lastError": "HTTP 422"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-13T13:59:29.512Z",
+      "lastError": null
     },
     "https://compass.dbm.gov.ph/nta": {
       "name": "DBM COMPASS National Tax Allotment",
-      "hash": "8d926d15ab425d200378865a27b88870359eb98ab39a19ecf767af255110f25a",
+      "hash": "52714e804f05257d0c315be6591f145e9e49b1eb4c8fc5986af40241856cacd9",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     },
     "https://budget.bettergov.ph/api/v1/hgab/2027": {
       "name": "BetterGov.ph Budget API (FY 2027)",
       "hash": "011db0724c9a37094c72cc8648e166aca5666e2a30aa7d43d2b9e0f85a55761c",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T15:12:57.895Z",
+      "checkedAt": "2026-12-13T13:59:29.512Z",
       "lastError": null
     }
   }
