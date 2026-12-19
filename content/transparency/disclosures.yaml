@@ -45,20 +45,24 @@
         title: FY 2026 General Appropriations Act, Volume I-C, p. 167 (PDF)
         publisher: Department of Budget and Management
         url: https://www.dbm.gov.ph/wp-content/uploads/GAA/GAA2026/DBM-OFFICIAL-GAZETTE-FY-2026_VOLUME-1-C.pdf
-    - title: Marinduque Circumferential Road proposal
-      period: FY 2027 House budget bill
+    - title: Marinduque Circumferential Road K0032 section
+      period: FY 2027 bicameral conference
       description: >-
         BetterGov.ph identifies this DPWH line item for the section from
-        K0032+423 to K0032+873 in House Bill 10858. It runs through the
-        DPWH Central Office and appears in the House bill only — not in
-        the NEP proposal — making it an insertion candidate.
+        K0032+423 to K0032+873. It is absent from the NEP and appears in the
+        House bill only — an insertion candidate — and the bicameral amount
+        still carries the House figure while the conference work is reconciled.
       figures:
-        - label: Proposed amount in the House bill
+        - label: Bicam amount as published (pending reconciliation)
           amount: 70000000
       source:
-        title: 'House bill item: K0032+423–K0032+873'
+        title: DPWH lines in the FY 2027 bicameral conference
         publisher: BetterGov.ph Budget
-        url: https://budget.bettergov.ph/hgab/2027/dpwh/p/house-reading%3A1494
+        url: https://budget.bettergov.ph/bicam/2027/d/department-of-public-works-and-highways
+      relatedSources:
+        - title: 'House bill item: K0032+423–K0032+873'
+          publisher: BetterGov.ph Budget
+          url: https://budget.bettergov.ph/hgab/2027/dpwh/p/house-reading%3A1494
     - title: Marcopper settlement initial payment
       period: October 2026
       description: >-
@@ -91,9 +95,9 @@
   name: National budget for Marinduque
   description: >-
     Every FY 2027 national budget line found for Marinduque — by municipality,
-    NEP against the House bill — loaded live from the BetterGov.ph Budget API,
-    plus the district office's yearly appropriations and selected enacted
-    items naming the province.
+    NEP, House bill, Senate and bicameral amounts — loaded live from the
+    BetterGov.ph Budget API, plus the district office's yearly appropriations
+    and selected enacted items naming the province.
   icon: Landmark
   level: national
   records: []
@@ -104,6 +108,9 @@
     - name: BetterGov.ph GAA Explorer
       description: Search enacted national budget line items.
       url: https://budget.bettergov.ph/gaa
+    - name: BetterGov.ph FY 2027 bicameral conference
+      description: Department-by-department conference amounts as they stand.
+      url: https://budget.bettergov.ph/bicam/2027
     - name: Marinduque district card
       description: DPWH district totals and the FY 2027 budget comparison.
       url: https://budget.bettergov.ph/hgab/2027/districts/leg%3Amarinduque%3Alone

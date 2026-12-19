@@ -6,13 +6,15 @@
  * project is here either because the documents list it under the Marinduque
  * DEO or because its title names the province or one of its towns. Rules kept
  * from the API: amounts are pesos as published (null means "no such line",
- * never zero); the NEP and the House bill are two versions of one budget —
- * compared, never added; "only" statuses are candidates, not confirmed
- * changes. A town is read from the title text: matched, not surveyed.
+ * never zero); the NEP, House bill, Senate and bicam are versions of one
+ * budget — compared, never added; "only" statuses are candidates, not
+ * confirmed changes. A town is read from the title text: matched, not surveyed.
  */
 import { municipalities } from '../data/municipalities';
 
 const ROOT = 'https://budget.bettergov.ph/api/v1/hgab/2027';
+const BICAM = 'https://budget.bettergov.ph/api/v1/bicam/2027';
+export const BICAM_URL = 'https://budget.bettergov.ph/bicam/2027';
 export const DISTRICT_URL =
   'https://budget.bettergov.ph/hgab/2027/districts/leg%3Amarinduque%3Alone';
 /** The dedicated budget portal (transparency-portal fork). Set VITE_PORTAL_URL
@@ -75,6 +77,36 @@ interface ApiRow {
   url: string;
 }
 
+interface BicamAnnex {
+  key: string;
+  department_id: string;
+}
+
+interface BicamRow {
+  id: string;
+  kind: string;
+  senate_php: number | null;
+  bicam_php: number | null;
+  status: string | null;
+  approved: boolean | null;
+}
+
+interface BicamEnvelope<T> {
+  meta: {
+    notice: string;
+    amounts_built_at: string;
+    last_decision_at: string | null;
+  };
+  data: T;
+  next_cursor?: string | null;
+}
+
+export interface BicamInfo {
+  notice: string;
+  amountsBuiltAt: string;
+  lastDecisionAt: string | null;
+}
+
 export interface BudgetProject {
   key: string;
   id: string;
@@ -89,9 +121,17 @@ export interface BudgetProject {
   nep: number | null;
   house: number | null;
   change: number | null;
+  senate: number | null;
+  bicam: number | null;
+  bicamStatus: string | null;
   /** Towns the title names (matched, not surveyed). */
   towns: string[];
   url: string;
+}
+
+export interface BudgetData {
+  projects: BudgetProject[];
+  bicam: BicamInfo | null;
 }
 
 interface OfficeYear {
@@ -116,9 +156,10 @@ interface Envelope<T> {
 
 async function get<T>(
   path: string,
-  params: Record<string, string> = {}
+  params: Record<string, string> = {},
+  root: string = ROOT
 ): Promise<T> {
-  const url = new URL(ROOT + path);
+  const url = new URL(root + path);
   for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
   const res = await fetch(url, { headers: { accept: 'application/json' } });
   if (!res.ok) throw new Error(`Budget API ${res.status} ${res.statusText}`);
@@ -165,8 +206,59 @@ async function allRows(dataset: DatasetKey, params: Record<string, string>) {
   return first.data.rows;
 }
 
+/** FY 2027 bicam rows for the same queries, attached by project id. */
+async function attachBicam(
+  jobs: { dataset: DatasetKey; q: string }[],
+  byKey: Map<string, BudgetProject>
+): Promise<BicamInfo> {
+  const overview = await get<BicamEnvelope<{ annexes: BicamAnnex[] }>>(
+    '',
+    {},
+    BICAM
+  );
+  const department = new Map(
+    overview.data.annexes.map(a => [a.key, a.department_id])
+  );
+  const queries = jobs.flatMap(job => {
+    const dept = department.get(job.dataset);
+    return dept && job.q ? [{ ...job, department: dept }] : [];
+  });
+
+  await Promise.all(
+    queries.map(async job => {
+      let cursor: string | undefined;
+      do {
+        const page = await get<BicamEnvelope<{ rows: BicamRow[] }>>(
+          `/departments/${encodeURIComponent(job.department)}`,
+          {
+            q: job.q,
+            limit: '1000',
+            ...(cursor ? { cursor } : {}),
+          },
+          BICAM
+        );
+        for (const row of page.data.rows) {
+          if (row.kind !== 'project') continue;
+          const project = byKey.get(row.id);
+          if (!project) continue;
+          project.senate = row.senate_php;
+          project.bicam = row.bicam_php;
+          project.bicamStatus = row.status;
+        }
+        cursor = page.next_cursor ?? undefined;
+      } while (cursor);
+    })
+  );
+
+  return {
+    notice: overview.meta.notice,
+    amountsBuiltAt: overview.meta.amounts_built_at,
+    lastDecisionAt: overview.meta.last_decision_at,
+  };
+}
+
 /** Every FY 2027 line in scope, deduplicated, exclusions removed, house-first. */
-export async function loadProjects(): Promise<BudgetProject[]> {
+export async function loadProjects(): Promise<BudgetData> {
   const jobs: [DatasetKey, Record<string, string>, boolean][] = [
     ['dpwh', { office: OFFICE }, false],
     ...PLACES.flatMap(place =>
@@ -180,10 +272,18 @@ export async function loadProjects(): Promise<BudgetProject[]> {
   const results = await Promise.all(jobs.map(([d, p]) => allRows(d, p)));
 
   const byKey = new Map<string, BudgetProject>();
-  jobs.forEach(([, , byName], i) => {
-    for (const r of results[i]) {
-      // Region rule, applied here: keep MIMAROPA rows and rows with no region.
-      if (byName && r.region_key != null && r.region_key !== REGION) continue;
+  const bicamJobs: { dataset: DatasetKey; q: string }[] = [];
+  jobs.forEach(([dataset, params, byName], i) => {
+    const rows = results[i].filter(
+      r => !(byName && r.region_key != null && r.region_key !== REGION)
+    );
+    if (rows.length) {
+      bicamJobs.push({
+        dataset,
+        q: params.office ?? params.q ?? '',
+      });
+    }
+    for (const r of rows) {
       const key = `${r.dataset}:${r.id}`;
       if (!byKey.has(key)) {
         byKey.set(key, {
@@ -200,6 +300,9 @@ export async function loadProjects(): Promise<BudgetProject[]> {
           nep: r.nep_php,
           house: r.house_php,
           change: r.delta_php,
+          senate: null,
+          bicam: null,
+          bicamStatus: null,
           towns: townsOf(r.title),
           url: r.url,
         });
@@ -207,12 +310,15 @@ export async function loadProjects(): Promise<BudgetProject[]> {
     }
   });
 
-  return [...byKey.values()]
+  const bicam = await attachBicam(bicamJobs, byKey).catch(() => null);
+
+  const projects = [...byKey.values()]
     .filter(p => !EXCLUDED[p.key])
     .sort(
       (a, b) =>
         (b.house ?? -1) - (a.house ?? -1) || (b.nep ?? -1) - (a.nep ?? -1)
     );
+  return { projects, bicam };
 }
 
 /** The district card: representative and the DEO's per-year appropriations. */
