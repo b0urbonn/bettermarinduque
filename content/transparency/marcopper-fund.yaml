@@ -79,12 +79,11 @@ claims:
       the Court of Appeals ordered Land Bank to enforce the garnishment, while
       on December 14 the Supreme Court issued a TRO barring Land Bank from
       disbursing settlement funds to SEDALAW pending further orders.
-    sources: [
-      tribune-2026-10-16-sc,
-      tribune-2026-10-23-payout,
-      manilatimes-2026-12-14-garnishment,
-      tribune-2026-12-16-sc-tro,
-    ]
+    sources:
+      - tribune-2026-10-16-sc
+      - tribune-2026-10-23-payout
+      - manilatimes-2026-12-14-garnishment
+      - tribune-2026-12-16-sc-tro
 
 # Money going out. Add entries only from official documents (SP resolutions,
 # appropriation ordinances, trust fund reports, COA reports).
