@@ -2,12 +2,13 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import { nationalBudget } from '../../data/transparency';
 import {
+  BICAM_URL,
   DISTRICT_URL,
   PORTAL_URL,
   TOWNS,
   loadDistrict,
   loadProjects,
-  type BudgetProject,
+  type BudgetData,
   type DistrictInfo,
 } from '../../lib/budgetApi';
 import { formatMoney } from '../../lib/transparencyFormat';
@@ -34,7 +35,7 @@ type LoadState =
   | { status: 'error'; message: string }
   | {
       status: 'ready';
-      projects: BudgetProject[];
+      data: BudgetData;
       district: DistrictInfo | null;
     };
 
@@ -64,8 +65,8 @@ export default function NationalBudgetView() {
   useEffect(() => {
     let live = true;
     Promise.all([loadProjects(), loadDistrict().catch(() => null)]).then(
-      ([projects, district]) =>
-        live && setState({ status: 'ready', projects, district }),
+      ([data, district]) =>
+        live && setState({ status: 'ready', data, district }),
       (error: unknown) =>
         live &&
         setState({
@@ -106,44 +107,48 @@ export default function NationalBudgetView() {
         </Section>
       )}
       {state.status === 'ready' && (
-        <LiveView projects={state.projects} district={state.district} />
+        <LiveView live={state.data} district={state.district} />
       )}
     </>
   );
 }
 
 function LiveView({
-  projects,
+  live,
   district,
 }: {
-  projects: BudgetProject[];
+  live: BudgetData;
   district: DistrictInfo | null;
 }) {
+  const projects = live.projects;
   const sums = useMemo(() => {
     let nep = 0;
     let house = 0;
+    let bicam = 0;
     for (const p of projects) {
       nep += p.nep ?? 0;
       house += p.house ?? 0;
+      bicam += p.bicam ?? 0;
     }
-    return { nep, house };
+    return { nep, house, bicam };
   }, [projects]);
 
   const munCells = useMemo(() => {
-    const cells = new Map<string, { rows: number; house: number }>(
-      TOWNS.map(t => [t, { rows: 0, house: 0 }])
+    const cells = new Map<string, { rows: number; amount: number }>(
+      TOWNS.map(t => [t, { rows: 0, amount: 0 }])
     );
-    const untagged = { rows: 0, house: 0 };
+    const untagged = { rows: 0, amount: 0 };
     for (const p of projects) {
+      const amount = p.bicam ?? p.house ?? 0;
       if (!p.towns.length) {
         untagged.rows++;
-        untagged.house += p.house ?? 0;
+        untagged.amount += amount;
       }
       for (const t of p.towns) {
         const c = cells.get(t);
         if (c) {
           c.rows++;
-          c.house += p.house ?? 0;
+          c.amount += amount;
         }
       }
     }
@@ -189,9 +194,12 @@ function LiveView({
             <ExternalLink className="mb-0.5 ml-1 inline h-3.5 w-3.5" />
           </a>{' '}
           — an independent, unofficial reading of published national budget
-          documents. Appropriations (money authorized), not spending.
+          documents. FY 2027 now runs from the NEP through the House bill, the
+          Senate and the bicameral conference; all are versions of one budget,
+          compared and never added. Appropriations (money authorized), not
+          spending.
         </p>
-        <dl className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <dl className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
           <Stat
             label="FY 2027 lines found for Marinduque"
             value={String(projects.length)}
@@ -206,6 +214,15 @@ function LiveView({
             label="House bill — these lines"
             value={formatMoney(sums.house, 'PHP', false)}
             sub="Compared with the NEP, never added"
+          />
+          <Stat
+            label="Bicam conference — these lines"
+            value={live.bicam ? formatMoney(sums.bicam, 'PHP', false) : '—'}
+            sub={
+              live.bicam
+                ? 'Work in progress, not law'
+                : 'Figures unavailable; NEP and House unaffected'
+            }
           />
         </dl>
         {district && (
@@ -238,8 +255,9 @@ function LiveView({
         <Heading level={2}>By municipality</Heading>
         <p className="mb-4 max-w-3xl text-sm text-gray-700">
           The documents record no municipality; a project is counted under a
-          town when its title names it. Each count opens the town&rsquo;s
-          project list in the budget portal.
+          town when its title names it. Amounts are the bicam conference figure
+          where it has the line, otherwise the House bill. Each count opens the
+          town&rsquo;s project list in the budget portal.
         </p>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
           {TOWNS.map(t => {
@@ -269,7 +287,7 @@ function LiveView({
                   {c.rows}
                 </span>
                 <span className="mt-0.5 block text-xs tabular-nums text-gray-600">
-                  {c.rows ? formatMoney(c.house, 'PHP') : '—'}
+                  {c.rows ? formatMoney(c.amount, 'PHP') : '—'}
                 </span>
               </a>
             );
@@ -293,7 +311,7 @@ function LiveView({
                 {munCells.untagged.rows}
               </span>
               <span className="mt-0.5 block text-xs tabular-nums text-gray-600">
-                {formatMoney(munCells.untagged.house, 'PHP')}
+                {formatMoney(munCells.untagged.amount, 'PHP')}
               </span>
             </a>
           )}
@@ -305,9 +323,10 @@ function LiveView({
               Marinduque budget portal
             </p>
             <p className="mt-0.5 text-sm text-gray-700">
-              Every FY 2027 line with search, filters and CSV downloads; the
-              enacted 2020–2026 budgets; and the source document for each figure
-              — the full portal, on its own site.
+              Every FY 2027 line with NEP, House, Senate and bicam amounts,
+              search, filters and CSV downloads; the enacted 2020–2026 budgets;
+              and the source document for each figure — the full portal, on its
+              own site.
             </p>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-primary-800">
@@ -483,12 +502,15 @@ function LiveView({
         <ul className="mb-4 max-w-3xl list-disc space-y-1 pl-5 text-sm text-gray-700">
           <li>
             FY 2027 figures load live from the BetterGov.ph Budget API on every
-            visit; they are proposals (NEP / House Bill 10858), not yet law.
-            Enacted figures come from DBM&rsquo;s published GAA volumes.
+            visit; they run from the NEP and House Bill 10858 through the
+            Senate&rsquo;s version and the bicameral conference, and are not yet
+            law. Enacted figures come from DBM&rsquo;s published GAA volumes.
           </li>
           <li>
-            The NEP and House bill are two versions of one budget — compare
-            them, never add them.
+            The NEP, House bill, Senate and bicam amounts are versions of one
+            budget — compare them, never add them. A bicam amount is the
+            conference&rsquo;s work in progress until the committee report is
+            out and both chambers ratify it.
           </li>
           <li>
             The API places DPWH money by office and finds other lines by name.
@@ -530,6 +552,18 @@ function LiveView({
           </li>
           <li>
             <a
+              href={BICAM_URL}
+              className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
+            >
+              BetterGov.ph — FY 2027 bicameral conference
+              <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+            </a>
+            <p className="mt-1 text-gray-700">
+              Department-by-department conference amounts as they stand.
+            </p>
+          </li>
+          <li>
+            <a
               href="https://budget.bettergov.ph/hgab/2027/methodology"
               className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
             >
@@ -537,7 +571,7 @@ function LiveView({
               <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
             </a>
             <p className="mt-1 text-gray-700">
-              How the NEP–House bill comparison was built and how to read it.
+              How the budget-version comparison was built and how to read it.
             </p>
           </li>
         </ul>

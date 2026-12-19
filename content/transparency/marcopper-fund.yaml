@@ -4,7 +4,7 @@
 # Update `lastUpdated` whenever anything changes.
 
 title: Marcopper Settlement Fund
-lastUpdated: '2026-11-20'
+lastUpdated: '2026-12-20'
 currency: USD
 total: 100000000
 
@@ -22,6 +22,9 @@ summary: >-
   over the Marcopper mining disasters. The Court of Appeals approved it on
   October 3, 2025. The money is paid to the provincial treasury over three
   years and must be used for lawful purposes for the benefit of the province.
+  Executive Order No. 37 (November 20, 2026) sets the rehabilitation framework
+  and fiscal controls; in December the Supreme Court barred Land Bank from
+  releasing funds to the former counsel while the fee dispute continues.
 
 summaryTl: >-
   Noong Abril 2025, pumirma ang Pamahalaang Panlalawigan ng Marinduque at ang
@@ -29,10 +32,12 @@ summaryTl: >-
   Inaprubahan ito ng Court of Appeals noong Oktubre 3, 2025. Ayon sa ulat,
   natanggap na ng lalawigan ang unang bayad na humigit-kumulang US$50.71 milyon
   (mga ₱3.2 bilyon) noong Oktubre 16, 2026. Ang natitirang US$50 milyon ay
-  babayaran nang tatlong hulog sa susunod na tatlong taon. Wala pang
-  inilalabas na opisyal na plano o ulat kung paano gagastusin ang pondo, at
-  may kasong nakabinbin sa Korte Suprema tungkol sa 25% na bayad sa dating
-  abogado ng lalawigan.
+  babayaran nang tatlong hulog sa susunod na tatlong taon. Noong Nobyembre 20,
+  2026, nagpalabas si Governor Go ng Executive Order No. 37 na nagtatakda ng
+  scientific rehabilitation framework, pampublikong trust account, at mga
+  komite sa pangangasiwa at procurement. Noong Disyembre, ipinagbabawal ng
+  Supreme Court ang Land Bank na mag-release ng settlement funds kay SEDALAW
+  habang pinagtatalunan ang 25% contingency legal fee.
 
 # Money coming in to the province.
 inflows:
@@ -70,14 +75,49 @@ claims:
       upheld the fee as "reasonable, valid, and binding"; the Province calls it
       excessive and has petitioned the Supreme Court. The Province says about
       ₱800 million in received funds is exposed to a writ of garnishment; it
-      has not been established that any amount was paid.
-    sources: [tribune-2026-10-16-sc, tribune-2026-10-23-payout]
+      has not been established that any amount was paid. On December 9, 2026,
+      the Court of Appeals ordered Land Bank to enforce the garnishment, while
+      on December 14 the Supreme Court issued a TRO barring Land Bank from
+      disbursing settlement funds to SEDALAW pending further orders.
+    sources: [
+      tribune-2026-10-16-sc,
+      tribune-2026-10-23-payout,
+      manilatimes-2026-12-14-garnishment,
+      tribune-2026-12-16-sc-tro,
+    ]
 
 # Money going out. Add entries only from official documents (SP resolutions,
 # appropriation ordinances, trust fund reports, COA reports).
 outflows: []
 
 timeline:
+  - date: '2026-12-16'
+    title: Supreme Court halts release to former counsel
+    description: >-
+      The Supreme Court First Division issues a TRO, in a resolution dated
+      December 14 and released December 15, barring Land Bank from disbursing
+      any settlement funds to SEDALAW while the Province's petition remains
+      pending. The Court also asked the province to preserve and disclose any
+      funds already debited or transferred.
+    sources: [tribune-2026-12-16-sc-tro]
+  - date: '2026-12-14'
+    title: Court of Appeals orders garnishment enforced
+    description: >-
+      In a resolution dated December 9 and made public December 14, the Court
+      of Appeals directs its process server to implement the writ of
+      garnishment for SEDALAW's 25% contingency fee and report back within 48
+      hours. It reiterates that the fee is not public funds and that the legal
+      services agreement was ratified by the Sangguniang Panlalawigan.
+    sources: [manilatimes-2026-12-14-garnishment]
+  - date: '2026-11-20'
+    title: Executive Order 37 sets safeguards
+    description: >-
+      Governor Go signs Executive Order No. 37, Series of 2026, establishing a
+      science-based rehabilitation framework, a designated Marcopper Settlement
+      Public Trust Account, and three committees for technical advice,
+      monitoring and oversight, and procurement. Expenditures require valid SP
+      appropriations and remain subject to COA scrutiny.
+    sources: [tribune-2026-12-17-eo37]
   - date: '2026-11-13'
     title: New Ombudsman complaint against Governor and legal officer
     description: >-
@@ -172,11 +212,11 @@ timeline:
 # Things residents should be able to see but that are not yet public.
 openQuestions:
   - An official budget or spending plan for the settlement money.
-  - A timetable for environmental rehabilitation (the Governor has named Mogpog as a priority).
+  - The phased rehabilitation roadmap required by Executive Order No. 37, including baseline studies, priority sites, costs and timelines.
   - Whether the settlement allows direct financial assistance to affected households.
   - The contents of the DENR communication.
-  - The Supreme Court case number and status of the legal fee dispute.
-  - Who will oversee the fund, including the role of civil society groups such as MACEC.
+  - The Supreme Court's final resolution on the legal fee dispute, and whether any settlement funds were already debited or transferred to SEDALAW.
+  - The membership and first reports of the committees created by Executive Order No. 37.
   - Outcome of the November 2026 Ombudsman complaint against the Governor and Provincial Legal Officer.
 
 sources:
@@ -240,3 +280,18 @@ sources:
     publisher: BusinessMirror
     date: '2026-11-18'
     url: https://businessmirror.com.ph/2026/11/18/marinduque-residents-file-complaint-vs-governor-legal-officer-before-ombudsman/
+  manilatimes-2026-12-14-garnishment:
+    title: CA orders LandBank to garnish legal fees from $100-M Marcopper settlement
+    publisher: The Manila Times
+    date: '2026-12-14'
+    url: https://manilatimes.net/2026/12/14/news/ca-orders-landbank-to-garnish-legal-fees-from-100-m-marcopper-settlement/2489229
+  tribune-2026-12-16-sc-tro:
+    title: SC halts release of Marinduque mining settlement funds
+    publisher: Daily Tribune
+    date: '2026-12-16'
+    url: https://tribune.net.ph/2026/12/16/sc-halts-release-of-marinduque-mining-settlement-funds
+  tribune-2026-12-17-eo37:
+    title: Marinduque sets safeguards for $100-M Marcopper settlement
+    publisher: Daily Tribune
+    date: '2026-12-17'
+    url: https://tribune.net.ph/2026/12/17/marinduque-sets-safeguards-for-100-m-marcopper-settlement

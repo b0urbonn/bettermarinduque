@@ -33,6 +33,9 @@ officialSources:
   - name: BetterGov.ph Transparency
     description: Independent browsable records of DPWH projects and budgets.
     url: https://transparency.bettergov.ph
+  - name: BetterGov.ph Budget Explorer
+    description: FY 2027 budget versions and the enacted GAA explorer.
+    url: https://budget.bettergov.ph
   - name: Love the Philippines
     description: Civic mirror of DPWH, PhilGEPS, and DBM records by place.
     url: https://lovethephilippines.com/places/marinduque
