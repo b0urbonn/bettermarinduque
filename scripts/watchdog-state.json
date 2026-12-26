@@ -4,77 +4,77 @@
       "name": "DILG Full Disclosure Policy Portal",
       "hash": "1bfb7d30a54c7fa441b7b07179fb600c34407923cf8aba6ceecb2421752cdb35",
       "httpStatus": 422,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": "HTTP 422"
     },
     "https://www.coa.gov.ph": {
       "name": "Commission on Audit",
       "hash": "76dfda7168dbfd486852ee0e319bb5fdf1cc1066268c419b0232c70ac9f3ef5c",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-26T06:52:43.858Z",
+      "lastError": null
     },
     "https://www.philgeps.gov.ph": {
       "name": "PhilGEPS",
-      "hash": "888c7e1c437504bf5026dba3b788a6bad38f2f668d5e431535abc9c1ae03178d",
+      "hash": "13ab0afbd9165242163f1792f0bbcd148c97a90cb47744d3fc8b2402db1ec369",
       "httpStatus": 200,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": null
     },
     "https://www.foi.gov.ph": {
       "name": "Freedom of Information",
       "hash": "e6005b252bb580831cbd5d9f72e165f6a4321f3e1abd35f434465fd865aa7974",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-26T06:52:43.858Z",
+      "lastError": null
     },
     "https://transparency.dpwh.gov.ph/": {
       "name": "DPWH Infrastructure Projects Portal",
-      "hash": "a304c8c7bb6d696c4366fd6df81a666673313a0a7abf95c363b7fc2a75af8086",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
-      "lastError": "HTTP 401"
+      "hash": "b0ddcb0415fcfbe73e85ad56600457271f5d0329e5ee5540bde8ccbb50c5db9d",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-26T06:52:43.858Z",
+      "lastError": null
     },
     "https://sumbongsapangulo.ph": {
       "name": "Sumbong sa Pangulo",
       "hash": "a4fba2737caa0d21002d91163d9c3f0851947fc5dbc78487d4fecc777a860d3f",
-      "httpStatus": 401,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
-      "lastError": "HTTP 401"
+      "httpStatus": 200,
+      "checkedAt": "2026-12-26T06:52:43.858Z",
+      "lastError": null
     },
     "https://transparency.bettergov.ph": {
       "name": "BetterGov.ph Transparency",
       "hash": "acefae51c4421d9a25f575be8369d587b9f581b311f544797c300fdba6487d2a",
       "httpStatus": 200,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": null
     },
     "https://lovethephilippines.com/places/marinduque": {
       "name": "Love the Philippines — Marinduque",
-      "hash": "d20303b34eeb357bf95343b4f3706337c5bbde424d8eb47951c2a8f56adf5909",
+      "hash": "ff8b3346b031f010a2fb701619e5bce807950bce593012057cff5c2bfd0bd947",
       "httpStatus": 200,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": null
     },
     "https://marinduque.gov.ph": {
       "name": "Provincial Government of Marinduque",
-      "hash": "dfbca34210055373c173cc9bb7f13273e4fb6450706d8ff098f687df7081a912",
+      "hash": "6c1a7402e5600565b268c17b0a91fef48f672c6c41ac3bb3f1f75b74ffcf4444",
       "httpStatus": 200,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": null
     },
     "https://compass.dbm.gov.ph/nta": {
       "name": "DBM COMPASS National Tax Allotment",
-      "hash": "b801b36b8e688b8a66b960d8e95bc9203f9849da4b109a34465a50e94366c8c5",
+      "hash": "17cc44d9aa6acfada4baaa7605787c0dd1ecc9929b3f2d94ebe83750283356c8",
       "httpStatus": 200,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": null
     },
     "https://budget.bettergov.ph/api/v1/hgab/2027": {
       "name": "BetterGov.ph Budget API (FY 2027)",
       "hash": "011db0724c9a37094c72cc8648e166aca5666e2a30aa7d43d2b9e0f85a55761c",
       "httpStatus": 200,
-      "checkedAt": "2026-12-25T07:14:04.330Z",
+      "checkedAt": "2026-12-26T06:52:43.858Z",
       "lastError": null
     }
   }
