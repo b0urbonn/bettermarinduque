@@ -153,6 +153,32 @@ Torrijos municipal government mobile: 0908-608-4894 (DILG directory; verify befo
   Torrijos 0998-598-5805, Santa Cruz 0998-598-5806 (confirmed on the station's own posts),
   Mogpog 0998-598-5807.
 - Santa Cruz MDRRMO: 0920-455-4034 (from MDRRMO's public posts; verify).
+- Boac MDRRMO: no official source found for a number (checked 2027-01-01). One travel
+  guide lists one; do not publish it until the office confirms it.
+- MARELCO, Ihatub, Boac: mobile 0998-868-2476, landline (042) 332-2266, Monday to
+  Friday, 8 am to 5 pm (checked 2027-01-01). Sources:
+  [contact page](https://marelco.org.ph/contact_us),
+  [privacy notice](https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf),
+  which lists both as hotlines. The site refuses automated reading, so both numbers
+  were read from search results of those pages: call to confirm. Older directories list
+  (042) 332-1837.
+
+## Online services added 2027-01-01
+
+- National ID: https://national-id.gov.ph (PSA).
+- COMELEC: https://comelec.gov.ph. Registration is done in person at the local
+  Office of the Election Officer.
+- PhilJobNet: https://philjobnet.gov.ph, run by DOLE and free.
+  Source: https://ble.dole.gov.ph/about-philjobnet/
+- LRA eSerbisyo: https://eserbisyo.lra.gov.ph, certified true copies of titles.
+  Source: https://eserbisyo.lra.gov.ph/land-title-certified-true-copy-faq
+
+## Map positions (`src/data/mapPlaces.ts`, checked 2027-01-01)
+
+From [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL: credit
+them wherever the positions are shown. Not named there yet, so left out: Santa Cruz
+District Hospital, Torrijos Municipal Hall, the Gasan and Buenavista police stations,
+and the fire stations of Buenavista, Gasan, Mogpog and Santa Cruz.
 
 ## Provincial offices (exist; contacts not verified unless shown)
 

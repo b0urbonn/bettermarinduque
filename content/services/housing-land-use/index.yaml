@@ -16,3 +16,15 @@ pages:
     slug: 'ask-about-available-relocation-sites-in-case-of-demolition'
     description: 'Information about available relocation sites in case of demolition or displacement.'
     levels: [municipal]
+
+  - name: 'Pay real property tax or get a tax declaration'
+    slug: 'pay-real-property-tax-or-get-a-tax-declaration'
+    keywords: [amilyar, buwis sa lupa, lupa, bahay, assessor]
+    description: 'When and where to pay amilyar, and how to ask for a copy of your tax declaration.'
+    levels: [municipal]
+
+  - name: 'Get a certified copy of a land title'
+    slug: 'get-a-certified-copy-of-a-land-title'
+    keywords: [titulo, lupa, LRA, Registry of Deeds]
+    description: 'How to request a certified true copy of a land title in Boac or online.'
+    levels: [national]

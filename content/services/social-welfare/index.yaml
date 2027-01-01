@@ -25,3 +25,15 @@ pages:
     keywords: [ayuda]
     description: 'Access family and community welfare support services from your local government.'
     levels: [municipal]
+
+  - name: 'Get a National ID'
+    slug: 'get-a-national-id'
+    keywords: [PhilSys, PhilID, ePhilID, pambansang ID]
+    description: 'Where to register for the free National ID, what to bring, and what happens there.'
+    levels: [national]
+
+  - name: 'Register to vote or transfer your registration'
+    slug: 'register-to-vote-or-transfer-your-registration'
+    keywords: [COMELEC, botante, rehistro, halalan, voter]
+    description: 'How to register as a voter, transfer to your new town, or reactivate your registration with COMELEC.'
+    levels: [national]

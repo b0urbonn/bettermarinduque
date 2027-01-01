@@ -34,6 +34,13 @@ export const provincialHotlines: Hotline[] = [
     number: '0917-826-1395',
     tone: 'default',
   },
+  {
+    name: 'MARELCO power outages',
+    description:
+      'Marinduque Electric Cooperative, Ihatub, Boac. Landline (042) 332-2266',
+    number: '0998-868-2476',
+    tone: 'default',
+  },
 ];
 
 export interface Hospital {
