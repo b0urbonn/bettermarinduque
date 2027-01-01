@@ -10,7 +10,7 @@ Families and individuals needing welfare support — parents in crisis, women an
 
 - **MSWDO** — at your Municipal Hall. The frontline office for family and community welfare: counseling referrals, assistance for women and children, daycare (Child Development Centers), and crisis aid.
 - **PSWDO** — Capitol Compound, Brgy. Santol, Boac. Province-level social welfare programs.
-- **DSWD** — national programs: **4Ps** cash transfers for poor households with children, and **AICS** crisis assistance. Access through your MSWDO.
+- **DSWD** — national programs: **AICS** crisis assistance, which you access through your MSWDO, and **4Ps** cash transfers for poor households with children. 4Ps households are selected by DSWD through its poverty targeting system, not by walk-in application; ask your MSWDO how households are assessed or how to raise a concern.
 - **Barangay** — Barangay Council for the Protection of Children and VAWC desk for protection concerns; for VAWC emergencies, call the PNP station or 911.
 
 ## What to bring

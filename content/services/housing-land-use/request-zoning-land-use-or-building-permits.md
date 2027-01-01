@@ -14,14 +14,14 @@ All at your **Municipal Hall**:
 - **Building permit** — the Office of the Building Official / Municipal Engineer.
 - **Locational clearance for businesses** — often required as part of the Mayor's Permit application at the BPLO.
 
-| Municipality   | Office                                                  | Phone                          |
-| -------------- | ------------------------------------------------------- | ------------------------------ |
-| Boac (capital) | Municipal Hall, Brgy. Tampus                            | (042) 311-1378                 |
-| Mogpog         | Municipal Hall                                          | (042) 332-1249                 |
-| Gasan          | Municipal Hall                                          | (042) 342-1074                 |
-| Buenavista     | Municipal Hall                                          | (042) 704-0062                 |
-| Torrijos       | Municipal Government Center, Rizal St., Brgy. Poblacion | 0963-689-5699 (Tourism Office) |
-| Santa Cruz     | Municipal Hall                                          | (042) 5047-001                 |
+| Municipality   | Office                                                  | Phone          |
+| -------------- | ------------------------------------------------------- | -------------- |
+| Boac (capital) | Municipal Hall, Brgy. Tampus                            | (042) 311-1378 |
+| Mogpog         | Municipal Hall                                          | (042) 332-1249 |
+| Gasan          | Municipal Hall                                          | (042) 342-1074 |
+| Buenavista     | Municipal Hall                                          | (042) 704-0062 |
+| Torrijos       | Municipal Government Center, Rizal St., Brgy. Poblacion | 0908-608-4894  |
+| Santa Cruz     | Municipal Hall                                          | (042) 5047-001 |
 
 Numbers come from public directories (checked November 2026) — verify before relying on them.
 

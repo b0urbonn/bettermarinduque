@@ -30,6 +30,31 @@ function normalizeSearch(text: string) {
   return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
 }
 
+// Guide text is matched from the start of a word, so that a short term such
+// as "id" does not match inside "said".
+function hasWord(text: string, word: string) {
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?:^|[^\\p{L}\\p{N}])${escaped}`, 'u').test(text);
+}
+
+// A guide matches on its title and summary, or failing that on its full text.
+function matchGuide(guide: ServiceGuide, words: string[], body: string) {
+  const heading = normalizeSearch(
+    [
+      guide.name,
+      guide.description,
+      guide.category.category,
+      ...(guide.keywords ?? []),
+    ].join(' ')
+  );
+  const inHeading = (word: string) => heading.includes(word);
+  if (words.every(inHeading)) return { guide, mentionOnly: false };
+  if (words.every(word => inHeading(word) || hasWord(body, word))) {
+    return { guide, mentionOnly: true };
+  }
+  return null;
+}
+
 export default function ServicesSection() {
   const { t, i18n } = useTranslation();
   const [params, setParams] = useSearchParams();
@@ -42,15 +67,51 @@ export default function ServicesSection() {
     category => category.slug === params.get('category')
   );
   const activeLevel = levelOrder.find(level => level === params.get('level'));
+  const [bodies, setBodies] = useState<Record<string, string>>();
   const words = normalizeSearch(query).split(/\s+/).filter(Boolean);
-  const results = guides?.filter(guide => {
-    if (activeCategory && guide.category !== activeCategory) return false;
-    if (activeLevel && !guide.levels?.includes(activeLevel)) return false;
-    const text = normalizeSearch(
-      `${guide.name} ${guide.description ?? ''} ${guide.category.category}`
-    );
-    return words.every(word => text.includes(word));
-  });
+  const searching = words.length > 0;
+  const results =
+    searching && !bodies
+      ? undefined
+      : guides
+          ?.filter(
+            guide =>
+              (!activeCategory || guide.category === activeCategory) &&
+              (!activeLevel || guide.levels?.includes(activeLevel))
+          )
+          .map(guide =>
+            matchGuide(
+              guide,
+              words,
+              bodies?.[`${guide.category.slug}/${guide.slug}`] ?? ''
+            )
+          )
+          .filter(match => match !== null)
+          // Title matches come before guides that only mention the words.
+          .sort((a, b) => Number(a.mentionOnly) - Number(b.mentionOnly));
+  const ready = results !== undefined;
+
+  useEffect(() => {
+    if (!searching || bodies) return;
+    let current = true;
+    import('../../lib/guideText')
+      .then(({ guideText }) =>
+        Object.fromEntries(
+          Object.entries(guideText).map(([key, text]) => [
+            key,
+            normalizeSearch(text),
+          ])
+        )
+      )
+      // Offline or after a redeploy: search titles and summaries only.
+      .catch(() => ({}))
+      .then(result => {
+        if (current) setBodies(result);
+      });
+    return () => {
+      current = false;
+    };
+  }, [searching, bodies]);
 
   useEffect(() => {
     let current = true;
@@ -63,11 +124,11 @@ export default function ServicesSection() {
   }, []);
 
   useEffect(() => {
-    if (!guides || !focusGuide) return;
+    if (!ready || !focusGuide) return;
     const link = document.getElementById(`service-result-${focusGuide}`);
     link?.focus({ preventScroll: true });
     link?.scrollIntoView({ block: 'center' });
-  }, [guides, focusGuide]);
+  }, [ready, focusGuide]);
 
   function updateFilter(name: string, value: string) {
     const next = new URLSearchParams(params);
@@ -229,7 +290,8 @@ export default function ServicesSection() {
               hidden={!results?.length}
               className="mt-3 space-y-2.5 motion-safe:animate-fade-in"
             >
-              {results?.map(({ name, slug, category, description, levels }) => {
+              {results?.map(({ guide, mentionOnly }) => {
+                const { name, slug, category, description, levels } = guide;
                 const guideKey = `${category.slug}/${slug}`;
                 return (
                   <li key={guideKey}>
@@ -253,6 +315,14 @@ export default function ServicesSection() {
                         {description && (
                           <p className="mt-1.5 text-sm leading-relaxed text-gray-700">
                             {description}
+                          </p>
+                        )}
+                        {mentionOnly && (
+                          <p
+                            lang={i18n.resolvedLanguage}
+                            className="mt-1.5 text-xs text-gray-600 italic"
+                          >
+                            {t('directory.mentioned')}
                           </p>
                         )}
                         {levels && (

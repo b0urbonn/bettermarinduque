@@ -4,11 +4,13 @@
 pages:
   - name: 'Check garbage collection schedules and request pickup'
     slug: 'check-garbage-collection-schedules-and-request-pickup'
+    keywords: [basura]
     description: 'Information about garbage collection schedules and how to request special garbage pickup services.'
     levels: [barangay, municipal]
 
   - name: 'Learn proper waste segregation and disposal methods'
     slug: 'learn-proper-waste-segregation-and-disposal-methods'
+    keywords: [basura]
     description: 'Guidelines for proper waste segregation and disposal methods in your area.'
     levels: [barangay]
 
@@ -19,5 +21,6 @@ pages:
 
   - name: 'Report illegal dumping or waste management violations'
     slug: 'report-illegal-dumping-or-waste-management-violations'
+    keywords: [basura]
     description: 'How to report illegal dumping activities and waste management violations in your area.'
     levels: [barangay, municipal]

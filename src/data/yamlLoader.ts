@@ -6,6 +6,8 @@ export interface Subcategory {
   name: string;
   slug: string;
   description?: string;
+  /** Extra search terms, such as Filipino words, for this guide. */
+  keywords?: string[];
   /** Government levels that deliver this service, nearest first. */
   levels?: LevelKey[];
 }

@@ -4,20 +4,24 @@
 pages:
   - name: 'Apply for senior citizen, solo parent, or PWD assistance'
     slug: 'apply-for-senior-citizen-solo-parent-or-pwd-assistance'
+    keywords: [senior ID, PWD ID, ayuda]
     description: 'Information about applying for assistance programs for senior citizens, solo parents, and persons with disabilities.'
     levels: [municipal, barangay]
 
   - name: 'Receive relief goods or cash aid during disasters'
     slug: 'receive-relief-goods-or-cash-aid-during-disasters'
+    keywords: [ayuda]
     description: 'How to access relief goods and cash assistance during natural disasters and emergencies.'
     levels: [municipal, provincial]
 
   - name: 'Join livelihood or skills training programs'
     slug: 'join-livelihood-or-skills-training-programs'
+    keywords: [kabuhayan]
     description: 'Participate in livelihood and skills training programs offered by your local government.'
     levels: [municipal, provincial]
 
   - name: 'Get family and community welfare support'
     slug: 'get-family-and-community-welfare-support'
+    keywords: [ayuda]
     description: 'Access family and community welfare support services from your local government.'
     levels: [municipal]

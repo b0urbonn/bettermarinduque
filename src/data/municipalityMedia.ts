@@ -250,13 +250,6 @@ interface MunicipalWebsite {
 export const municipalWebsites: Partial<
   Record<MunicipalitySlug, MunicipalWebsite>
 > = {
-  boac: {
-    url: 'https://www.boac.gov.ph/',
-    label: 'Municipal website',
-    sourceUrl:
-      'https://www.dbm.gov.ph/wp-content/uploads/DBM%20Publications/Directory2014/Local%20Govt/LGU.pdf',
-    note: 'Government-listed website; it did not respond during our link check.',
-  },
   mogpog: {
     url: 'https://mogpog.gov.ph/',
     label: 'Municipal website',

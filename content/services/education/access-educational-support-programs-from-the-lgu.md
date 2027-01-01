@@ -11,7 +11,7 @@ Students and parents in Marinduque looking for financial aid, school supplies, o
 - **Provincial Capitol, Brgy. Santol, Boac** — the province provides scholarships and educational assistance; check the [Provincial Citizen's Charter](https://marinduque.gov.ph/citizens-charter/) for what's offered and how to apply.
 - **MSWDO at your Municipal Hall** — municipal welfare programs, including support for indigent students and daycare-aged children.
 - **PSWDO (Provincial Social Welfare and Development Office)** — at the Capitol Compound, Boac, for province-level welfare assistance.
-- **DSWD** — national programs such as 4Ps (conditional cash transfer for poor households with school-age children) and AICS (Assistance to Individuals in Crisis Situations, which can cover educational needs). Apply through your MSWDO or the DSWD field office.
+- **DSWD** — national programs such as AICS (Assistance to Individuals in Crisis Situations, which can cover educational needs), which you apply for through your MSWDO or the DSWD field office, and 4Ps (conditional cash transfer for poor households with school-age children). 4Ps households are selected by DSWD through its poverty targeting system, not by walk-in application; ask your MSWDO how households are assessed or how to raise a concern.
 - **DepEd Schools Division of Marinduque** (Brgy. Isok, Boac) — for public school programs, Alternative Learning System (ALS), and division announcements.
 - **DOLE/PESO** — employment and student job programs; ask at your Municipal Hall's PESO desk.
 

@@ -14,7 +14,7 @@ How to get IDs and assistance for senior citizens, solo parents, and persons wit
 - **PDAO (Persons with Disability Affairs Office)** — at your Municipal Hall, for the PWD ID.
 - **MSWDO** — at your Municipal Hall, for solo parent IDs and all welfare assistance.
 - **PSWDO (Provincial Social Welfare and Development Office)** — Capitol Compound, Brgy. Santol, Boac, for province-level programs.
-- **DSWD** — national programs: **4Ps** (conditional cash transfer for poor households) and **AICS** (crisis assistance). Apply through your MSWDO.
+- **DSWD** — national programs: **AICS** (crisis assistance), which you apply for through your MSWDO, and **4Ps** (conditional cash transfer for poor households). 4Ps households are selected by DSWD through its poverty targeting system, not by walk-in application; ask your MSWDO how households are assessed or how to raise a concern.
 
 ## What to bring
 

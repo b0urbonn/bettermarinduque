@@ -12,14 +12,14 @@ Vendors and small business owners who want to lease a stall in a municipal publi
 
 Ask for the office that manages the public market — usually a **Market Office** or **Economic Enterprises Office** at the Municipal Hall.
 
-| Municipality   | Office                                                  | Phone                          |
-| -------------- | ------------------------------------------------------- | ------------------------------ |
-| Boac (capital) | Municipal Hall, Brgy. Tampus                            | (042) 311-1378                 |
-| Mogpog         | Municipal Hall                                          | (042) 332-1249                 |
-| Gasan          | Municipal Hall                                          | (042) 342-1074                 |
-| Buenavista     | Municipal Hall                                          | (042) 704-0062                 |
-| Torrijos       | Municipal Government Center, Rizal St., Brgy. Poblacion | 0963-689-5699 (Tourism Office) |
-| Santa Cruz     | Municipal Hall                                          | (042) 5047-001                 |
+| Municipality   | Office                                                  | Phone          |
+| -------------- | ------------------------------------------------------- | -------------- |
+| Boac (capital) | Municipal Hall, Brgy. Tampus                            | (042) 311-1378 |
+| Mogpog         | Municipal Hall                                          | (042) 332-1249 |
+| Gasan          | Municipal Hall                                          | (042) 342-1074 |
+| Buenavista     | Municipal Hall                                          | (042) 704-0062 |
+| Torrijos       | Municipal Government Center, Rizal St., Brgy. Poblacion | 0908-608-4894  |
+| Santa Cruz     | Municipal Hall                                          | (042) 5047-001 |
 
 Numbers come from public directories (checked November 2026) — verify before relying on them.
 

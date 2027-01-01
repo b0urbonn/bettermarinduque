@@ -503,8 +503,9 @@ function LiveView({
           <li>
             FY 2027 figures load live from the BetterGov.ph Budget API on every
             visit; they run from the NEP and House Bill 10858 through the
-            Senate&rsquo;s version and the bicameral conference, and are not yet
-            law. Enacted figures come from DBM&rsquo;s published GAA volumes.
+            Senate&rsquo;s version and the bicameral conference. As of January
+            1, 2027, the budget had not been signed into law. Enacted figures
+            come from DBM&rsquo;s published GAA volumes.
           </li>
           <li>
             The NEP, House bill, Senate and bicam amounts are versions of one

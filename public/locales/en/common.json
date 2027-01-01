@@ -346,6 +346,7 @@
     "directoryEyebrow": "Who’s who"
   },
   "directory": {
+    "mentioned": "Mentioned inside this guide",
     "heading": "Find a government service",
     "description": "Find the right office, what to bring, and where to confirm current requirements.",
     "category": "Service category",

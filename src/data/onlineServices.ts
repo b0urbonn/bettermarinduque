@@ -38,7 +38,7 @@ export const nationalServices: OnlineService[] = [
     name: 'eGov PH Super App',
     description:
       'The official government app — digital IDs, records, and services in one place.',
-    url: 'https://egov.gov.ph',
+    url: 'https://e.gov.ph',
   },
   {
     name: 'PSA Civil Registration (Serbilis)',

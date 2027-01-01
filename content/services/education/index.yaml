@@ -9,6 +9,7 @@ pages:
 
   - name: 'Apply for local scholarships'
     slug: 'apply-for-local-scholarships'
+    keywords: [iskolar]
     description: 'How to apply for scholarships and educational financial assistance from your local government.'
     levels: [municipal, provincial]
 

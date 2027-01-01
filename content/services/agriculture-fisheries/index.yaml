@@ -4,6 +4,7 @@
 pages:
   - name: 'Ask for free seeds, seedlings, fertilizers, or fingerlings'
     slug: 'ask-for-free-seeds-seedlings-fertilizers-or-fingerlings'
+    keywords: [binhi, abono]
     description: 'How to request free agricultural inputs like seeds, seedlings, fertilizers, and fingerlings from your local government.'
     levels: [municipal, provincial]
 

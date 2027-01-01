@@ -361,8 +361,9 @@ export default function MunicipalityGuide({
             <a href={barangayOfficialsSource} className="portal-link">
               DILG Barangay Officials Directory
             </a>{' '}
-            (2023–2026 term) and can change between elections. For the full
-            sanggunian — kagawads, SK chair, secretary, and treasurer — see the{' '}
+            (officials elected in 2023, now serving until the November 2028
+            elections) and can change. For the full sanggunian — kagawads, SK
+            chair, secretary, and treasurer — see the{' '}
             <a href={electedOfficialsDirectory} className="portal-link">
               DILG list of elected local officials
             </a>

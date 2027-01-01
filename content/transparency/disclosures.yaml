@@ -263,17 +263,12 @@
         title: DPWH projects in Marinduque
         publisher: Love the Philippines (DPWH records mirror)
         url: https://lovethephilippines.com/places/marinduque
-      relatedSources:
-        - title: Flood control projects tracker
-          publisher: BetterMarinduque
-          url: /transparency/flood-control
     - title: Dr. Damian Reyes Road landslip rehabilitation cluster
       period: FY 2023–2024 contracts
       description: >-
         Five of the six largest recorded contracts on this road on the Boac
         side each carry a value near ₱241.2 million, alongside one ₱289.5
-        million package — the same near-uniform pricing seen in the seawall
-        contracts. Recorded as asset preservation works for road slips.
+        million package. Recorded as asset preservation works for road slips.
       figures:
         - label: Largest package (2024)
           amount: 289497642.92

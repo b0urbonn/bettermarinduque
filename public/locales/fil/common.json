@@ -308,6 +308,7 @@
     "directoryEyebrow": "Mga kinauukulan"
   },
   "directory": {
+    "mentioned": "Nabanggit sa loob ng gabay na ito",
     "heading": "Maghanap ng serbisyo ng pamahalaan",
     "description": "Alamin kung aling tanggapan ang lalapitan, ano ang ihahanda, at saan kukumpirmahin ang mga kinakailangan.",
     "category": "Uri ng serbisyo",
