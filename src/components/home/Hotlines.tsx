@@ -1,227 +1,260 @@
+import { useState } from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
+  Download,
+  Flame,
   Hospital,
+  LifeBuoy,
   Phone,
-  ShieldAlert,
+  Shield,
 } from 'lucide-react';
 import { Link } from 'react-router';
-import { emergencyDirectory } from '../../data/province';
-import { municipalities } from '../../data/municipalities';
-import { municipalityGuides } from '../../data/municipalityGuides';
+import { useTranslation } from 'react-i18next';
 import {
   provincialHotlines,
   publicHospitals,
   telHref,
 } from '../../data/hotlines';
+import { municipalities } from '../../data/municipalities';
+import { municipalityGuides } from '../../data/municipalityGuides';
+import { emergencyDirectory } from '../../data/province';
+import PhoneDisclosure from '../ui/PhoneDisclosure';
 
-function CallLink({
-  number,
-  label,
-  className = '',
-}: {
-  number: string;
-  label: string;
-  className?: string;
-}) {
-  return (
-    <a
-      href={telHref(number)}
-      aria-label={`Call ${label}: ${number}`}
-      className={`inline-flex min-h-10 items-center gap-1.5 font-semibold whitespace-nowrap tabular-nums text-primary-700 hover:text-primary-900 hover:underline ${className}`}
-    >
-      {number}
-    </a>
+type Town = (typeof municipalities)[number]['slug'];
+
+function savedTown(): Town {
+  try {
+    const saved = localStorage.getItem('town');
+    return municipalities.find(({ slug }) => slug === saved)?.slug ?? 'boac';
+  } catch {
+    return 'boac';
+  }
+}
+
+/** One file of contacts that a phone can add to its address book. */
+function contactFile(contacts: { name: string; number: string }[]) {
+  const cards = contacts.map(({ name, number }) =>
+    [
+      'BEGIN:VCARD',
+      'VERSION:3.0',
+      `N:;${name.replace(/[,;]/g, '\\$&')};;;`,
+      `FN:${name.replace(/[,;]/g, '\\$&')}`,
+      `TEL;TYPE=VOICE:${telHref(number).replace('tel:', '')}`,
+      'END:VCARD',
+    ].join('\r\n')
   );
+  return new Blob([cards.join('\r\n') + '\r\n'], { type: 'text/vcard' });
 }
 
 export default function Hotlines() {
+  const { t, i18n } = useTranslation();
+  const [slug, setSlug] = useState(savedTown);
+  const town = municipalities.find(item => item.slug === slug)!;
+  const guide = municipalityGuides[slug];
+  const local = [
+    { label: t('hotlines.police'), number: guide.police, Icon: Shield },
+    { label: t('hotlines.fire'), number: guide.fireStation, Icon: Flame },
+    { ...guide.localResponse, Icon: LifeBuoy },
+  ];
+
+  function chooseTown(next: Town) {
+    setSlug(next);
+    try {
+      localStorage.setItem('town', next);
+    } catch {
+      // Private browsing: the choice is simply not remembered.
+    }
+  }
+
+  function saveContacts() {
+    const url = URL.createObjectURL(
+      contactFile([
+        ...provincialHotlines,
+        ...local.map(({ label, number }) => ({
+          name: `${town.name} ${label}`,
+          number,
+        })),
+        ...publicHospitals.flatMap(({ name, number }) =>
+          number ? [{ name, number }] : []
+        ),
+      ])
+    );
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `marinduque-hotlines-${slug}.vcf`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
   return (
     <section
       id="hotlines"
       aria-labelledby="hotlines-heading"
-      className="portal-container py-16 sm:py-20"
+      lang={i18n.resolvedLanguage}
+      className="px-2 sm:px-4"
     >
-      <div className="relative isolate overflow-hidden rounded-3xl bg-linear-to-br from-secondary-700 via-secondary-600 to-secondary-500 p-6 text-white shadow-[0_30px_60px_-30px_rgb(122_21_28/0.6)] sm:p-10">
-        <ShieldAlert
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-10 -right-10 -z-10 size-72 text-white/10"
-          strokeWidth={1}
-        />
-        <p className="eyebrow text-secondary-100">Emergency contacts</p>
-        <h2
-          id="hotlines-heading"
-          className="mt-2 max-w-2xl font-display text-3xl font-extrabold tracking-tight sm:text-4xl"
-        >
-          Help is a call away, anywhere in Marinduque
-        </h2>
-        <p className="mt-3 max-w-2xl text-white/85">
-          Call 911 for police, fire, or medical emergencies. Use the provincial
-          and local numbers below for disaster response and Red Cross help.
-        </p>
-        <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {provincialHotlines.map(({ name, description, number, tone }) => (
-            <li key={name}>
-              <a
-                href={telHref(number)}
-                aria-label={`${name}, ${number}`}
-                className={`group flex h-full flex-col rounded-2xl p-5 transition-colors duration-150 focus-visible:outline-white ${
-                  tone === 'urgent'
-                    ? 'bg-white text-gray-900 hover:bg-secondary-50'
-                    : 'border border-white/25 bg-white/10 hover:bg-white/20'
+      <div className="rounded-3xl bg-secondary-600 py-10 text-white sm:py-20">
+        <div className="portal-container">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-2xl">
+              <h2 id="hotlines-heading" className="section-title text-white">
+                {t('hotlines.heading')}
+              </h2>
+              <p className="mt-3 text-lg text-white/90">
+                {t('hotlines.description')}
+              </p>
+            </div>
+            <a
+              href="tel:911"
+              className="group inline-flex min-h-16 items-center gap-4 rounded-2xl bg-white px-7 sm:min-h-20 text-secondary-600 transition-transform duration-200 hover:scale-103 focus-visible:outline-white max-sm:w-full max-sm:justify-center"
+            >
+              <Phone size={32} aria-hidden="true" className="ring-phone" />
+              <span className="text-3xl font-extrabold tracking-tight whitespace-nowrap sm:text-4xl">
+                {t('navbar.call911')}
+              </span>
+            </a>
+          </div>
+
+          <div
+            role="group"
+            aria-label={t('hotlines.chooseTown')}
+            className="mt-8 grid grid-cols-3 gap-2 sm:mt-10 sm:flex sm:flex-wrap"
+          >
+            {municipalities.map(item => (
+              <button
+                key={item.slug}
+                type="button"
+                aria-pressed={item.slug === slug}
+                onClick={() => chooseTown(item.slug)}
+                className={`min-h-12 rounded-xl px-1 text-sm font-semibold sm:px-5 sm:text-base transition-colors duration-150 focus-visible:outline-white ${
+                  item.slug === slug
+                    ? 'bg-white text-secondary-700'
+                    : 'bg-secondary-800/60 text-white hover:bg-secondary-800'
                 }`}
               >
-                <span
-                  className={`text-sm font-semibold ${tone === 'urgent' ? 'text-secondary-700' : 'text-white'}`}
-                >
-                  {name}
-                </span>
-                <span className="mt-2 inline-flex items-center gap-2 font-display text-[1.6rem] font-extrabold whitespace-nowrap tabular-nums tracking-tight">
-                  <Phone
-                    size={22}
-                    aria-hidden="true"
-                    className={
-                      tone === 'urgent' ? 'text-secondary-600' : 'text-white/80'
-                    }
-                  />
-                  {number}
-                </span>
-                <span
-                  className={`mt-2 text-sm leading-snug ${tone === 'urgent' ? 'text-gray-600' : 'text-white/80'}`}
-                >
-                  {description}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className="mt-6 grid gap-4 lg:grid-cols-[1.4fr_1fr]">
-        <div className="card overflow-hidden">
-          <div className="border-b border-gray-200 px-5 py-4">
-            <h3 className="text-lg font-bold">
-              Police, fire, and rescue by town
-            </h3>
-            <p className="mt-0.5 text-sm text-gray-600">
-              PNP municipal police stations, BFP fire stations, and municipal
-              disaster response offices.
-            </p>
+                {item.name}
+              </button>
+            ))}
           </div>
-          <div
-            role="region"
-            aria-label="Local emergency numbers by town"
-            tabIndex={0}
-            className="overflow-x-auto"
+
+          <ul
+            key={slug}
+            className="mt-4 grid gap-3 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2 motion-safe:duration-300 md:grid-cols-3"
           >
-            <table className="w-full min-w-[34rem] text-left text-sm">
-              <thead className="bg-gray-50 text-xs font-semibold tracking-wide text-gray-600 uppercase">
-                <tr>
-                  <th scope="col" className="px-5 py-3">
-                    Town
-                  </th>
-                  <th scope="col" className="px-3 py-3">
-                    Police
-                  </th>
-                  <th scope="col" className="px-3 py-3">
-                    Fire
-                  </th>
-                  <th scope="col" className="px-3 py-3">
-                    Rescue / local
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100">
-                {municipalities.map(({ slug, name }) => {
-                  const guide = municipalityGuides[slug];
-                  return (
-                    <tr key={slug} className="hover:bg-primary-50/40">
-                      <th scope="row" className="px-5 py-1 font-semibold">
-                        <Link
-                          to={`/municipalities/${slug}`}
-                          className="hover:text-primary-700 hover:underline"
-                        >
-                          {name}
-                        </Link>
-                      </th>
-                      <td className="px-3 py-1">
-                        <CallLink
-                          number={guide.police}
-                          label={`${name} police`}
-                        />
-                      </td>
-                      <td className="px-3 py-1">
-                        <CallLink
-                          number={guide.fireStation}
-                          label={`${name} fire station`}
-                        />
-                      </td>
-                      <td className="px-3 py-1">
-                        <CallLink
-                          number={guide.localResponse.number}
-                          label={`${name} ${guide.localResponse.label}`}
-                        />
-                        {guide.localResponse.label !==
-                          'Municipal disaster response' && (
-                          <span className="block pb-1 text-xs text-gray-500">
-                            {guide.localResponse.label}
-                          </span>
-                        )}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div className="card p-5">
-          <h3 className="flex items-center gap-2 text-lg font-bold">
-            <Hospital
-              size={20}
-              aria-hidden="true"
-              className="text-secondary-600"
-            />
-            Public hospitals
-          </h3>
-          <p className="mt-0.5 text-sm text-gray-600">
-            Marinduque has three government-owned hospitals.
-          </p>
-          <ul className="mt-4 divide-y divide-gray-100">
-            {publicHospitals.map(({ name, location, description, number }) => (
-              <li key={name} className="py-3 first:pt-0">
-                <p className="font-semibold text-gray-900">{name}</p>
-                <p className="text-xs font-medium text-gray-600">{location}</p>
-                <p className="mt-1 text-sm leading-relaxed text-gray-700">
-                  {description}
-                </p>
-                {number && <CallLink number={number} label={name} />}
+            {local.map(({ label, number, Icon }) => (
+              <li key={label}>
+                <a
+                  href={telHref(number)}
+                  aria-label={`${town.name} ${label}: ${number}`}
+                  className="group flex h-full items-center gap-4 rounded-2xl bg-white p-3 text-gray-900 sm:p-5 transition-transform duration-200 hover:-translate-y-1 focus-visible:outline-white"
+                >
+                  <span className="inline-flex size-14 shrink-0 items-center justify-center rounded-xl bg-secondary-50 text-secondary-600">
+                    <Icon size={28} aria-hidden="true" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-sm text-gray-600">
+                      {town.name} · {label}
+                    </span>
+                    <span className="block text-2xl font-extrabold tracking-tight whitespace-nowrap tabular-nums">
+                      {number}
+                    </span>
+                  </span>
+                </a>
               </li>
             ))}
           </ul>
-          <Link
-            to="/services/health-services/go-to-the-local-hospital-for-treatment-or-confinement"
-            className="portal-link mt-1 inline-flex min-h-10 items-center gap-1.5 text-sm font-semibold"
-          >
-            What to bring to the hospital
-            <ArrowRight size={14} aria-hidden="true" />
-          </Link>
+
+          <div className="mt-6 grid gap-x-10 gap-y-2 sm:mt-12 md:gap-y-10 lg:grid-cols-2 lg:gap-16">
+            <PhoneDisclosure
+              title={
+                <h3 className="text-2xl font-bold">{t('hotlines.province')}</h3>
+              }
+            >
+              <ul className="mt-3 divide-y divide-white/20">
+                {provincialHotlines.slice(1).map(({ name, number }) => (
+                  <li key={name}>
+                    <a
+                      href={telHref(number)}
+                      className="flex min-h-14 flex-wrap items-center justify-between gap-x-4 py-2 hover:underline focus-visible:outline-white"
+                    >
+                      <span lang="en">{name}</span>
+                      <span className="text-xl font-bold tabular-nums">
+                        {number}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </PhoneDisclosure>
+            <PhoneDisclosure
+              title={
+                <h3 className="flex items-center gap-2 text-2xl font-bold">
+                  <Hospital size={24} aria-hidden="true" />
+                  {t('hotlines.hospitals')}
+                </h3>
+              }
+            >
+              <ul className="mt-3 divide-y divide-white/20">
+                {publicHospitals.map(({ name, location, number }) => (
+                  <li
+                    key={name}
+                    className="flex min-h-14 flex-wrap items-center justify-between gap-x-4 py-2"
+                  >
+                    <span lang="en">
+                      {name}
+                      <span className="block text-sm text-white/85">
+                        {location}
+                      </span>
+                    </span>
+                    {number ? (
+                      <a
+                        href={telHref(number)}
+                        aria-label={`${name}: ${number}`}
+                        className="inline-flex min-h-11 items-center text-xl font-bold tabular-nums hover:underline focus-visible:outline-white"
+                      >
+                        {number}
+                      </a>
+                    ) : (
+                      <span className="text-sm text-white/90">
+                        {t('hotlines.goToEmergencyRoom')}
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </PhoneDisclosure>
+          </div>
+
+          <div className="mt-6 sm:mt-10 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={saveContacts}
+              className="btn btn-light min-h-13 px-6 whitespace-normal max-sm:w-full"
+            >
+              <Download size={19} aria-hidden="true" />
+              {t('hotlines.save')}
+            </button>
+            <Link
+              to="/services/health-services/go-to-the-local-hospital-for-treatment-or-confinement"
+              className="btn btn-on-dark min-h-13 px-6 whitespace-normal max-sm:w-full"
+            >
+              {t('hotlines.whatToBring')}
+              <ArrowRight size={18} aria-hidden="true" />
+            </Link>
+          </div>
+          <p className="mt-6 max-w-3xl text-sm text-white/90">
+            {t('hotlines.note')}{' '}
+            <a
+              href={emergencyDirectory}
+              className="inline-flex items-center gap-1 font-semibold underline underline-offset-4 focus-visible:outline-white"
+            >
+              {t('hotlines.verify')}
+              <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+          </p>
         </div>
       </div>
-
-      <p className="mt-4 text-sm leading-relaxed text-gray-600">
-        Numbers come from public directories and the offices’ own posts, checked
-        November 2026. Lines can change, so save them and{' '}
-        <a
-          href={emergencyDirectory}
-          className="portal-link inline-flex items-center gap-1"
-        >
-          verify with the provincial emergency directory
-          <ArrowUpRight size={13} aria-hidden="true" />
-        </a>
-        .
-      </p>
     </section>
   );
 }

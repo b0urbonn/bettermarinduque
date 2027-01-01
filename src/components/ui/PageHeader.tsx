@@ -1,42 +1,52 @@
-import React from 'react';
-import MarinduqueMap from '../brand/MarinduqueMap';
+import type { ReactNode } from 'react';
+import aerial from '../../assets/aerial-header.jpg';
 import Breadcrumbs from './Breadcrumbs';
 
 interface PageHeaderProps {
   title: string;
   description?: string;
-  eyebrow?: string;
+  eyebrow?: ReactNode;
   breadcrumbItems?: { label: string; href?: string }[];
-  children?: React.ReactNode;
-  actions?: React.ReactNode;
-  illustration?: React.ReactNode;
+  actions?: ReactNode;
+  /** Decorative photo beside the title on wider screens. */
+  photo?: string;
 }
 
-const PageHeader: React.FC<PageHeaderProps> = ({
+export default function PageHeader({
   title,
   description,
   eyebrow,
   breadcrumbItems,
-  children,
   actions,
-  illustration,
-}) => {
+  photo = aerial,
+}: PageHeaderProps) {
   return (
-    <div className="hero-surface relative isolate overflow-hidden">
-      <MarinduqueMap className="pointer-events-none absolute -top-24 -right-20 -z-10 size-[26rem] text-white/[0.06] sm:size-[34rem]" />
-      <div className="portal-container py-9 motion-safe:animate-fade-in md:py-12">
-        <Breadcrumbs items={breadcrumbItems} tone="dark" className="mb-5" />
-        {children}
-        <div className="flex flex-wrap items-center justify-between gap-6 sm:flex-nowrap sm:gap-10">
-          <div className="min-w-0 flex-[1_1_14rem]">
-            {eyebrow && (
-              <p className="eyebrow mb-3 text-accent-300">{eyebrow}</p>
+    <header className="px-2 sm:px-4">
+      <div className="relative isolate overflow-hidden rounded-3xl bg-primary-800 text-white">
+        {/* Lazy, so phones that hide the photo never download it. */}
+        <img
+          src={photo}
+          alt=""
+          loading="lazy"
+          className="header-photo absolute inset-y-0 right-0 -z-10 hidden h-full w-[56%] mask-[linear-gradient(to_right,transparent,black_55%)] object-cover md:block"
+        />
+        <div className="portal-container py-9 md:py-16">
+          <div className="hero-rise md:max-w-[56%]">
+            {breadcrumbItems && (
+              <Breadcrumbs
+                items={breadcrumbItems}
+                tone="dark"
+                className="mb-6"
+              />
             )}
-            <h1 className="max-w-4xl font-display text-[clamp(2rem,4.2vw,3.25rem)] leading-[1.08] font-extrabold tracking-tight">
+            {eyebrow && (
+              <div className="eyebrow mb-2 text-accent-300">{eyebrow}</div>
+            )}
+            <h1 className="text-[clamp(2.25rem,4.6vw,3.75rem)] leading-[1.04] font-extrabold tracking-[-0.03em]">
               {title}
             </h1>
             {description && (
-              <p className="mt-4 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
+              <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/90">
                 {description}
               </p>
             )}
@@ -44,15 +54,8 @@ const PageHeader: React.FC<PageHeaderProps> = ({
               <div className="mt-6 flex flex-wrap gap-3">{actions}</div>
             )}
           </div>
-          {illustration && (
-            <div className="hidden shrink-0 drop-shadow-[0_20px_30px_rgb(0_0_0/0.25)] sm:block">
-              {illustration}
-            </div>
-          )}
         </div>
       </div>
-    </div>
+    </header>
   );
-};
-
-export default PageHeader;
+}

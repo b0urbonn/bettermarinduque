@@ -21,7 +21,10 @@
     "censusSource": "Senso 2024 · PSA",
     "psgcSource": "Mga bayan at barangay · PSA",
     "eyebrow": "Ang Puso ng Pilipinas · MIMAROPA",
-    "factsEyebrow": "Ang lalawigan"
+    "factsEyebrow": "Ang lalawigan",
+    "aboutProvince": "Tungkol sa lalawigan",
+    "pauseMotion": "Ihinto ang gumagalaw na background",
+    "playMotion": "Paandarin ang gumagalaw na background"
   },
   "services": {
     "browse": "Mga gabay sa serbisyo",
@@ -71,7 +74,10 @@
     "official": "Opisyal na website ng lalawigan",
     "language": "Wika ng interface",
     "mainNavigation": "Pangunahing menu",
-    "emergencyHint": "Tumawag sa 911"
+    "emergencyHint": "Tumawag sa 911",
+    "call911": "Tumawag sa 911",
+    "hotlines": "Hotline",
+    "quickNavigation": "Mabilis na nabigasyon"
   },
   "quickTasks": {
     "heading": "Mga madalas hanapin",
@@ -326,5 +332,84 @@
     "officeDirectory": "Talaan ng mga tanggapan ng lalawigan",
     "departments": "Mga tanggapan ng pamahalaan",
     "englishGuides": "Nasa Ingles ang mga gabay at pangalan ng mga kategorya."
+  },
+  "explore": {
+    "heading": "Kilalanin ang isla",
+    "visit": {
+      "title": "Pagpunta sa Marinduque",
+      "description": "Ang biyaheng bus at barko mula Maynila, at ang pag-iikot sa isla."
+    },
+    "history": {
+      "title": "Kasaysayan at kultura",
+      "description": "Mula Pulang Lupa hanggang Moryonan: ang mga pangyayari at tradisyong humubog sa lalawigan."
+    }
+  },
+  "search": {
+    "count_one": "{{count}} resulta",
+    "count_other": "{{count}} resulta",
+    "empty": "Walang nakita para sa “{{query}}”. Subukan ang mas maikling salita.",
+    "all": "Maghanap sa lahat ng gabay",
+    "kinds": {
+      "guide": "Gabay sa serbisyo",
+      "town": "Bayan",
+      "barangay": "Barangay",
+      "page": "Pahina"
+    },
+    "label": "Maghanap ng serbisyo, bayan, o barangay",
+    "placeholder": "Serbisyo o barangay"
+  },
+  "today": {
+    "heading": "Marinduque ngayon",
+    "weatherTitle": "Panahon sa Boac",
+    "loading": "Tinitingnan ang panahon…",
+    "unavailable": "Hindi makuha ang live na panahon ngayon. Tingnan muna ang PAGASA.",
+    "wind": "Hangin {{speed}} km/h",
+    "rain": "{{percent}}% ulan",
+    "seaTitle": "Dagat sa pagitan ng Lucena at Balanacan",
+    "waves": "Taas ng alon ngayon",
+    "wavesTomorrow": "Bukas: hanggang {{height}}",
+    "ferryTitle": "Pamasahe sa barko, Lucena–Balanacan",
+    "fares": {
+      "regular": "Regular",
+      "student": "Estudyante",
+      "senior": "Senior o PWD",
+      "half": "Half fare"
+    },
+    "ferryNote": "Pamasahe ng Starhorse simula {{date}}. Tawagan ang pantalan para sa biyahe ngayong araw. Pinagkunan:",
+    "book": "Mag-book sa FerryEasy",
+    "caution": "Taya ito ng computer at hindi opisyal na babala. Ang Coast Guard at mga shipping line ang nagpapasya kung tutuloy ang barko.",
+    "pagasa": "Tingnan ang opisyal na babala ng PAGASA",
+    "sky": {
+      "clear": "Maaliwalas",
+      "cloudy": "Maulap",
+      "fog": "Mahamog",
+      "rain": "Maulan",
+      "storm": "May pagkulog at pagkidlat"
+    }
+  },
+  "hotlines": {
+    "heading": "Kailangan mo ba ng tulong?",
+    "description": "Para sa pulis, sunog, o emergency na medikal, tumawag sa 911. Para sa mga lokal na numero, piliin ang iyong bayan.",
+    "chooseTown": "Piliin ang iyong bayan",
+    "police": "Pulis",
+    "fire": "Bumbero",
+    "province": "Sa buong lalawigan",
+    "hospitals": "Mga pampublikong ospital",
+    "goToEmergencyRoom": "Dumiretso sa emergency room",
+    "save": "I-save ang mga numero sa phone",
+    "whatToBring": "Ano ang dadalhin sa ospital",
+    "note": "Galing ang mga numero sa mga pampublikong direktoryo at sa post ng mga tanggapan, tiningnan noong Nobyembre 2026. Maaaring magbago ang mga ito.",
+    "verify": "Tingnan ang direktoryo ng lalawigan"
+  },
+  "tools": {
+    "heading": "Iba pang libreng tool para sa mga Pilipino",
+    "description": "Gawa rin ng mga volunteer ng BetterGov.ph ang mga site na ito.",
+    "all": "Tingnan ang lahat"
+  },
+  "tabs": {
+    "home": "Tahanan",
+    "services": "Serbisyo",
+    "towns": "Bayan",
+    "hotlines": "Hotline"
   }
 }

@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { useLocation } from 'react-router';
 
 interface SEOProps {
   title?: string;
@@ -19,6 +20,7 @@ export default function SEO({
   type = 'website',
   siteName = 'BetterMarinduque',
 }: SEOProps) {
+  const { pathname } = useLocation();
   const defaultTitle = `${siteName} | Community Portal`;
   const defaultDescription = `${siteName} is a community portal for local service guides, government offices, and emergency contacts.`;
   const defaultKeywords =
@@ -28,9 +30,12 @@ export default function SEO({
   const fullTitle = title ? `${title} | ${siteName}` : defaultTitle;
   const fullDescription = description || defaultDescription;
   const fullKeywords = keywords || defaultKeywords;
-  const fullUrl = url || import.meta.env.VITE_WEBSITE_URL || '';
+  const siteUrl = (
+    import.meta.env.VITE_WEBSITE_URL || window.location.origin
+  ).replace(/\/$/, '');
+  const fullUrl = url || siteUrl + pathname;
   const fullImage =
-    image || import.meta.env.VITE_OG_IMAGE_URL || `${fullUrl}/og-image.jpg`;
+    image || import.meta.env.VITE_OG_IMAGE_URL || `${siteUrl}/icon-512.png`;
   const twitterHandle = import.meta.env.VITE_TWITTER_HANDLE || '';
 
   return (
@@ -54,7 +59,7 @@ export default function SEO({
       <meta property="og:locale" content="en_US" />
 
       {/* Twitter */}
-      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:card" content="summary" />
       <meta property="twitter:url" content={fullUrl} />
       <meta property="twitter:title" content={fullTitle} />
       <meta property="twitter:description" content={fullDescription} />
@@ -66,7 +71,7 @@ export default function SEO({
       {/* Additional Meta Tags */}
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <meta httpEquiv="Content-Type" content="text/html; charset=utf-8" />
-      <meta name="theme-color" content="#1246af" />
+      <meta name="theme-color" content="#04222d" />
 
       {/* Canonical URL */}
       <link rel="canonical" href={fullUrl} />

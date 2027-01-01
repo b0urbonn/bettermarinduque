@@ -1,5 +1,7 @@
 import { ArrowUpRight, Bus, Plane, Ship, TriangleAlert } from 'lucide-react';
 import { gettingThereSource } from '../../data/province';
+import FerryFares from './FerryFares';
+import SeaNow from './SeaNow';
 
 const route = [
   { place: 'Manila', detail: 'Cubao, Kamias, Buendia, or Turbina terminals' },
@@ -32,29 +34,11 @@ const options = [
 
 export default function GettingThere() {
   return (
-    <section
-      id="getting-there"
-      aria-labelledby="getting-there-heading"
-      className="hero-surface relative isolate overflow-hidden"
-    >
-      <div className="portal-container py-16 sm:py-20">
-        <div className="max-w-2xl">
-          <p className="eyebrow text-accent-300">Plan your trip</p>
-          <h2
-            id="getting-there-heading"
-            className="mt-2 font-display text-[1.625rem] leading-tight font-extrabold tracking-tight sm:text-[2rem]"
-          >
-            Getting to Marinduque
-          </h2>
-          <p className="mt-3 text-white/80">
-            Most travelers arrive by sea from Lucena City in Quezon. The trip
-            from Manila takes about six hours by bus and ferry.
-          </p>
-        </div>
-
+    <section aria-label="Route and transport" className="bg-sand-50">
+      <div className="portal-container py-16 sm:py-24">
         <ol
           aria-label="Usual route from Manila"
-          className="mt-10 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-0"
+          className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-0"
         >
           {route.map(({ place, detail }, index) => (
             <li
@@ -66,22 +50,24 @@ export default function GettingThere() {
                   aria-hidden="true"
                   className={`inline-flex size-12 shrink-0 items-center justify-center rounded-full font-display text-lg font-extrabold ring-4 ${
                     index === route.length - 1
-                      ? 'bg-accent-400 text-primary-950 ring-accent-400/25'
-                      : 'bg-white text-primary-900 ring-white/15'
+                      ? 'bg-accent-300 text-primary-950 ring-accent-100'
+                      : 'bg-primary-900 text-white ring-primary-100'
                   }`}
                 >
                   {index + 1}
                 </span>
                 <div>
-                  <p className="font-display text-lg font-bold">{place}</p>
-                  <p className="text-sm text-white/70">{detail}</p>
+                  <p className="font-display text-2xl leading-tight font-bold text-primary-950">
+                    {place}
+                  </p>
+                  <p className="text-sm text-gray-600">{detail}</p>
                 </div>
               </div>
               {index < legs.length && (
-                <p className="ml-6 border-l-2 border-dashed border-white/30 py-3 pl-9 text-sm font-semibold text-accent-200 sm:ml-0 sm:flex-1 sm:border-0 sm:p-0 sm:pt-3 sm:text-center">
+                <p className="ml-6 border-l-2 border-dashed border-primary-300 py-3 pl-9 text-sm font-semibold text-primary-800 sm:ml-0 sm:flex-1 sm:border-0 sm:p-0 sm:pt-3 sm:text-center">
                   <span
                     aria-hidden="true"
-                    className="mb-2 hidden h-0.5 bg-linear-to-r from-white/5 via-white/50 to-white/5 sm:block"
+                    className="mb-2 hidden h-0.5 bg-primary-300 sm:block"
                   />
                   {legs[index]}
                 </p>
@@ -90,32 +76,39 @@ export default function GettingThere() {
           ))}
         </ol>
 
-        <ul className="mt-12 grid gap-4 md:grid-cols-3">
+        <div className="mt-14 grid gap-5 md:grid-cols-2">
+          <SeaNow />
+          <div className="card p-6 sm:p-8">
+            <FerryFares />
+          </div>
+        </div>
+
+        <ul className="mt-16 grid gap-10 md:grid-cols-3">
           {options.map(({ Icon, title, body, note }) => (
             <li
               key={title}
-              className="flex flex-col rounded-2xl border border-white/15 bg-white/[0.06] p-6 backdrop-blur-sm"
+              className="flex flex-col border-t-2 border-primary-950 pt-5"
             >
-              <span className="inline-flex size-11 items-center justify-center rounded-xl bg-white/10 text-accent-200 ring-1 ring-white/20">
-                <Icon size={22} aria-hidden="true" />
-              </span>
-              <h3 className="mt-4 text-xl font-bold">{title}</h3>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-white/85">
+              <h2 className="flex items-center gap-2.5 text-2xl font-bold text-primary-950">
+                <Icon size={24} aria-hidden="true" />
+                {title}
+              </h2>
+              <p className="mt-3 flex-1 leading-relaxed text-gray-800">
                 {body}
               </p>
-              <p className="mt-4 border-t border-white/15 pt-3 text-xs leading-relaxed text-white/65">
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
                 {note}
               </p>
             </li>
           ))}
         </ul>
 
-        <div className="mt-6 flex flex-wrap items-start justify-between gap-4 rounded-2xl bg-accent-400/15 p-4 ring-1 ring-accent-300/30">
-          <p className="flex max-w-3xl gap-2.5 text-sm leading-relaxed text-white/90">
+        <div className="mt-16 flex flex-wrap items-start justify-between gap-x-10 gap-y-4 border-y border-gray-300 py-6">
+          <p className="flex max-w-3xl gap-3 leading-relaxed text-gray-800">
             <TriangleAlert
-              size={18}
+              size={22}
               aria-hidden="true"
-              className="mt-0.5 shrink-0 text-accent-300"
+              className="mt-0.5 shrink-0 text-accent-700"
             />
             Sailing times, fares, and trips change and are suspended in bad
             weather. Confirm with the shipping line before you travel, and book
@@ -123,7 +116,7 @@ export default function GettingThere() {
           </p>
           <a
             href={gettingThereSource}
-            className="inline-flex items-center gap-1 text-sm font-semibold text-white underline underline-offset-4 hover:text-accent-200"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-primary-700 underline underline-offset-4"
           >
             Source: Municipality of Mogpog
             <ArrowUpRight size={14} aria-hidden="true" />

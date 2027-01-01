@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, FileText, Search } from 'lucide-react';
-import * as LucideIcons from 'lucide-react';
+import { FileText, Search } from 'lucide-react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import {
   getCategorySubcategories,
   serviceCategories,
 } from '../../data/yamlLoader';
+import { contentIcons } from '../../lib/contentIcons';
+import { toneFor } from '../../lib/tones';
 
 const categories = serviceCategories.categories;
 
@@ -38,95 +39,57 @@ export default function ServiceCategories() {
     <section
       aria-labelledby="service-categories-heading"
       lang={i18n.resolvedLanguage}
-      className="portal-container py-16 sm:py-20"
+      className="portal-container pb-10 sm:pb-24"
     >
-      <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
-        <div className="min-w-0 max-w-2xl">
-          <p className="eyebrow">{t('services.eyebrow', 'Service guides')}</p>
-          <h2 id="service-categories-heading" className="section-title mt-2">
+      <div className="flex flex-wrap items-end justify-between gap-5">
+        <div className="max-w-2xl">
+          <h2 id="service-categories-heading" className="section-title">
             {t('services.browse')}
           </h2>
-          <p className="mt-3 text-gray-700">
+          <p className="mt-3 text-lg text-gray-700 max-sm:hidden">
             {t('services.browseDescription')}
           </p>
         </div>
         <Link to="/services" className="btn btn-primary">
+          <Search size={18} aria-hidden="true" />
           {t('services.viewAll')}
-          <ArrowRight size={17} aria-hidden="true" />
         </Link>
       </div>
-      <ul lang="en" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {categories.map(({ category, slug, description, icon }, index) => {
-          const Icon =
-            (LucideIcons[icon as keyof typeof LucideIcons] as
-              | React.ComponentType<{ size?: number; className?: string }>
-              | undefined) ?? FileText;
+      <ul
+        lang="en"
+        className="mt-6 grid grid-cols-2 sm:mt-8 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5"
+      >
+        {categories.map(({ category, slug, icon }, index) => {
+          const Icon = contentIcons[icon] ?? FileText;
           const count = guideCounts[slug];
           return (
-            <li key={slug} className={index === 0 ? 'lg:col-span-2' : ''}>
+            <li key={slug} className="reveal">
               <Link
                 to={`/services?category=${slug}`}
-                className={`group card card-hover flex h-full flex-col p-5 ${
-                  index === 0
-                    ? 'bg-linear-to-br from-primary-50 via-white to-white'
-                    : ''
-                }`}
+                className="card card-hover group flex h-full flex-col justify-between gap-3 p-4 max-[359px]:p-3 sm:min-h-52 sm:gap-5 sm:p-6"
               >
-                <span className="flex items-start justify-between gap-3">
-                  <span className="icon-tile size-11 transition-colors duration-200 group-hover:bg-primary-700 group-hover:text-white">
-                    <Icon size={21} aria-hidden="true" />
-                  </span>
-                  <span className="chip">
+                <span
+                  className={`inline-flex size-11 items-center justify-center rounded-xl sm:size-14 sm:rounded-2xl transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6 ${toneFor(index)}`}
+                >
+                  <Icon size={28} strokeWidth={1.9} aria-hidden="true" />
+                </span>
+                <span>
+                  <h3 className="text-base leading-tight font-bold wrap-anywhere text-primary-950 max-[359px]:text-sm max-[359px]:tracking-tight sm:text-xl">
+                    {category}
+                  </h3>
+                  <p
+                    lang={i18n.resolvedLanguage}
+                    className="mt-1 text-sm text-gray-600 max-sm:hidden"
+                  >
                     {count === undefined
                       ? t('directory.guides')
                       : t('services.guideCount', { count })}
-                  </span>
-                </span>
-                <h3 className="mt-4 text-lg leading-snug font-bold text-gray-900 group-hover:text-primary-800">
-                  {category}
-                </h3>
-                <p className="mt-1.5 flex-1 text-sm leading-relaxed text-gray-600">
-                  {description}
-                </p>
-                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-700">
-                  {t('services.openCategory', 'Open guides')}
-                  <ArrowRight
-                    size={15}
-                    aria-hidden="true"
-                    className="transition-transform duration-200 group-hover:translate-x-0.5"
-                  />
+                  </p>
                 </span>
               </Link>
             </li>
           );
         })}
-        <li>
-          <Link
-            to="/services"
-            className="group flex h-full min-h-44 flex-col justify-between rounded-2xl bg-primary-800 p-5 text-white transition-colors duration-200 hover:bg-primary-900"
-          >
-            <Search size={22} aria-hidden="true" className="text-accent-300" />
-            <span>
-              <span className="block font-display text-lg font-bold">
-                {t('services.cantFind', 'Not sure where to start?')}
-              </span>
-              <span className="mt-1 block text-sm text-white/80">
-                {t(
-                  'services.cantFindBody',
-                  'Search every guide by keyword, topic, or level of government.'
-                )}
-              </span>
-            </span>
-            <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-200">
-              {t('services.viewAll')}
-              <ArrowRight
-                size={15}
-                aria-hidden="true"
-                className="transition-transform duration-200 group-hover:translate-x-0.5"
-              />
-            </span>
-          </Link>
-        </li>
       </ul>
     </section>
   );

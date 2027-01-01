@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ImageOff } from 'lucide-react';
+import { ImageOff, Pause, Play } from 'lucide-react';
 import type { MunicipalitySlug } from '../../data/municipalities';
 import {
   municipalityGalleries,
@@ -22,18 +22,21 @@ export default function MunicipalityPhoto({
     : [municipalityPhotos[slug]];
   const [failed, setFailed] = useState<string[]>([]);
   const [activeIndex, setActiveIndex] = useState(0);
+  // Visitors who ask for less motion start paused but can still press play.
+  const [playing, setPlaying] = useState(
+    () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
   const live = photos.filter(photo => !failed.includes(photo.src));
 
   useEffect(() => {
-    if (photos.length < 2) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!playing || photos.length < 2) return;
 
     const interval = window.setInterval(() => {
       setActiveIndex(index => (index + 1) % photos.length);
     }, 6500);
 
     return () => window.clearInterval(interval);
-  }, [photos.length]);
+  }, [playing, photos.length]);
 
   if (live.length === 0) {
     return (
@@ -98,20 +101,32 @@ export default function MunicipalityPhoto({
         );
       })}
       {live.length > 1 && (
-        <div
-          aria-hidden="true"
-          className="absolute top-4 left-1/2 z-10 flex -translate-x-1/2 gap-1.5"
-        >
-          {live.map((photo, index) => (
-            <span
-              key={photo.src}
-              className={`h-1.5 rounded-full transition-all duration-500 ${
-                index === activeIndex % live.length
-                  ? 'w-5 bg-white'
-                  : 'w-1.5 bg-white/50'
-              }`}
-            />
-          ))}
+        <div className="absolute right-3 bottom-3 z-10 flex items-center gap-3 rounded-lg bg-primary-950/75 pl-3 text-white">
+          <span aria-hidden="true" className="flex gap-1.5">
+            {live.map((photo, index) => (
+              <span
+                key={photo.src}
+                className={`h-1.5 rounded-full transition-all duration-500 ${
+                  index === activeIndex % live.length
+                    ? 'w-5 bg-white'
+                    : 'w-1.5 bg-white/50'
+                }`}
+              />
+            ))}
+          </span>
+          <button
+            type="button"
+            lang="en"
+            onClick={() => setPlaying(!playing)}
+            className="inline-flex min-h-11 items-center gap-2 rounded-lg px-3 text-sm font-semibold hover:bg-white/15 focus-visible:outline-white"
+          >
+            {playing ? (
+              <Pause size={16} aria-hidden="true" />
+            ) : (
+              <Play size={16} aria-hidden="true" />
+            )}
+            {playing ? 'Pause photos' : 'Play photos'}
+          </button>
         </div>
       )}
     </div>

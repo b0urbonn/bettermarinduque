@@ -1,12 +1,5 @@
 import { useEffect, useState } from 'react';
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Building2,
-  Landmark,
-  Scale,
-  Users,
-} from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import ReactMarkdown from 'react-markdown';
@@ -19,12 +12,13 @@ import {
 import { provincialWebsite } from '../../data/province';
 import { loadMarkdownContent } from '../../lib/markdownLoader';
 import { ArticleSkeleton } from '../ui/LoadingSkeleton';
+import OfficialCard from './OfficialCard';
 import GovernmentPage from './GovernmentPage';
 
 const positions = [
-  { key: 'governor', name: leaders.GOVERNOR, Icon: Landmark },
-  { key: 'viceGovernor', name: leaders.VICE_GOVERNOR, Icon: Scale },
-  { key: 'representative', name: leaders.REPRESENTATIVE, Icon: Users },
+  { key: 'governor', name: leaders.GOVERNOR },
+  { key: 'viceGovernor', name: leaders.VICE_GOVERNOR },
+  { key: 'representative', name: leaders.REPRESENTATIVE },
 ] as const;
 
 export default function GovernmentExecutive() {
@@ -58,41 +52,37 @@ export default function GovernmentExecutive() {
         </a>
       }
     >
-      <div className="portal-container space-y-7 py-8 lg:py-10">
+      <div className="portal-container py-14 lg:py-20">
         <section aria-labelledby="government-leadership">
           <p className="eyebrow">
             {t('government.electedEyebrow', 'Leadership')}
           </p>
-          <h2
-            id="government-leadership"
-            className="mt-1 mb-4 font-display text-2xl font-extrabold tracking-tight text-gray-900"
-          >
+          <h2 id="government-leadership" className="section-title">
             {t('government.electedLeaders')}
           </h2>
-          <ul role="list" className="grid gap-4 md:grid-cols-3">
-            {positions.map(({ key, name, Icon }) => (
-              <li key={key} className="card p-5">
-                <span className="icon-tile mb-3">
-                  <Icon size={22} aria-hidden="true" />
-                </span>
-                <p className="text-sm font-semibold text-primary-700">
-                  {t(`government.roles.${key}.title`)}
-                </p>
-                <h3 className="mt-1 font-display text-xl font-extrabold tracking-tight text-gray-900">
-                  {name}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                  {t(`government.roles.${key}.description`)}
-                </p>
+          <ul
+            role="list"
+            className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3"
+          >
+            {positions.map(({ key, name }, index) => (
+              <li key={key}>
+                <OfficialCard
+                  large
+                  heading="h3"
+                  tone={index}
+                  role={t(`government.roles.${key}.title`)}
+                  name={name}
+                  description={t(`government.roles.${key}.description`)}
+                />
               </li>
             ))}
           </ul>
         </section>
 
-        <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_19rem]">
-          <article lang="en" className="card min-w-0 p-4 sm:p-6">
+        <div className="mt-16 grid items-start gap-12 lg:mt-24 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-16">
+          <article lang="en" className="min-w-0">
             {article !== undefined ? (
-              <div className="prose prose-gray max-w-none motion-safe:animate-fade-in prose-headings:tracking-tight prose-h2:mt-7 prose-h2:mb-3 prose-a:text-primary-700 prose-table:my-0 prose-th:px-3 prose-th:py-2 prose-td:px-3 prose-td:py-2 [&>:first-child]:mt-0">
+              <div className="prose prose-lg prose-gray max-w-none motion-safe:animate-fade-in prose-headings:font-display prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-primary-950 prose-h2:mt-12 prose-h2:mb-3 prose-a:text-primary-700 prose-table:my-0 prose-th:py-3 prose-td:py-3 [&>:first-child]:mt-0">
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm]}
                   components={{
@@ -101,18 +91,14 @@ export default function GovernmentExecutive() {
                         role="region"
                         aria-label="Municipal mayors and vice mayors"
                         tabIndex={0}
-                        className="overflow-x-auto rounded-lg border border-gray-200"
+                        className="card overflow-x-auto px-5 py-2"
                       >
                         <table className="min-w-[25rem] text-left">
                           {children}
                         </table>
                       </div>
                     ),
-                    th: ({ children }) => (
-                      <th scope="col" className="bg-primary-50">
-                        {children}
-                      </th>
-                    ),
+                    th: ({ children }) => <th scope="col">{children}</th>,
                   }}
                 >
                   {article}
@@ -131,25 +117,25 @@ export default function GovernmentExecutive() {
 
           <aside
             aria-labelledby="government-executive-resources"
-            className="card p-5"
+            className="card p-6 lg:sticky lg:top-28"
           >
-            <span className="icon-tile mb-3">
-              <Building2 size={21} aria-hidden="true" />
-            </span>
             <h2
               id="government-executive-resources"
-              className="font-display text-lg font-extrabold tracking-tight text-gray-900"
+              className="font-display text-2xl font-bold text-primary-950"
             >
               {t('government.capitol')}
             </h2>
-            <p className="mt-1 text-sm text-gray-700">
+            <p className="mt-2 text-gray-700">
               Capitol Compound, Brgy. Santol, Boac 4900
             </p>
-            <ul role="list" className="mt-3 divide-y divide-primary-100">
+            <ul
+              role="list"
+              className="mt-4 divide-y divide-gray-200 border-t border-gray-200"
+            >
               <li>
                 <a
                   href={officeDirectory}
-                  className="portal-link inline-flex min-h-11 items-center gap-2 text-sm font-semibold"
+                  className="portal-link inline-flex min-h-11 items-center gap-2 py-2 font-semibold"
                 >
                   {t('government.fullDirectory')}{' '}
                   <ArrowUpRight
@@ -162,7 +148,7 @@ export default function GovernmentExecutive() {
               <li>
                 <Link
                   to={governmentPaths.legislative}
-                  className="portal-link inline-flex min-h-11 items-center gap-2 text-sm font-semibold"
+                  className="portal-link inline-flex min-h-11 items-center gap-2 py-2 font-semibold"
                 >
                   {t('government.legislative.link')}{' '}
                   <ArrowRight

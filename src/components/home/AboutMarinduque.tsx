@@ -1,10 +1,4 @@
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Drama,
-  Music,
-  PartyPopper,
-} from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router';
 import morionesParade from '../../assets/marinduque-moriones-parade.jpg';
 import { festivalSource } from '../../data/municipalityGuides';
@@ -62,7 +56,6 @@ const milestones = [
 
 const heritage = [
   {
-    Icon: Drama,
     title: 'Moryonan',
     detail: 'Holy Week',
     description:
@@ -71,7 +64,6 @@ const heritage = [
     url: 'https://www.nationalmuseum.gov.ph/exhibitions/nm-marinduque-romblon-area-museum/moryonan/',
   },
   {
-    Icon: Music,
     title: 'Kalutang',
     detail: 'Traditional music',
     description:
@@ -80,7 +72,6 @@ const heritage = [
     url: 'https://www.nationalmuseum.gov.ph/2022/04/29/kalutang-marinduques-traditional-musical-instrument/',
   },
   {
-    Icon: PartyPopper,
     title: 'Town festivals',
     detail: 'All year',
     description:
@@ -92,108 +83,110 @@ const heritage = [
 
 export default function AboutMarinduque() {
   return (
-    <section
-      id="history"
-      aria-labelledby="history-heading"
-      className="bg-sand-50"
-    >
-      <div className="portal-container py-16 sm:py-20">
-        <div className="max-w-2xl">
-          <p className="eyebrow">Heritage</p>
-          <h2 id="history-heading" className="section-title mt-2">
-            History and culture
+    <>
+      <section aria-labelledby="milestones" className="bg-sand-100">
+        <div className="portal-container py-16 sm:py-24">
+          <h2 id="milestones" className="section-title">
+            Milestones through time
           </h2>
-          <p className="mt-3 text-gray-700">
-            The events that shaped Marinduque and the traditions its communities
-            carry on today.
-          </p>
-        </div>
-        <div className="mt-10 grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-14">
-          <div>
-            <h3 className="mb-6 text-xl font-bold">Milestones through time</h3>
-            <ol className="relative space-y-6 before:absolute before:top-2 before:bottom-2 before:left-[1.4rem] before:w-0.5 before:bg-linear-to-b before:from-primary-300 before:via-primary-200 before:to-transparent">
-              {milestones.map(milestone => (
-                <li key={milestone.year} className="relative flex gap-5">
-                  <span className="relative z-10 inline-flex h-11 w-12 shrink-0 items-center justify-center rounded-xl bg-white font-display text-sm font-extrabold tabular-nums text-primary-800 shadow-sm ring-1 ring-primary-100">
-                    {milestone.year}
-                  </span>
-                  <div className="card flex-1 p-4 sm:p-5">
-                    <h4 className="font-bold text-gray-900">
-                      {milestone.title}
-                    </h4>
-                    <p className="mt-1.5 text-sm leading-relaxed text-gray-700">
-                      {milestone.description}
-                    </p>
-                    {'to' in milestone && milestone.to ? (
-                      <Link
-                        to={milestone.to}
-                        className="portal-link mt-2 inline-flex items-center gap-1 text-sm font-semibold"
-                      >
-                        {milestone.source}
-                        <ArrowRight size={13} aria-hidden="true" />
-                      </Link>
-                    ) : (
-                      <a
-                        href={milestone.url}
-                        className="portal-link mt-2 inline-flex items-center gap-1 text-sm"
-                      >
-                        {milestone.source}
-                        <ArrowUpRight size={13} aria-hidden="true" />
-                      </a>
-                    )}
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div>
-            <h3 className="mb-6 text-xl font-bold">Living heritage</h3>
-            <figure className="relative mb-4 overflow-hidden rounded-2xl">
-              <img
-                src={morionesParade}
-                alt="Morions in carved masks and Roman soldier costumes during a Holy Week parade in Marinduque"
-                loading="lazy"
-                className="aspect-[16/9] w-full object-cover"
-              />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/70 to-transparent p-4 pt-10 text-xs text-white/90">
-                Moriones parade ·{' '}
-                <a href="/image-credits.html" className="underline">
-                  Photo credits
-                </a>
-              </figcaption>
-            </figure>
-            <div className="space-y-4">
-              {heritage.map(
-                ({ Icon, title, detail, description, source, url }) => (
-                  <article key={title} className="card p-5">
-                    <div className="flex items-center gap-3">
-                      <span className="icon-tile">
-                        <Icon size={20} aria-hidden="true" />
-                      </span>
-                      <div>
-                        <h4 className="font-bold text-gray-900">{title}</h4>
-                        <p className="text-xs font-semibold tracking-wide text-accent-700 uppercase">
-                          {detail}
-                        </p>
-                      </div>
-                    </div>
-                    <p className="mt-3 text-sm leading-relaxed text-gray-700">
-                      {description}
-                    </p>
-                    <a
-                      href={url}
-                      className="portal-link mt-2 inline-flex items-center gap-1 text-sm"
+          <ol className="mt-10 sm:mt-14">
+            {milestones.map(milestone => (
+              <li
+                key={milestone.year}
+                className="group grid grid-cols-[1.25rem_minmax(0,1fr)] gap-x-5 md:grid-cols-[11rem_1.25rem_minmax(0,1fr)] md:gap-x-8"
+              >
+                <p className="col-start-2 font-display text-5xl leading-none font-bold tracking-tight text-primary-700 tabular-nums md:col-start-1 md:row-start-1 md:text-right md:text-6xl">
+                  {milestone.year}
+                </p>
+                <span
+                  aria-hidden="true"
+                  className="relative col-start-1 row-span-2 row-start-1 md:col-start-2 md:row-span-1"
+                >
+                  <span className="absolute top-4 -bottom-4 left-1/2 w-0.5 -translate-x-1/2 bg-primary-500 draw-down group-last:hidden md:top-7 md:-bottom-7" />
+                  <span className="absolute top-4 left-1/2 size-4 -translate-x-1/2 rounded-full bg-primary-900 ring-4 ring-sand-100 group-last:bg-accent-300 md:top-6" />
+                </span>
+                <div className="col-start-2 max-w-2xl pt-3 pb-12 group-last:pb-0 md:col-start-3 md:pt-3.5 md:pb-16">
+                  <h3 className="text-2xl font-bold text-primary-950 sm:text-3xl">
+                    {milestone.title}
+                  </h3>
+                  <p className="mt-3 leading-relaxed text-gray-800">
+                    {milestone.description}
+                  </p>
+                  {'to' in milestone && milestone.to ? (
+                    <Link
+                      to={milestone.to}
+                      className="portal-link mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold"
                     >
-                      {source}
-                      <ArrowUpRight size={13} aria-hidden="true" />
+                      {milestone.source}
+                      <ArrowRight size={16} aria-hidden="true" />
+                    </Link>
+                  ) : (
+                    <a
+                      href={milestone.url}
+                      className="portal-link mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm"
+                    >
+                      {milestone.source}
+                      <ArrowUpRight
+                        size={16}
+                        className="shrink-0"
+                        aria-hidden="true"
+                      />
                     </a>
-                  </article>
-                )
-              )}
-            </div>
-          </div>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section
+        aria-labelledby="living-heritage"
+        className="portal-container py-16 sm:py-24"
+      >
+        <h2 id="living-heritage" className="section-title">
+          Living heritage
+        </h2>
+        <figure className="mt-8 sm:mt-10">
+          <img
+            src={morionesParade}
+            alt="Morions in carved masks and Roman soldier costumes during a Holy Week parade in Marinduque"
+            loading="lazy"
+            className="aspect-[4/3] w-full rounded-xl object-cover sm:aspect-[2/1]"
+          />
+          <figcaption className="mt-3 text-sm text-gray-700">
+            Moriones parade ·{' '}
+            <a href="/image-credits.html" className="portal-link">
+              Photo credits
+            </a>
+          </figcaption>
+        </figure>
+        <ul className="mt-12 border-b border-gray-300 sm:mt-16">
+          {heritage.map(({ title, detail, description, source, url }) => (
+            <li
+              key={title}
+              className="grid gap-3 border-t border-gray-300 py-8 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-16"
+            >
+              <div>
+                <h3 className="text-2xl font-bold text-primary-950">{title}</h3>
+                <p className="mt-1 text-sm font-semibold text-accent-700">
+                  {detail}
+                </p>
+              </div>
+              <div className="max-w-2xl">
+                <p className="leading-relaxed text-gray-800">{description}</p>
+                <a
+                  href={url}
+                  className="portal-link mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm"
+                >
+                  {source}
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
   );
 }

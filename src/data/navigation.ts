@@ -19,7 +19,15 @@ export const repoUrl = 'https://github.com/b0urbonn/bettermarinduque';
 export const contributorsUrl = `${repoUrl}/graphs/contributors`;
 
 export const footerNavigation = [
-  { title: 'Explore', links: mainNavigation },
+  {
+    title: 'Explore',
+    links: [
+      ...mainNavigation,
+      { label: 'Getting to Marinduque', href: '/visit' },
+      { label: 'History and culture', href: '/history' },
+      { label: 'BetterGov.ph tools', href: '/tools' },
+    ],
+  },
   {
     title: 'The project',
     links: [

@@ -1,75 +1,31 @@
-import {
-  ArrowRight,
-  Building2,
-  ContactRound,
-  Mail,
-  MapPin,
-  Phone,
-  Scale,
-} from 'lucide-react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { municipalities } from '../../data/municipalities';
 import {
-  governmentPaths,
   provincialBoard,
   provincialOffices,
 } from '../../data/governmentDirectory';
 import { municipalityGuides } from '../../data/municipalityGuides';
 import leaders from '../../../content/government/departments/executive.json';
-
-function PhoneLink({ number }: { number: string }) {
-  return (
-    <a
-      href={`tel:${number.replace(/\D/g, '').replace(/^0/, '+63')}`}
-      className="portal-link inline-flex min-h-11 items-center gap-2 text-sm"
-    >
-      <Phone size={16} aria-hidden="true" />
-      {number}
-    </a>
-  );
-}
-
-function MailLink({ email, name }: { email: string; name: string }) {
-  const { t } = useTranslation();
-  return (
-    <a
-      href={`mailto:${email}`}
-      aria-label={t('government.emailOffice', { name })}
-      className="portal-link inline-flex min-h-11 items-center gap-2 text-sm"
-    >
-      <Mail size={16} aria-hidden="true" />
-      {t('government.email')}
-    </a>
-  );
-}
-
-function SectionLabel({
-  Icon,
-  children,
-}: {
-  Icon: typeof Building2;
-  children: string;
-}) {
-  return (
-    <p className="eyebrow flex items-center gap-2">
-      <Icon size={15} aria-hidden="true" className="text-primary-700" />
-      {children}
-    </p>
-  );
-}
+import { MailLink, PhoneLink } from './ContactLinks';
+import TownMap from '../brand/TownMap';
+import DirectorySection from './DirectorySection';
+import OfficialCard from './OfficialCard';
 
 export default function OfficialsDirectory() {
   const { t, i18n } = useTranslation();
   const hon = t('government.tree.hon');
+  const governorOffice = provincialOffices.find(
+    office => office.key === 'governor'
+  );
 
   const executives = [
     {
       role: t('government.roles.governor.title'),
       name: leaders.GOVERNOR,
       description: t('government.roles.governor.description'),
-      phone: provincialOffices.find(office => office.key === 'governor')?.phone,
-      email: provincialOffices.find(office => office.key === 'governor')?.email,
+      phone: governorOffice?.phone,
+      email: governorOffice?.email,
     },
     {
       role: t('government.roles.viceGovernor.title'),
@@ -91,187 +47,131 @@ export default function OfficialsDirectory() {
     <section
       aria-labelledby="officials-directory-heading"
       lang={i18n.resolvedLanguage}
-      className="portal-container space-y-10 pb-10"
+      className="bg-sand-100"
     >
-      <div>
-        <p className="eyebrow">
-          {t('government.directoryEyebrow', 'Who’s who')}
-        </p>
-        <h2
-          id="officials-directory-heading"
-          className="mt-1 font-display text-2xl font-extrabold tracking-tight text-gray-900"
-        >
-          {t('government.tree.heading')}
-        </h2>
-        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-gray-600">
-          {t('government.tree.description')}
-        </p>
-      </div>
-
-      <section aria-labelledby="officials-executive">
-        <SectionLabel Icon={Building2}>
-          {t('government.executive.branch')}
-        </SectionLabel>
-        <h3
-          id="officials-executive"
-          className="mt-1 font-display text-xl font-extrabold tracking-tight text-gray-900"
-        >
-          {t('government.tree.executiveTitle')}
-        </h3>
-        <p className="mt-1 text-sm text-gray-600">
-          {t('government.tree.executiveSub')}
-        </p>
-        <ul
-          role="list"
-          className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-        >
-          {executives.map(({ role, name, description, phone, email }) => (
-            <li key={role} className="card flex min-w-0 flex-col p-4">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-gray-600">
-                {role}
-              </p>
-              <h4 className="mt-1 font-bold text-gray-900">
-                {hon} {name}
-              </h4>
-              <p className="mt-1 flex-1 text-sm leading-relaxed text-gray-700">
-                {description}
-              </p>
-              {(phone || email) && (
-                <div className="mt-2 flex flex-wrap gap-x-4 border-t border-gray-200">
-                  {phone && <PhoneLink number={phone} />}
-                  {email && <MailLink email={email} name={name} />}
-                </div>
-              )}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="officials-legislative">
-        <SectionLabel Icon={Scale}>
-          {t('government.legislative.branch')}
-        </SectionLabel>
-        <h3
-          id="officials-legislative"
-          className="mt-1 font-display text-xl font-extrabold tracking-tight text-gray-900"
-        >
-          {t('government.legislative.title')}
-        </h3>
-        <p className="mt-1 text-sm text-gray-600">
-          {t('government.tree.legislativeSub')}
-        </p>
-        <ul
-          role="list"
-          className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-        >
-          {boardMembers.map(({ name, description }) => (
-            <li key={name} className="card p-4">
-              <h4 className="font-bold text-gray-900">
-                {hon} {name}
-              </h4>
-              <p className="mt-1 text-sm leading-relaxed text-gray-700">
-                {description}
-              </p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="officials-offices">
-        <SectionLabel Icon={ContactRound}>
-          {t('government.provincialOffices')}
-        </SectionLabel>
-        <div className="mt-1 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
-          <div>
-            <h3
-              id="officials-offices"
-              className="font-display text-xl font-extrabold tracking-tight text-gray-900"
-            >
-              {t('government.tree.officesTitle')}
-            </h3>
-            <p className="mt-1 text-sm text-gray-600">
-              {t('government.tree.officesSub')}
-            </p>
-          </div>
-          <Link
-            to={governmentPaths.offices}
-            className="portal-link inline-flex min-h-11 items-center gap-2 text-sm font-semibold"
-          >
-            {t('government.findOffice')}
-            <ArrowRight size={15} aria-hidden="true" />
-          </Link>
+      <div className="portal-container space-y-14 py-14 lg:space-y-20 lg:py-20">
+        <div className="max-w-3xl">
+          <p className="eyebrow">
+            {t('government.directoryEyebrow', 'Who’s who')}
+          </p>
+          <h2 id="officials-directory-heading" className="section-title">
+            {t('government.tree.heading')}
+          </h2>
+          <p className="mt-4 text-lg text-gray-700">
+            {t('government.tree.description')}
+          </p>
         </div>
-        <ul
-          role="list"
-          className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-        >
-          {provincialOffices.map(({ key, phone, email }) => {
-            const name = t(`government.office.${key}.name`);
-            return (
-              <li key={key} className="card flex min-w-0 flex-col p-4">
-                <h4 className="flex-1 font-bold text-gray-900">{name}</h4>
-                <div className="mt-2 flex flex-wrap gap-x-4 border-t border-gray-200">
-                  {phone && <PhoneLink number={phone} />}
-                  <MailLink email={email} name={name} />
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
 
-      <section aria-labelledby="officials-municipal">
-        <SectionLabel Icon={MapPin}>{t('levels.municipal')}</SectionLabel>
-        <h3
-          id="officials-municipal"
-          className="mt-1 font-display text-xl font-extrabold tracking-tight text-gray-900"
+        <DirectorySection
+          level={3}
+          headingId="officials-executive"
+          eyebrow={t('government.executive.branch')}
+          title={t('government.tree.executiveTitle')}
+          description={t('government.tree.executiveSub')}
         >
-          {t('government.tree.municipalTitle')}
-        </h3>
-        <p className="mt-1 text-sm text-gray-600">
-          {t('government.tree.municipalSub', {
+          <ul
+            role="list"
+            className="grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3"
+          >
+            {executives.map(
+              ({ role, name, description, phone, email }, index) => (
+                <li key={role}>
+                  <OfficialCard
+                    large
+                    tone={index}
+                    role={role}
+                    prefix={hon}
+                    name={name}
+                    description={description}
+                  >
+                    {(phone || email) && (
+                      <>
+                        {phone && <PhoneLink number={phone} />}
+                        {email && <MailLink email={email} name={name} />}
+                      </>
+                    )}
+                  </OfficialCard>
+                </li>
+              )
+            )}
+          </ul>
+        </DirectorySection>
+
+        <DirectorySection
+          level={3}
+          headingId="officials-legislative"
+          eyebrow={t('government.legislative.branch')}
+          title={t('government.legislative.title')}
+          description={t('government.tree.legislativeSub')}
+        >
+          <ul
+            role="list"
+            className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            {boardMembers.map(({ name, description, group }) => (
+              <li key={name}>
+                <OfficialCard
+                  tone={['district1', 'district2', 'exOfficio'].indexOf(group)}
+                  prefix={hon}
+                  name={name}
+                  description={description}
+                />
+              </li>
+            ))}
+          </ul>
+        </DirectorySection>
+
+        <DirectorySection
+          level={3}
+          headingId="officials-municipal"
+          eyebrow={t('levels.municipal')}
+          title={t('government.tree.municipalTitle')}
+          description={t('government.tree.municipalSub', {
             count: municipalities.length,
           })}
-        </p>
-        <ul
-          role="list"
-          className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
         >
-          {municipalities.map(town => {
-            const guide =
-              municipalityGuides[town.slug as keyof typeof municipalityGuides];
-            return (
-              <li key={town.slug} className="card flex min-w-0 flex-col p-4">
-                <h4 className="font-display font-extrabold tracking-tight text-primary-900">
-                  {town.name}
-                </h4>
-                <p className="mt-0.5 text-xs text-gray-600">
-                  {town.slug === 'boac' && <>{t('towns.capital')} · </>}
-                  {town.barangays} {t('hero.stats.barangays').toLowerCase()}
-                </p>
-                <p className="mt-2 text-sm">
-                  <span className="block font-mono text-xs font-bold uppercase tracking-widest text-gray-600">
+          <ul
+            role="list"
+            className="grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            {municipalities.map(town => (
+              <li key={town.slug} className="card flex min-w-0 flex-col p-5">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <h4 className="text-2xl font-extrabold tracking-tight text-primary-950">
+                      {town.name}
+                    </h4>
+                    <p className="text-sm text-gray-700">
+                      {town.slug === 'boac' && <>{t('towns.capital')} · </>}
+                      {town.barangays} {t('hero.stats.barangays').toLowerCase()}
+                    </p>
+                  </div>
+                  <TownMap code={town.code} className="size-16" />
+                </div>
+                <p className="mt-2 flex-1 text-lg">
+                  <span className="text-gray-700">
                     {t('government.tree.mayor')}
-                  </span>
-                  <span className="font-semibold text-gray-900">
+                  </span>{' '}
+                  <span className="font-bold text-primary-950">
                     {town.mayor}
                   </span>
                 </p>
-                <div className="mt-2 flex flex-wrap gap-x-4 border-t border-gray-200">
-                  {guide && <PhoneLink number={guide.municipalOffice} />}
+                <div className="mt-4 flex flex-wrap gap-2">
+                  <PhoneLink
+                    number={municipalityGuides[town.slug].municipalOffice}
+                  />
                   <Link
                     to={`/municipalities/${town.slug}`}
-                    className="portal-link inline-flex min-h-11 items-center gap-1 text-sm"
+                    className="btn btn-secondary px-4"
                   >
                     {t('towns.openGuide')}
-                    <ArrowRight size={15} aria-hidden="true" />
                   </Link>
                 </div>
               </li>
-            );
-          })}
-        </ul>
-      </section>
+            ))}
+          </ul>
+        </DirectorySection>
+      </div>
     </section>
   );
 }

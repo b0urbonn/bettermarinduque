@@ -1,10 +1,11 @@
-import Hero, { ProvinceFacts } from '../components/sections/Hero';
+import Hero from '../components/sections/Hero';
 import QuickTasks from '../components/home/QuickTasks';
 import ServiceCategories from '../components/home/ServiceCategories';
-import AboutMarinduque from '../components/home/AboutMarinduque';
+import ExploreIsland from '../components/home/ExploreIsland';
 import Municipalities from '../components/home/Municipalities';
 import Hotlines from '../components/home/Hotlines';
-import GettingThere from '../components/home/GettingThere';
+import TodayOnIsland from '../components/home/TodayOnIsland';
+import ToolsPreview from '../components/home/ToolsPreview';
 import SEO from '../components/SEO';
 
 export default function Home() {
@@ -17,12 +18,12 @@ export default function Home() {
       />
       <Hero />
       <QuickTasks />
+      <TodayOnIsland />
       <ServiceCategories />
-      <Municipalities />
       <Hotlines />
-      <GettingThere />
-      <ProvinceFacts />
-      <AboutMarinduque />
+      <Municipalities />
+      <ExploreIsland />
+      <ToolsPreview />
     </>
   );
 }

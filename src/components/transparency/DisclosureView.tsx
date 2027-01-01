@@ -1,6 +1,5 @@
 import { ExternalLink } from 'lucide-react';
 import type { DisclosureTopic } from '../../data/transparency';
-import { Heading } from '../ui/Heading';
 import Section from '../ui/Section';
 import AmountBar from './AmountBar';
 
@@ -9,12 +8,17 @@ const pesos = new Intl.NumberFormat('en-PH', {
   currency: 'PHP',
 });
 
+const amountStyle =
+  'font-display text-2xl font-bold tracking-tight text-primary-950 sm:text-3xl';
+const linkStyle =
+  'inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2';
+
 export default function DisclosureView({ topic }: { topic: DisclosureTopic }) {
   return (
     <>
       <Section>
-        <Heading level={2}>Selected public records</Heading>
-        <ul className="grid gap-4 md:grid-cols-2">
+        <h2 className="section-title">Selected public records</h2>
+        <ul className="mt-8 space-y-4">
           {topic.records.map(record => {
             const { comparison } = record;
             const maximum = Math.max(
@@ -23,89 +27,93 @@ export default function DisclosureView({ topic }: { topic: DisclosureTopic }) {
             );
 
             return (
-              <li key={record.title} className="card flex flex-col p-5 sm:p-6">
-                <p className="eyebrow">{record.period}</p>
-                <h3 className="mt-1 font-display text-xl font-extrabold tracking-tight text-gray-900">
-                  {record.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                  {record.description}
-                </p>
-                {comparison && (
-                  <figure className="mt-4">
-                    <figcaption className="text-sm font-semibold text-gray-900">
-                      {comparison.title}
-                    </figcaption>
-                    <dl className="mt-3 space-y-3">
-                      {comparison.figures.map(figure => (
+              <li
+                key={record.title}
+                className="card grid gap-x-14 gap-y-6 p-6 sm:p-8 lg:grid-cols-2"
+              >
+                <div>
+                  <p className="eyebrow">{record.period}</p>
+                  <h3 className="mt-1 font-display text-2xl leading-tight font-bold text-primary-950">
+                    {record.title}
+                  </h3>
+                  <p className="mt-3 max-w-prose text-gray-700">
+                    {record.description}
+                  </p>
+                </div>
+                <div className="space-y-6">
+                  {comparison && (
+                    <figure>
+                      <figcaption className="font-semibold text-gray-900">
+                        {comparison.title}
+                      </figcaption>
+                      <dl className="mt-3 space-y-5">
+                        {comparison.figures.map(figure => (
+                          <div key={figure.label}>
+                            <dt className="text-sm text-gray-700">
+                              {figure.label}
+                            </dt>
+                            <dd>
+                              <div className={amountStyle}>
+                                {pesos.format(figure.amount)}
+                              </div>
+                              <AmountBar
+                                amount={figure.amount}
+                                maximum={maximum}
+                                className="mt-2"
+                              />
+                            </dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </figure>
+                  )}
+                  {record.figures && (
+                    <dl className="space-y-4">
+                      {record.figures.map(figure => (
                         <div key={figure.label}>
                           <dt className="text-sm text-gray-700">
                             {figure.label}
                           </dt>
-                          <dd className="space-y-1 text-sm font-semibold tabular-nums text-gray-900">
-                            <div>{pesos.format(figure.amount)}</div>
-                            <AmountBar
-                              amount={figure.amount}
-                              maximum={maximum}
-                            />
+                          <dd className={amountStyle}>
+                            {pesos.format(figure.amount)}
                           </dd>
                         </div>
                       ))}
                     </dl>
-                  </figure>
-                )}
-                {record.figures && (
-                  <dl className="mt-4 grid gap-3 rounded-lg bg-primary-50 p-4 sm:grid-cols-2">
-                    {record.figures.map(figure => (
-                      <div key={figure.label}>
-                        <dt className="text-sm text-gray-700">
-                          {figure.label}
-                        </dt>
-                        <dd className="font-semibold tabular-nums text-gray-900">
-                          {pesos.format(figure.amount)}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
-                <ul className="mt-auto space-y-3 pt-4 text-sm">
-                  {[record.source, ...(record.relatedSources ?? [])].map(
-                    source => (
-                      <li key={source.url}>
-                        <p className="text-gray-700">{source.publisher}</p>
-                        <a
-                          href={source.url}
-                          className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
-                        >
-                          {source.title}
-                          <ExternalLink
-                            className="h-4 w-4 shrink-0"
-                            aria-hidden="true"
-                          />
-                        </a>
-                      </li>
-                    )
                   )}
-                </ul>
+                  <ul className="space-y-3 rounded-2xl bg-sand-100 p-4 text-sm">
+                    {[record.source, ...(record.relatedSources ?? [])].map(
+                      source => (
+                        <li key={source.url}>
+                          <p className="text-gray-700">{source.publisher}</p>
+                          <a href={source.url} className={linkStyle}>
+                            {source.title}
+                            <ExternalLink
+                              className="size-4 shrink-0"
+                              aria-hidden="true"
+                            />
+                          </a>
+                        </li>
+                      )
+                    )}
+                  </ul>
+                </div>
               </li>
             );
           })}
         </ul>
       </Section>
-      <Section className="border-t border-gray-200 bg-sand-50">
-        <Heading level={2}>Find more records</Heading>
-        <p className="mb-4 max-w-3xl text-gray-600">{topic.nextSteps}</p>
-        <ul className="space-y-4">
+      <Section className="pt-0 md:pt-0">
+        <h2 className="section-title">Find more records</h2>
+        <p className="mt-4 max-w-3xl text-gray-700">{topic.nextSteps}</p>
+        <ul className="mt-8 grid gap-4 md:grid-cols-2">
           {topic.directories.map(directory => (
-            <li key={directory.url}>
-              <a
-                href={directory.url}
-                className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
-              >
+            <li key={directory.url} className="card p-5">
+              <a href={directory.url} className={linkStyle}>
                 {directory.name}
-                <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
               </a>
-              <p className="mt-1 text-sm text-gray-700">
+              <p className="mt-1 max-w-3xl text-gray-700">
                 {directory.description}
               </p>
             </li>

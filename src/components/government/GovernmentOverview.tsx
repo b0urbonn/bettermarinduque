@@ -1,12 +1,11 @@
 import {
   ArrowRight,
   ArrowUpRight,
-  BookOpen,
+  BookOpenCheck,
   Building2,
-  ContactRound,
+  Home,
   Landmark,
   MapPin,
-  Scale,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
@@ -16,19 +15,19 @@ import {
   localGovernmentCode,
 } from '../../data/governmentDirectory';
 import leaders from '../../../content/government/departments/executive.json';
+import { toneFor } from '../../lib/tones';
+import DirectorySection from './DirectorySection';
 import GovernmentPage from './GovernmentPage';
 import OfficialsDirectory from './OfficialsDirectory';
 
 const branches = [
   {
     key: 'executive',
-    Icon: Building2,
     roles: ['governor', 'departments'],
     leader: leaders.GOVERNOR,
   },
   {
     key: 'legislative',
-    Icon: Scale,
     roles: ['viceGovernor', 'board'],
     leader: leaders.VICE_GOVERNOR,
   },
@@ -38,27 +37,27 @@ const resources = [
   {
     key: 'offices',
     href: governmentPaths.offices,
-    Icon: ContactRound,
     external: false,
+    Icon: Building2,
   },
   {
     key: 'charter',
     href: citizenCharter,
-    Icon: BookOpen,
     external: true,
+    Icon: BookOpenCheck,
   },
   {
     key: 'towns',
     href: governmentPaths.offices + '#municipal-offices',
-    Icon: MapPin,
     external: false,
+    Icon: MapPin,
   },
 ] as const;
 
 const localLevels = [
-  { key: 'provincial', Icon: Landmark, href: '#government-structure' },
-  { key: 'municipal', Icon: Building2, href: '/municipalities' },
-  { key: 'barangay', Icon: MapPin, href: '/municipalities' },
+  { key: 'provincial', href: '#government-structure', Icon: Landmark },
+  { key: 'municipal', href: '/municipalities', Icon: Building2 },
+  { key: 'barangay', href: '/municipalities', Icon: Home },
 ] as const;
 
 export default function GovernmentOverview() {
@@ -75,206 +74,135 @@ export default function GovernmentOverview() {
         </Link>
       }
     >
-      <div className="portal-container grid items-start gap-7 py-8 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-8 lg:py-10">
-        <div className="min-w-0 space-y-8">
-          <section aria-labelledby="government-levels">
-            <p className="eyebrow">
-              {t('government.levels.eyebrow', 'Who governs')}
-            </p>
-            <h2
-              id="government-levels"
-              className="mt-1 font-display text-2xl font-extrabold tracking-tight text-gray-900"
-            >
-              {t('government.levels.title')}
-            </h2>
-            <p className="mt-2 text-gray-600">
-              {t('government.levels.description')}
-            </p>
-            <ol className="mt-4 grid gap-3 sm:grid-cols-3">
-              {localLevels.map(({ key, Icon, href }) => (
-                <li key={key}>
-                  <Link
-                    to={href}
-                    className="group card card-hover flex h-full flex-col p-4"
+      <div className="portal-container space-y-16 py-14 lg:space-y-24 lg:py-20">
+        <DirectorySection
+          headingId="government-levels"
+          eyebrow={t('government.levels.eyebrow', 'Who governs')}
+          title={t('government.levels.title')}
+          description={t('government.levels.description')}
+        >
+          <ol className="grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3">
+            {localLevels.map(({ key, href, Icon }, index) => (
+              <li key={key}>
+                <Link
+                  to={href}
+                  className="card card-hover group flex h-full flex-col p-6"
+                >
+                  <span
+                    className={`inline-flex size-14 items-center justify-center rounded-2xl ${toneFor(index)}`}
                   >
-                    <span className="flex items-center gap-2.5">
-                      <span className="icon-tile size-10">
-                        <Icon size={18} aria-hidden="true" />
-                      </span>
-                      <span className="font-display font-bold text-gray-900 group-hover:text-primary-800">
-                        {t(`levels.${key}`)}
-                      </span>
-                    </span>
-                    <span className="mt-3 font-mono text-xs font-semibold tracking-widest text-primary-700 uppercase">
-                      {t(`government.levels.${key}.count`)}
-                    </span>
-                    <span className="mt-1.5 flex-1 text-sm leading-relaxed text-gray-600">
-                      {t(`government.levels.${key}.description`)}
-                    </span>
-                    <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary-700">
-                      {t(`government.levels.${key}.link`)}
-                      <ArrowRight
-                        size={15}
-                        aria-hidden="true"
-                        className="transition-transform duration-200 group-hover:translate-x-0.5"
-                      />
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </section>
-          <section aria-labelledby="government-structure">
-            <p className="eyebrow">
-              {t('government.structureEyebrow', 'Organization')}
-            </p>
-            <h2
-              id="government-structure"
-              className="mt-1 font-display text-2xl font-extrabold tracking-tight text-gray-900"
-            >
-              {t('government.structure')}
-            </h2>
-            <p className="mt-2 text-gray-600">
-              {t('government.structureDescription')}
-            </p>
-            <div className="mt-5 rounded-2xl border border-primary-100 bg-primary-50/80 p-3 sm:p-6">
-              <ul role="list">
-                <li>
-                  <div className="inline-flex items-center gap-3 rounded-xl bg-primary-950 px-4 py-3 font-display font-bold text-white sm:mx-auto sm:flex sm:w-fit">
-                    <Landmark
-                      className="size-5 shrink-0 text-primary-200"
+                    <Icon size={28} aria-hidden="true" />
+                  </span>
+                  <span className="mt-5 text-3xl font-extrabold tracking-tight text-primary-950">
+                    {t(`government.levels.${key}.count`)}
+                  </span>
+                  <span className="font-semibold text-primary-700">
+                    {t(`levels.${key}`)}
+                  </span>
+                  <span className="mt-3 flex-1 text-base text-gray-700">
+                    {t(`government.levels.${key}.description`)}
+                  </span>
+                  <span className="mt-5 inline-flex items-center gap-2 font-semibold text-primary-700 group-hover:underline">
+                    {t(`government.levels.${key}.link`)}
+                    <ArrowRight
+                      size={17}
+                      className="shrink-0"
                       aria-hidden="true"
                     />
-                    {t('government.title')}
-                  </div>
-                  <ul
-                    role="list"
-                    className="relative ml-4 grid pl-5 sm:ml-0 sm:grid-cols-2 sm:pt-8 sm:pl-0 sm:before:absolute sm:before:top-0 sm:before:left-1/2 sm:before:h-4 sm:before:border-l-2 sm:before:border-primary-300 sm:after:absolute sm:after:inset-x-1/4 sm:after:top-4 sm:after:border-t-2 sm:after:border-primary-300"
-                  >
-                    {branches.map(({ key, Icon, roles, leader }) => (
-                      <li
-                        key={key}
-                        className="group/branch relative flex min-w-0 pt-3 sm:px-2 sm:pt-0"
-                      >
-                        <span
-                          aria-hidden="true"
-                          className="absolute top-0 -left-5 h-full border-l-2 border-primary-300 group-last/branch:h-9 sm:hidden"
-                        />
-                        <span
-                          aria-hidden="true"
-                          className="absolute top-9 -left-5 w-5 border-t-2 border-primary-300 sm:hidden"
-                        />
-                        <span
-                          aria-hidden="true"
-                          className="absolute -top-4 left-1/2 hidden h-4 border-l-2 border-primary-300 sm:block"
-                        />
-                        <div className="card flex w-full flex-col p-4">
-                          <div className="flex items-start gap-3">
-                            <span className="icon-tile">
-                              <Icon className="size-5" aria-hidden="true" />
-                            </span>
-                            <div>
-                              <p className="eyebrow">
-                                {t(`government.${key}.branch`)}
-                              </p>
-                              <h3 className="mt-0.5 font-display text-lg leading-snug font-extrabold tracking-tight text-gray-900">
-                                {t(`government.${key}.title`)}
-                              </h3>
-                            </div>
-                          </div>
-                          <ul
-                            role="list"
-                            className="my-4 space-y-3 border-l-2 border-primary-200 pl-4"
-                          >
-                            {roles.map(role => (
-                              <li
-                                key={role}
-                                className="relative text-sm before:absolute before:top-2.5 before:-left-4 before:w-3 before:border-t-2 before:border-primary-200"
-                              >
-                                <p className="font-semibold">
-                                  {t(`government.roles.${role}.title`)}
-                                </p>
-                                {role === roles[0] && (
-                                  <p className="mt-0.5 font-semibold text-primary-800">
-                                    {leader}
-                                  </p>
-                                )}
-                                <p className="mt-0.5 leading-relaxed text-gray-700">
-                                  {t(`government.roles.${role}.description`)}
-                                </p>
-                              </li>
-                            ))}
-                          </ul>
-                          <Link
-                            to={governmentPaths[key]}
-                            className="mt-auto flex min-h-11 items-center justify-between gap-2 rounded-xl bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-800 transition-colors duration-150 hover:bg-primary-100"
-                          >
-                            {t(`government.${key}.link`)}
-                            <ArrowRight
-                              className="size-4 shrink-0"
-                              aria-hidden="true"
-                            />
-                          </Link>
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </li>
-              </ul>
-            </div>
-            <p className="mt-3 text-sm text-gray-700">
-              <a
-                href={localGovernmentCode}
-                className="portal-link inline-flex min-h-11 items-center gap-1"
-              >
-                {t('government.source')}{' '}
-                <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
-              </a>
-            </p>
-          </section>
-        </div>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </DirectorySection>
 
-        <aside
-          aria-labelledby="government-resources"
-          className="card self-start px-4 sm:px-5"
+        <DirectorySection
+          headingId="government-structure"
+          eyebrow={t('government.structureEyebrow', 'Organization')}
+          title={t('government.structure')}
+          description={t('government.structureDescription')}
+          aside={
+            <a
+              href={localGovernmentCode}
+              className="portal-link inline-flex min-h-11 items-center gap-1"
+            >
+              {t('government.source')}{' '}
+              <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
+            </a>
+          }
         >
-          <h2
-            id="government-resources"
-            className="pt-4 font-display text-lg font-extrabold tracking-tight text-gray-900"
+          <ul
+            role="list"
+            className="grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2"
           >
-            {t('government.resources')}
-          </h2>
-          <ul role="list" className="mt-2 divide-y divide-primary-100">
-            {resources.map(({ key, href, Icon, external }) => {
+            {branches.map(({ key, roles, leader }) => (
+              <li key={key} className="card flex min-w-0 flex-col p-6 sm:p-8">
+                <p className="eyebrow">{t(`government.${key}.branch`)}</p>
+                <h3 className="font-display text-2xl leading-tight font-bold text-primary-950">
+                  {t(`government.${key}.title`)}
+                </h3>
+                <ul role="list" className="mt-5 flex-1 space-y-3">
+                  {roles.map(role => (
+                    <li key={role} className="rounded-2xl bg-sand-100 p-4">
+                      <p className="font-semibold text-gray-900">
+                        {t(`government.roles.${role}.title`)}
+                      </p>
+                      {role === roles[0] && (
+                        <p className="text-xl font-bold text-primary-800">
+                          {leader}
+                        </p>
+                      )}
+                      <p className="mt-1 text-base text-gray-700">
+                        {t(`government.roles.${role}.description`)}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+                <Link
+                  to={governmentPaths[key]}
+                  className="btn btn-primary mt-5 self-start"
+                >
+                  {t(`government.${key}.link`)}
+                  <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </DirectorySection>
+
+        <DirectorySection
+          headingId="government-resources"
+          title={t('government.resources')}
+        >
+          <ul
+            role="list"
+            className="grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3"
+          >
+            {resources.map(({ key, href, external, Icon }, index) => {
+              const Arrow = external ? ArrowUpRight : ArrowRight;
               const content = (
                 <>
-                  <Icon
-                    className="mt-0.5 size-5 shrink-0 text-primary-700"
-                    aria-hidden="true"
-                  />
+                  <span
+                    className={`inline-flex size-12 shrink-0 items-center justify-center rounded-xl ${toneFor(index + 1)}`}
+                  >
+                    <Icon size={24} aria-hidden="true" />
+                  </span>
                   <span className="grow">
-                    <span className="block font-semibold text-primary-800 underline-offset-4 group-hover:underline">
+                    <span className="block text-xl font-bold text-primary-950 group-hover:underline">
                       {t(`government.links.${key}.title`)}
                     </span>
-                    <span className="mt-1 block text-sm leading-relaxed text-gray-700">
+                    <span className="mt-1 block text-base text-gray-700">
                       {t(`government.links.${key}.description`)}
                     </span>
                   </span>
-                  {external ? (
-                    <ArrowUpRight
-                      className="mt-0.5 size-4 shrink-0 text-primary-700"
-                      aria-hidden="true"
-                    />
-                  ) : (
-                    <ArrowRight
-                      className="mt-0.5 size-4 shrink-0 text-primary-700"
-                      aria-hidden="true"
-                    />
-                  )}
+                  <Arrow
+                    className="mt-1 size-5 shrink-0 text-primary-700"
+                    aria-hidden="true"
+                  />
                 </>
               );
               const className =
-                'group flex items-start gap-2.5 rounded-sm py-4';
+                'card card-hover group flex h-full items-start gap-4 p-5';
               return (
                 <li key={key}>
                   {external ? (
@@ -290,7 +218,7 @@ export default function GovernmentOverview() {
               );
             })}
           </ul>
-        </aside>
+        </DirectorySection>
       </div>
       <OfficialsDirectory />
     </GovernmentPage>

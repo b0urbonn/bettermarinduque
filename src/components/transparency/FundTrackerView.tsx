@@ -1,26 +1,17 @@
 import { useState } from 'react';
-import {
-  CalendarClock,
-  ChevronDown,
-  ChevronUp,
-  CircleHelp,
-  ExternalLink,
-  FileSearch,
-  HandCoins,
-  TriangleAlert,
-} from 'lucide-react';
+import { ChevronDown, ChevronUp, ExternalLink } from 'lucide-react';
 import Section from '../ui/Section';
-import { Heading } from '../ui/Heading';
-import MarinduqueMap from '../brand/MarinduqueMap';
 import type { FundTracker, LedgerEntry } from '../../data/transparency';
 import { contactMailto } from '../../data/navigation';
 import {
   formatMoney,
   formatPartialDate,
   fundTotals,
+  inflowColors,
 } from '../../lib/transparencyFormat';
 import { cn } from '../../lib/utils';
 import AmountBar from './AmountBar';
+import FundProgress from './FundProgress';
 import YearlyBarChart from './YearlyBarChart';
 
 const currencyNames: Record<string, string> = {
@@ -31,8 +22,8 @@ const currencyNames: Record<string, string> = {
 const statusStyles: Record<LedgerEntry['status'], string> = {
   received: 'bg-success-50 text-success-700 border-success-200',
   scheduled: 'bg-gray-50 text-gray-700 border-gray-200',
-  disputed: 'bg-secondary-50 text-secondary-700 border-secondary-100',
-  spent: 'bg-accent-50 text-accent-800 border-accent-200',
+  disputed: 'bg-accent-50 text-accent-800 border-accent-300',
+  spent: 'bg-sand-100 text-gray-800 border-gray-300',
   allocated: 'bg-primary-50 text-primary-700 border-primary-100',
 };
 
@@ -64,7 +55,7 @@ function Citations({
           <a
             key={id}
             href={`#source-${id}`}
-            className="align-super text-[0.7rem] font-semibold text-primary-600 hover:underline mr-0.5"
+            className="align-super text-xs font-semibold text-primary-700 hover:underline mr-0.5"
           >
             [{order[id]}]
           </a>
@@ -99,8 +90,6 @@ export default function FundTrackerView({
   };
   const sourceIds = Object.keys(tracker.sources);
   const order = Object.fromEntries(sourceIds.map((id, i) => [id, i + 1]));
-  const pipeline = totals.received + totals.scheduled || 1;
-  const receivedPct = (totals.received / pipeline) * 100;
   const largestPayment = Math.max(
     0,
     ...tracker.inflows.map(entry => entry.amount)
@@ -137,91 +126,58 @@ export default function FundTrackerView({
 
   const stats = [
     {
-      label: labels.total,
-      value: money(tracker.total),
-      tone: 'text-primary-800',
-    },
-    {
-      label: labels.received,
-      value: money(totals.received),
-      tone: 'text-success-700',
-    },
-    {
-      label: labels.scheduled,
-      value: money(totals.scheduled),
-      tone: 'text-gray-900',
-    },
-    {
       label: labels.spent,
       value: totals.spent ? money(totals.spent) : 'No report yet',
-      tone: totals.spent ? 'text-accent-700' : 'text-gray-500',
     },
-    {
-      label: labels.disputed,
-      value: money(totals.disputed),
-      tone: 'text-secondary-600',
-    },
+    { label: labels.disputed, value: money(totals.disputed) },
   ];
 
   return (
     <>
-      <Section
-        className="pt-8"
-        decoration={
-          <MarinduqueMap className="hidden lg:block absolute -right-24 -top-16 h-[520px] w-[520px] text-primary-700/[0.06] pointer-events-none" />
-        }
-      >
-        {tracker.summaryTl && (
-          <div className="rounded-xl border border-accent-200 border-l-4 border-l-accent-500 bg-accent-50 p-5 mb-8 max-w-4xl">
-            <div className="text-xs font-semibold uppercase tracking-wider text-accent-800 mb-1">
-              Buod sa Tagalog
-            </div>
-            <p className="text-gray-800 leading-relaxed">{tracker.summaryTl}</p>
-          </div>
-        )}
-
-        <dl className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-5">
+      <Section>
+        <div className="card grid gap-8 p-6 sm:p-10 lg:grid-cols-[1fr_1.4fr] lg:gap-14">
+          <dl>
+            <dt className="text-lg text-gray-700">{labels.total}</dt>
+            <dd className="text-6xl leading-none font-extrabold tracking-tight text-primary-950 sm:text-8xl">
+              {money(tracker.total)}
+            </dd>
+          </dl>
+          <FundProgress
+            tracker={tracker}
+            labels={{ received: labels.received, scheduled: labels.scheduled }}
+          />
+        </div>
+        <dl className="mt-4 grid grid-cols-2 gap-3 sm:gap-4">
           {stats.map(s => (
-            <div key={s.label} className="card p-4">
-              <dt className="text-xs font-semibold tracking-wider text-gray-500 uppercase">
-                {s.label}
-              </dt>
-              <dd
-                className={cn(
-                  'font-display mt-1 text-2xl font-extrabold tabular-nums',
-                  s.tone
-                )}
-              >
+            <div key={s.label} className="card p-4 sm:p-6">
+              <dt className="text-sm text-gray-700">{s.label}</dt>
+              <dd className="mt-1 text-2xl leading-tight font-extrabold tracking-tight text-primary-950 sm:text-4xl">
                 {s.value}
               </dd>
             </div>
           ))}
         </dl>
+        <p className="mt-4">
+          <a href="#sources" className="portal-link font-semibold">
+            Sources
+          </a>
+        </p>
 
-        <div className="mb-2 flex justify-between text-sm text-gray-600">
-          <span>{labels.received}</span>
-          <span className="font-semibold text-gray-900">
-            {money(totals.received)} of{' '}
-            {money(totals.received + totals.scheduled)}
-          </span>
+        <div className="mt-12 grid items-start gap-x-16 gap-y-8 lg:grid-cols-2">
+          <p className="text-lg leading-relaxed text-gray-800">
+            {tracker.summary}
+          </p>
+          {tracker.summaryTl && (
+            <div className="rounded-2xl bg-accent-50 p-6">
+              <p className="font-semibold text-accent-800">Buod sa Tagalog</p>
+              <p className="mt-1 text-gray-800" lang="tl">
+                {tracker.summaryTl}
+              </p>
+            </div>
+          )}
         </div>
-        <div
-          role="progressbar"
-          aria-valuemin={0}
-          aria-valuemax={100}
-          aria-valuenow={Math.round(receivedPct)}
-          aria-label="Share of tracked funds received"
-        >
-          <AmountBar
-            amount={totals.received}
-            maximum={pipeline}
-            className="h-3"
-            fillClassName="bg-success-500"
-          />
-        </div>
-
         {yearlyData && (
-          <div className="mt-6 max-w-4xl">
+          <div className="mt-12 max-w-4xl">
             <YearlyBarChart
               data={yearlyData}
               title="Tracked funding items per fiscal year"
@@ -229,45 +185,32 @@ export default function FundTrackerView({
             />
           </div>
         )}
-
-        <p className="mt-8 text-gray-700 leading-relaxed max-w-4xl">
-          {tracker.summary}
-        </p>
       </Section>
 
-      <Section className="bg-sand-50">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <Section className="pt-0 md:pt-0">
+        <div className="grid gap-x-16 gap-y-14 lg:grid-cols-2">
           <div>
-            <Heading
-              level={3}
-              className="flex items-center gap-2 text-gray-900"
-            >
-              <HandCoins
-                className="h-6 w-6 text-primary-600"
-                aria-hidden="true"
-              />
-              Money in
-            </Heading>
-            <p className="mb-3 text-sm text-gray-700">
+            <h2 className="section-title">Money in</h2>
+            <p className="mt-3 text-sm text-gray-700">
               Bars compare all entries on the same{' '}
               {currencyNames[currency] ?? currency} scale.
             </p>
-            <ul className="space-y-3">
+            <ul className="mt-6 space-y-3">
               {tracker.inflows.map(e => (
-                <li key={e.label} className="card p-4">
+                <li key={e.label} className="card p-5">
                   <div className="flex items-start justify-between gap-3">
                     <div>
                       <div className="font-semibold text-gray-900">
                         {e.label}
                         <Citations ids={e.sources} order={order} />
                       </div>
-                      <div className="mt-0.5 text-sm text-gray-500">
+                      <div className="mt-0.5 text-sm text-gray-600">
                         {e.date ? formatPartialDate(e.date) : e.due}
                       </div>
                     </div>
                     <div className="text-right shrink-0">
                       <div
-                        className="font-display text-lg font-bold tabular-nums text-gray-900"
+                        className="font-display text-2xl font-bold text-primary-950"
                         title={formatMoney(e.amount, currency, false)}
                       >
                         {money(e.amount)}
@@ -276,7 +219,15 @@ export default function FundTrackerView({
                     </div>
                   </div>
                   <div className="mt-3">
-                    <AmountBar amount={e.amount} maximum={largestPayment} />
+                    <AmountBar
+                      amount={e.amount}
+                      maximum={largestPayment}
+                      color={
+                        e.status === 'scheduled'
+                          ? inflowColors.scheduled
+                          : inflowColors.received
+                      }
+                    />
                   </div>
                   {e.note && (
                     <p className="text-sm text-gray-600 mt-2">{e.note}</p>
@@ -286,21 +237,12 @@ export default function FundTrackerView({
             </ul>
           </div>
 
-          <div className="space-y-8">
+          <div className="space-y-14">
             <div>
-              <Heading
-                level={3}
-                className="flex items-center gap-2 text-gray-900"
-              >
-                <FileSearch
-                  className="h-6 w-6 text-primary-600"
-                  aria-hidden="true"
-                />
-                Money out
-              </Heading>
+              <h2 className="section-title">Money out</h2>
               {tracker.outflows.length === 0 ? (
-                <div className="rounded-xl border-2 border-dashed border-gray-300 bg-white p-6 text-center">
-                  <p className="font-semibold text-gray-900">
+                <div className="card mt-6 p-6">
+                  <p className="font-display text-xl font-bold text-primary-950">
                     No official spending report has been published yet.
                   </p>
                   <p className="text-sm text-gray-600 mt-1">
@@ -309,11 +251,11 @@ export default function FundTrackerView({
                   </p>
                 </div>
               ) : (
-                <ul className="space-y-3">
+                <ul className="mt-6 space-y-3">
                   {tracker.outflows.map(e => (
                     <li
                       key={e.label}
-                      className="card flex justify-between gap-3 p-4"
+                      className="card flex justify-between gap-4 p-5"
                     >
                       <div>
                         <div className="font-semibold text-gray-900">
@@ -325,7 +267,7 @@ export default function FundTrackerView({
                         )}
                       </div>
                       <div className="text-right shrink-0">
-                        <div className="font-display text-lg font-bold">
+                        <div className="font-display text-2xl font-bold text-primary-950">
                           {money(e.amount)}
                         </div>
                         <StatusBadge status={e.status} />
@@ -338,26 +280,17 @@ export default function FundTrackerView({
 
             {tracker.claims.length > 0 && (
               <div>
-                <Heading
-                  level={3}
-                  className="flex items-center gap-2 text-gray-900"
-                >
-                  <TriangleAlert
-                    className="h-6 w-6 text-secondary-500"
-                    aria-hidden="true"
-                  />
-                  Contested claims
-                </Heading>
-                <ul className="space-y-3">
+                <h2 className="section-title">Contested claims</h2>
+                <ul className="mt-6 space-y-3">
                   {tracker.claims.map(e => (
-                    <li key={e.label} className="card border-secondary-200 p-4">
+                    <li key={e.label} className="card p-5">
                       <div className="flex items-start justify-between gap-3">
                         <div className="font-semibold text-gray-900">
                           {e.label}
                           <Citations ids={e.sources} order={order} />
                         </div>
                         <div className="text-right shrink-0">
-                          <div className="font-display text-lg font-bold text-secondary-600">
+                          <div className="font-display text-2xl font-bold text-primary-950">
                             ~{money(e.amount)}
                           </div>
                           <StatusBadge status={e.status} />
@@ -375,39 +308,30 @@ export default function FundTrackerView({
         </div>
       </Section>
 
-      <Section>
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
-          <div className="lg:col-span-2">
-            <Heading
-              level={3}
-              className="flex items-center gap-2 text-gray-900"
-            >
-              <CalendarClock
-                className="h-6 w-6 text-primary-600"
-                aria-hidden="true"
-              />
-              Timeline
-            </Heading>
-            <ol className="relative border-l-2 border-primary-100 ml-2">
+      <Section className="pt-0 md:pt-0">
+        <div className="grid gap-x-16 gap-y-14 lg:grid-cols-[1.6fr_1fr]">
+          <div>
+            <h2 className="section-title">Timeline</h2>
+            <ol className="mt-8 border-l-2 border-primary-200 pl-7">
               {visibleTimeline.map(ev => (
                 <li
                   key={`${ev.date}-${ev.title}`}
-                  className="ml-6 pb-6 last:pb-0"
+                  className="relative pb-8 last:pb-0 before:absolute before:top-1.5 before:-left-9 before:size-4 before:rounded-full before:border-3 before:border-white before:bg-primary-600"
                 >
-                  <span
-                    className="absolute -left-[7px] mt-1.5 h-3 w-3 rounded-full border-2 border-white bg-primary-500"
-                    aria-hidden="true"
-                  />
-                  <time className="text-xs font-semibold uppercase tracking-wider text-primary-700">
+                  <time className="text-sm font-semibold text-primary-700">
                     {formatPartialDate(ev.date)}
                   </time>
-                  <div className="font-semibold text-gray-900">
-                    {ev.title}
-                    <Citations ids={ev.sources} order={order} />
+                  <div>
+                    <div className="mt-0.5 text-xl leading-snug font-bold text-primary-950">
+                      {ev.title}
+                      <Citations ids={ev.sources} order={order} />
+                    </div>
+                    {ev.description && (
+                      <p className="mt-1.5 max-w-prose text-base text-gray-700">
+                        {ev.description}
+                      </p>
+                    )}
                   </div>
-                  {ev.description && (
-                    <p className="text-sm text-gray-600">{ev.description}</p>
-                  )}
                 </li>
               ))}
             </ol>
@@ -431,21 +355,12 @@ export default function FundTrackerView({
           </div>
 
           <aside>
-            <Heading
-              level={3}
-              className="flex items-center gap-2 text-gray-900"
-            >
-              <CircleHelp
-                className="h-6 w-6 text-accent-600"
-                aria-hidden="true"
-              />
-              Not yet public
-            </Heading>
-            <ul className="space-y-2">
+            <h2 className="section-title">Not yet public</h2>
+            <ul className="mt-6 space-y-3">
               {tracker.openQuestions.map(q => (
                 <li
                   key={String(q)}
-                  className="rounded-lg bg-accent-50 border border-accent-100 px-4 py-3 text-sm text-gray-800"
+                  className="rounded-2xl bg-sand-100 p-4 text-gray-800"
                 >
                   {String(q)}
                 </li>
@@ -462,20 +377,18 @@ export default function FundTrackerView({
         </div>
       </Section>
 
-      <Section className="border-t border-gray-200 bg-sand-50">
-        <Heading level={4} className="text-gray-900">
-          Sources
-        </Heading>
-        <ol className="space-y-2 text-sm">
+      <Section id="sources" className="scroll-mt-24 pt-0 md:pt-0">
+        <h2 className="section-title">Sources</h2>
+        <ol className="mt-6 border-b border-gray-300">
           {sourceIds.map(id => {
             const s = tracker.sources[id];
             return (
               <li
                 key={id}
                 id={`source-${id}`}
-                className="scroll-mt-24 flex gap-2"
+                className="flex scroll-mt-24 gap-3 border-t border-gray-300 py-4"
               >
-                <span className="font-semibold text-gray-500 w-6 shrink-0">
+                <span className="w-8 shrink-0 font-semibold text-gray-600">
                   [{order[id]}]
                 </span>
                 <span>
@@ -483,11 +396,11 @@ export default function FundTrackerView({
                     href={s.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-primary-700 hover:underline"
+                    className="font-semibold text-primary-800 underline underline-offset-2"
                   >
                     {s.title}
                   </a>
-                  <span className="text-gray-500">
+                  <span className="text-gray-600">
                     {' '}
                     — {s.publisher}
                     {s.date && `, ${formatPartialDate(s.date)}`}
@@ -497,7 +410,7 @@ export default function FundTrackerView({
             );
           })}
         </ol>
-        <p className="mt-6 text-xs text-gray-500 max-w-3xl">
+        <p className="mt-6 max-w-3xl text-sm text-gray-700">
           Compiled by the BetterMarinduque community from public news reports
           and official documents. This is not an official government record.
           Amounts are in {currencyNames[currency] ?? currency} as reported

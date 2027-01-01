@@ -209,15 +209,6 @@ export const municipalityGalleries: Record<MunicipalitySlug, TownPhoto[]> = {
   // cannot be embedded; use the licensed Commons photo instead.
   torrijos: [
     commonsPhoto(
-      'Boac - Mogpog - Santa Cruz - Torrijos Rd, Torrijos, Marinduque, Philippines - panoramio.jpg',
-      'Torrijos coastal road',
-      'A view along the Boac–Torrijos road in Torrijos, Marinduque',
-      'Mozhar',
-      'CC BY-SA 3.0',
-      bySa3,
-      '9/9d'
-    ),
-    commonsPhoto(
       'Ang_Labanan_sa_Pulang_Lupa_historical_marker.jpg',
       'Pulang Lupa historical marker',
       'The national historical marker at the Pulang Lupa battlefield in Torrijos, Marinduque',

@@ -12,7 +12,6 @@ import {
   type DistrictInfo,
 } from '../../lib/budgetApi';
 import { formatMoney } from '../../lib/transparencyFormat';
-import { Heading } from '../ui/Heading';
 import Section from '../ui/Section';
 import AmountBar from './AmountBar';
 import YearlyBarChart from './YearlyBarChart';
@@ -24,6 +23,7 @@ const pesos = new Intl.NumberFormat('en-PH', {
 });
 
 const NO_TOWN = '_none';
+const ITEMS_PREVIEW = 10;
 const CONGRESSES: [string, number[]][] = [
   ['18th Congress', [2020, 2021, 2022]],
   ['19th Congress', [2023, 2024, 2025]],
@@ -49,13 +49,51 @@ function Stat({
   sub?: string;
 }) {
   return (
-    <div className="card p-5">
-      <dt className="text-sm text-gray-600">{label}</dt>
-      <dd className="font-display mt-1 text-xl font-extrabold tabular-nums text-gray-900">
+    <div className="card p-5 sm:p-6">
+      <dt className="text-sm text-gray-700">{label}</dt>
+      <dd className="mt-1 text-3xl leading-tight font-extrabold tracking-tight wrap-anywhere text-primary-950 lg:text-4xl">
         {value}
       </dd>
-      {sub && <dd className="mt-1 text-xs text-gray-500">{sub}</dd>}
+      {sub && <dd className="mt-1 text-sm text-gray-600">{sub}</dd>}
     </div>
+  );
+}
+
+const townRow =
+  'card group flex h-full flex-wrap items-center justify-between gap-x-4 gap-y-3 p-5';
+
+function TownCells({
+  name,
+  rows,
+  amount,
+  maximum,
+}: {
+  name: string;
+  rows: number;
+  amount: number;
+  maximum: number;
+}) {
+  return (
+    <>
+      <span>
+        <span className="block font-display text-xl font-bold group-hover:underline">
+          {name}
+          <ExternalLink
+            className="mb-0.5 ml-2 inline size-4 text-gray-500"
+            aria-hidden="true"
+          />
+        </span>
+        <span className="block text-sm text-gray-700">
+          {rows} {rows === 1 ? 'project' : 'projects'}
+        </span>
+      </span>
+      <span className="font-display text-2xl font-bold tabular-nums">
+        {rows ? formatMoney(amount, 'PHP') : '—'}
+      </span>
+      <span className="block w-full">
+        <AmountBar amount={amount} maximum={maximum} className="h-3" />
+      </span>
+    </>
   );
 }
 
@@ -100,7 +138,7 @@ export default function NationalBudgetView() {
               setState({ status: 'loading' });
               setAttempt(n => n + 1);
             }}
-            className="mt-3 rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-100"
+            className="btn btn-secondary mt-4"
           >
             Try again
           </button>
@@ -155,6 +193,11 @@ function LiveView({
     return { cells, untagged };
   }, [projects]);
 
+  const munMax = Math.max(
+    munCells.untagged.amount,
+    ...[...munCells.cells.values()].map(cell => cell.amount)
+  );
+
   const officeYears = useMemo(() => {
     if (!district) return [];
     const gaa = district.years
@@ -180,26 +223,12 @@ function LiveView({
     data.yearly[data.yearly.length - 1]?.year ?? ''
   );
   const active = data.yearly.find(y => y.year === year);
+  const [showAll, setShowAll] = useState(false);
 
   return (
     <>
       <Section>
-        <p className="mb-6 max-w-3xl text-sm text-gray-700">
-          Live figures from the{' '}
-          <a
-            href={DISTRICT_URL}
-            className="font-semibold text-primary-800 underline underline-offset-2"
-          >
-            BetterGov.ph Budget API
-            <ExternalLink className="mb-0.5 ml-1 inline h-3.5 w-3.5" />
-          </a>{' '}
-          — an independent, unofficial reading of published national budget
-          documents. FY 2027 now runs from the NEP through the House bill, the
-          Senate and the bicameral conference; all are versions of one budget,
-          compared and never added. Appropriations (money authorized), not
-          spending.
-        </p>
-        <dl className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <dl className="grid gap-4 sm:grid-cols-2">
           <Stat
             label="FY 2027 lines found for Marinduque"
             value={String(projects.length)}
@@ -225,8 +254,23 @@ function LiveView({
             }
           />
         </dl>
+        <p className="mt-10 max-w-3xl text-gray-700">
+          Live figures from the{' '}
+          <a
+            href={DISTRICT_URL}
+            className="font-semibold text-primary-800 underline underline-offset-2"
+          >
+            BetterGov.ph Budget API
+            <ExternalLink className="mb-0.5 ml-1 inline h-3.5 w-3.5" />
+          </a>{' '}
+          — an independent, unofficial reading of published national budget
+          documents. FY 2027 now runs from the NEP through the House bill, the
+          Senate and the bicameral conference; all are versions of one budget,
+          compared and never added. Appropriations (money authorized), not
+          spending.
+        </p>
         {district && (
-          <p className="mt-4 text-sm text-gray-700">
+          <p className="mt-4 max-w-3xl text-gray-700">
             {district.label}
             {district.representative && (
               <>
@@ -251,15 +295,15 @@ function LiveView({
         )}
       </Section>
 
-      <Section className="border-t border-gray-200 bg-sand-50">
-        <Heading level={2}>By municipality</Heading>
-        <p className="mb-4 max-w-3xl text-sm text-gray-700">
+      <Section className="pt-0 md:pt-0">
+        <h2 className="section-title">By municipality</h2>
+        <p className="mt-4 mb-8 max-w-3xl text-gray-700">
           The documents record no municipality; a project is counted under a
           town when its title names it. Amounts are the bicam conference figure
           where it has the line, otherwise the House bill. Each count opens the
           town&rsquo;s project list in the budget portal.
         </p>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
+        <div className="grid gap-3 md:grid-cols-2">
           {TOWNS.map(t => {
             const c = munCells.cells.get(t)!;
             return (
@@ -270,25 +314,14 @@ function LiveView({
                 rel="noopener noreferrer"
                 aria-disabled={!c.rows}
                 onClick={e => !c.rows && e.preventDefault()}
-                className={`group rounded-xl border p-4 text-left transition-colors ${
-                  c.rows
-                    ? 'border-gray-300 bg-white text-gray-900 hover:border-primary-500 hover:bg-primary-50'
-                    : 'border-gray-300 bg-white text-gray-400'
-                }`}
+                className={`${townRow} ${c.rows ? 'text-primary-950' : 'text-gray-600'}`}
               >
-                <span className="block text-sm font-semibold">
-                  {t}
-                  <ExternalLink
-                    className="mb-0.5 ml-1 inline h-3 w-3 text-gray-400 group-hover:text-primary-600"
-                    aria-hidden="true"
-                  />
-                </span>
-                <span className="mt-1 block text-2xl font-semibold tabular-nums">
-                  {c.rows}
-                </span>
-                <span className="mt-0.5 block text-xs tabular-nums text-gray-600">
-                  {c.rows ? formatMoney(c.amount, 'PHP') : '—'}
-                </span>
+                <TownCells
+                  name={t}
+                  rows={c.rows}
+                  amount={c.amount}
+                  maximum={munMax}
+                />
               </a>
             );
           })}
@@ -298,38 +331,31 @@ function LiveView({
               target="_blank"
               rel="noopener noreferrer"
               title="Projects whose title names none of the towns"
-              className="group rounded-xl border border-gray-300 bg-white p-4 text-left text-gray-900 transition-colors hover:border-primary-500 hover:bg-primary-50"
+              className={`${townRow} text-primary-950`}
             >
-              <span className="block text-sm font-semibold">
-                No town named
-                <ExternalLink
-                  className="mb-0.5 ml-1 inline h-3 w-3 text-gray-400 group-hover:text-primary-600"
-                  aria-hidden="true"
-                />
-              </span>
-              <span className="mt-1 block text-2xl font-semibold tabular-nums">
-                {munCells.untagged.rows}
-              </span>
-              <span className="mt-0.5 block text-xs tabular-nums text-gray-600">
-                {formatMoney(munCells.untagged.amount, 'PHP')}
-              </span>
+              <TownCells
+                name="No town named"
+                rows={munCells.untagged.rows}
+                amount={munCells.untagged.amount}
+                maximum={munMax}
+              />
             </a>
           )}
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-xl border border-primary-200 bg-primary-50 p-5">
-          <div className="min-w-0 flex-1">
-            <p className="font-semibold text-gray-900">
+        <div className="mt-6 grid items-start gap-x-12 gap-y-4 rounded-3xl bg-sand-100 p-6 sm:p-8 lg:grid-cols-[1fr_auto]">
+          <div className="max-w-3xl">
+            <p className="font-display text-2xl font-bold text-primary-950">
               Marinduque budget portal
             </p>
-            <p className="mt-0.5 text-sm text-gray-700">
+            <p className="mt-1 text-gray-700">
               Every FY 2027 line with NEP, House, Senate and bicam amounts,
               search, filters and CSV downloads; the enacted 2020–2026 budgets;
               and the source document for each figure — the full portal, on its
               own site.
             </p>
           </div>
-          <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-primary-800">
+          <div className="flex flex-wrap gap-x-5 gap-y-2 font-semibold text-primary-800 lg:flex-col">
             <a
               href={PORTAL_URL}
               target="_blank"
@@ -362,28 +388,33 @@ function LiveView({
       </Section>
 
       {district && officeYears.length > 0 && (
-        <Section>
-          <Heading level={2}>Office appropriations by year</Heading>
-          <p className="mb-6 max-w-3xl text-sm text-gray-700">
+        <Section className="pt-0 md:pt-0">
+          <h2 className="section-title">Office appropriations by year</h2>
+          <p className="mt-4 mb-8 max-w-3xl text-gray-700">
             Total appropriations of the {district.officeName} per budget stage.
             The House bill covers named projects only, so it is smaller than the
             whole-office NEP figure.
           </p>
-          <dl className="space-y-4">
+          <dl className="card divide-y divide-gray-200 px-5 sm:px-8">
             {officeYears.map(e => (
-              <div key={e.label} className="max-w-2xl">
-                <dt className="text-sm text-gray-700">{e.label}</dt>
-                <dd className="space-y-1 text-sm font-semibold tabular-nums text-gray-900">
-                  <div>{e.amount == null ? '—' : pesos.format(e.amount)}</div>
+              <div
+                key={e.label}
+                className="grid items-center gap-x-8 gap-y-1 py-4 md:grid-cols-[1fr_16rem]"
+              >
+                <dt className="text-gray-700">{e.label}</dt>
+                <dd className="font-display text-2xl font-bold text-primary-950 tabular-nums md:row-span-2 md:text-right">
+                  {e.amount == null ? '—' : pesos.format(e.amount)}
+                </dd>
+                <dd>
                   <AmountBar amount={e.amount ?? 0} maximum={envelopeMax} />
                 </dd>
               </div>
             ))}
           </dl>
-          <h3 className="mt-8 mb-3 text-sm font-semibold text-gray-900">
+          <h3 className="mt-12 mb-5 font-display text-2xl font-bold text-primary-950">
             Enacted appropriations by Congress
           </h3>
-          <ul className="space-y-2 text-sm text-gray-700">
+          <ul className="grid gap-4 text-gray-700 lg:grid-cols-3">
             {CONGRESSES.map(([name, fys]) => {
               const total = fys.reduce(
                 (a, fy) =>
@@ -394,11 +425,11 @@ function LiveView({
               );
               if (!total) return null;
               return (
-                <li key={name} className="tabular-nums">
-                  <strong className="font-semibold text-gray-900">
+                <li key={name} className="card p-5 sm:p-6">
+                  <strong className="block font-display text-3xl leading-tight font-bold tracking-tight text-primary-950">
                     {pesos.format(total)}
-                  </strong>{' '}
-                  · {name} (GAA {fys[0]}–{fys[fys.length - 1]})
+                  </strong>
+                  {name} (GAA {fys[0]}–{fys[fys.length - 1]})
                 </li>
               );
             })}
@@ -406,14 +437,16 @@ function LiveView({
         </Section>
       )}
 
-      <Section className="border-t border-gray-200 bg-sand-50">
-        <Heading level={2}>Selected enacted items naming Marinduque</Heading>
-        <p className="mb-6 max-w-3xl text-sm text-gray-700">
+      <Section className="pt-0 md:pt-0">
+        <h2 className="section-title">
+          Selected enacted items naming Marinduque
+        </h2>
+        <p className="mt-4 mb-8 max-w-3xl text-gray-700">
           A curated set of line items in the enacted General Appropriations Act
           whose names identify Marinduque or its towns, across all national
           agencies (FY 2020–2026). {data.asOf}.
         </p>
-        <div className="mb-6 max-w-4xl">
+        <div className="card mb-10 p-5 sm:p-8">
           <YearlyBarChart
             data={data.yearly.map(y => ({
               label: `FY ${y.year}`,
@@ -434,7 +467,7 @@ function LiveView({
               role="tab"
               aria-selected={year === y.year}
               onClick={() => setYear(y.year)}
-              className={`rounded-md border px-4 py-2 text-sm font-semibold ${
+              className={`min-h-11 rounded-xl border px-4 py-2 text-sm font-semibold ${
                 year === y.year
                   ? 'border-primary-700 bg-primary-700 text-white'
                   : 'border-gray-300 bg-white text-gray-800 hover:bg-gray-100'
@@ -446,60 +479,75 @@ function LiveView({
         </div>
         {active && (
           <div>
-            <p className="mb-3 text-sm text-gray-700">
-              <strong className="font-semibold text-gray-900">
+            <p className="mt-6 mb-5 text-gray-700">
+              <strong className="block font-display text-4xl leading-tight font-bold tracking-tight text-primary-950 sm:text-5xl">
                 {pesos.format(active.total)}
               </strong>{' '}
               across {active.items.length} line items in the FY {active.year}{' '}
               GAA naming Marinduque.
             </p>
-            <div className="overflow-x-auto rounded-lg border border-gray-300">
-              <table className="min-w-full divide-y divide-gray-200 bg-white text-sm">
-                <thead className="bg-gray-50">
-                  <tr>
-                    <th className="px-4 py-3 text-left font-semibold text-gray-900">
-                      Line item
-                    </th>
-                    <th className="px-4 py-3 text-left font-semibold text-gray-900">
-                      Agency
-                    </th>
-                    <th className="px-4 py-3 text-right font-semibold text-gray-900">
-                      Enacted amount
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-gray-100">
-                  {active.items.map(item => (
-                    <tr key={item.name}>
-                      <td className="px-4 py-2.5 text-gray-900">{item.name}</td>
-                      <td className="px-4 py-2.5 whitespace-nowrap text-gray-600">
+            <table className="w-full text-left">
+              <thead className="text-sm text-gray-700">
+                <tr className="border-b-2 border-primary-950">
+                  <th className="py-3 pr-4 font-semibold">
+                    Line item and agency
+                  </th>
+                  <th className="py-3 text-right font-semibold">
+                    Enacted amount
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {(showAll
+                  ? active.items
+                  : active.items.slice(0, ITEMS_PREVIEW)
+                ).map(item => (
+                  <tr
+                    key={item.name}
+                    className="border-b border-gray-300 align-top"
+                  >
+                    <td className="py-3 pr-4 text-gray-900 wrap-anywhere">
+                      {item.name}
+                      <span className="block text-sm text-gray-600">
                         {item.dept}
-                      </td>
-                      <td className="px-4 py-2.5 text-right font-semibold tabular-nums text-gray-900">
-                        {pesos.format(item.amount)}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-                <tfoot>
-                  <tr className="bg-gray-50 font-semibold text-gray-900">
-                    <td className="px-4 py-3" colSpan={2}>
-                      Total naming Marinduque, FY {active.year}
+                      </span>
                     </td>
-                    <td className="px-4 py-3 text-right tabular-nums">
-                      {pesos.format(active.total)}
+                    <td className="py-3 text-right font-semibold text-gray-900 tabular-nums">
+                      {pesos.format(item.amount)}
                     </td>
                   </tr>
-                </tfoot>
-              </table>
-            </div>
+                ))}
+              </tbody>
+              <tfoot>
+                <tr className="font-semibold text-primary-950">
+                  <td className="py-4 pr-4">
+                    Total naming Marinduque, FY {active.year}
+                  </td>
+                  <td className="py-4 text-right tabular-nums">
+                    {pesos.format(active.total)}
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+            {active.items.length > ITEMS_PREVIEW && (
+              <button
+                type="button"
+                aria-expanded={showAll}
+                onClick={() => setShowAll(!showAll)}
+                className="btn btn-secondary mt-4"
+              >
+                {showAll
+                  ? 'Show fewer items'
+                  : `Show all ${active.items.length} items`}
+              </button>
+            )}
           </div>
         )}
       </Section>
 
-      <Section>
-        <Heading level={2}>Sources and caveats</Heading>
-        <ul className="mb-4 max-w-3xl list-disc space-y-1 pl-5 text-sm text-gray-700">
+      <Section className="pt-0 md:pt-0">
+        <h2 className="section-title">Sources and caveats</h2>
+        <ul className="mt-6 max-w-3xl list-disc space-y-3 pl-5 text-gray-700">
           <li>
             FY 2027 figures load live from the BetterGov.ph Budget API on every
             visit; they run from the NEP and House Bill 10858 through the
@@ -525,8 +573,8 @@ function LiveView({
             comparisons between documents, not findings of wrongdoing.
           </li>
         </ul>
-        <ul className="space-y-3 text-sm">
-          <li>
+        <ul className="mt-10 grid gap-4 md:grid-cols-2">
+          <li className="card p-5">
             <a
               href={PORTAL_URL}
               className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
@@ -539,7 +587,7 @@ function LiveView({
               how each figure was found.
             </p>
           </li>
-          <li>
+          <li className="card p-5">
             <a
               href={DISTRICT_URL}
               className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
@@ -551,7 +599,7 @@ function LiveView({
               District card: office envelope, FY 2027 comparison, methodology.
             </p>
           </li>
-          <li>
+          <li className="card p-5">
             <a
               href={BICAM_URL}
               className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"
@@ -563,7 +611,7 @@ function LiveView({
               Department-by-department conference amounts as they stand.
             </p>
           </li>
-          <li>
+          <li className="card p-5">
             <a
               href="https://budget.bettergov.ph/hgab/2027/methodology"
               className="inline-flex items-center gap-2 font-semibold text-primary-800 underline underline-offset-2"

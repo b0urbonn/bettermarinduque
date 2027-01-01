@@ -4,7 +4,6 @@ import { useQueryState } from 'nuqs';
 import { Search as SearchIcon } from 'lucide-react';
 import { ResultsSkeleton } from '../components/ui/LoadingSkeleton';
 import PageHeader from '../components/ui/PageHeader';
-import PageGraphic from '../components/brand/PageGraphic';
 import SEO from '../components/SEO';
 import { searchClient, SEARCH_INDEX } from '../lib/meilisearch';
 import type { SearchHit } from '../lib/meilisearch';
@@ -65,22 +64,22 @@ export default function Search() {
       <PageHeader
         title="Search"
         description="Search across Marinduque services and government information."
-        illustration={<PageGraphic kind="search" />}
         breadcrumbItems={[{ label: 'Home', href: '/' }, { label: 'Search' }]}
       />
-      <div className="portal-container py-8 md:py-10">
+      <div className="portal-container py-12 sm:py-16">
         <div className="max-w-3xl">
-          <div className="relative mb-8">
+          <div className="relative mb-10">
             <SearchIcon
-              className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-500"
+              className="absolute left-4 top-1/2 size-6 -translate-y-1/2 text-gray-500"
               aria-hidden="true"
             />
             <input
               type="search"
               value={query}
               onChange={e => setQuery(e.target.value || null)}
+              aria-label="Search services, departments, guides"
               placeholder="Search services, departments, guides..."
-              className="field pl-11"
+              className="field min-h-16 pl-13 text-lg"
               autoFocus
             />
           </div>
@@ -88,7 +87,7 @@ export default function Search() {
           {error && (
             <div
               role="status"
-              className="text-center py-12 text-red-600 text-sm"
+              className="border-t border-gray-300 py-8 text-lg text-secondary-700"
             >
               {error}
             </div>
@@ -97,48 +96,45 @@ export default function Search() {
           {isLoading && <ResultsSkeleton label="Searching…" />}
 
           {!error && results?.length === 0 && (
-            <div role="status" className="text-center py-12 text-gray-600">
+            <div
+              role="status"
+              className="border-t border-gray-300 py-8 text-lg text-gray-800"
+            >
               No results for{' '}
               <span className="font-medium">&ldquo;{searchTerm}&rdquo;</span>
             </div>
           )}
 
           {results && results.length > 0 && (
-            <div className="space-y-3 motion-safe:animate-fade-in">
+            <div className="motion-safe:animate-fade-in">
               <p role="status" className="text-sm text-gray-600 mb-4">
                 {results.length} result{results.length !== 1 ? 's' : ''} for{' '}
                 &ldquo;{searchTerm}&rdquo;
               </p>
-              {results.map(hit => (
-                <Link key={hit.id} to={hit.url} className="block group">
-                  <div className="card card-hover p-4">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span
-                        className={`chip ${
-                          hit.type === 'service'
-                            ? 'border-primary-200 bg-primary-50 text-primary-700'
-                            : 'border-accent-200 bg-accent-50 text-accent-800'
-                        }`}
-                      >
+              <ul className="border-b border-gray-300">
+                {results.map(hit => (
+                  <li key={hit.id} className="border-t border-gray-300">
+                    <Link to={hit.url} className="group block py-6">
+                      <p className="text-sm font-semibold text-primary-700">
                         {hit.category}
-                      </span>
-                    </div>
-                    <h2 className="font-display font-extrabold tracking-tight text-gray-900 group-hover:text-primary-800">
-                      {hit.title}
-                    </h2>
-                    {hit.description && (
-                      <p className="mt-1 text-sm leading-relaxed text-gray-600 line-clamp-2">
-                        {hit.description}
                       </p>
-                    )}
-                  </div>
-                </Link>
-              ))}
+                      <h2 className="mt-1 text-2xl font-bold text-primary-950 underline-offset-4 group-hover:underline">
+                        {hit.title}
+                      </h2>
+                      {hit.description && (
+                        <p className="mt-2 line-clamp-2 leading-relaxed text-gray-700">
+                          {hit.description}
+                        </p>
+                      )}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
 
           {!searchTerm && (
-            <div className="text-center py-12 text-gray-500 text-sm">
+            <div className="border-t border-gray-300 py-8 text-lg text-gray-700">
               Start typing to search across services and government information
             </div>
           )}

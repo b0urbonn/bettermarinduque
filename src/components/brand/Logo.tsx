@@ -9,7 +9,7 @@ interface LogoProps {
 export default function Logo({ className, variant = 'color' }: LogoProps) {
   return (
     <picture
-      className={`inline-flex shrink-0 ${variant === 'light' ? 'rounded-md bg-white p-1' : ''}`}
+      className={`inline-flex shrink-0 ${variant === 'light' ? 'rounded-md bg-white p-1' : 'mix-blend-multiply'}`}
     >
       <source srcSet={logoWebp} type="image/webp" />
       <img

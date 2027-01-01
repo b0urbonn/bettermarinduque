@@ -21,3 +21,8 @@ export function truncateText(text: string, maxLength: number): string {
 export const getRandomNumber = (min: number, max: number): number => {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 };
+
+/** Lowercase without accents, so that "Seño" also matches "seno". */
+export function normalizeSearch(text: string) {
+  return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
+}

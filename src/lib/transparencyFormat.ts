@@ -1,5 +1,8 @@
 import type { FundTracker, LedgerEntry } from '../data/transparency';
 
+/** Chart colours for money in, checked for colour-blind readers. */
+export const inflowColors = { received: '#0080a0', scheduled: '#f0a400' };
+
 export function formatMoney(amount: number, currency: string, compact = true) {
   return new Intl.NumberFormat('en-US', {
     style: 'currency',

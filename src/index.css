@@ -10,43 +10,61 @@
 
   --font-display: var(--font-kapwa-display);
 
-  --color-sand-50: #fbfaf6;
-  --color-sand-100: #f5f1e8;
-  --color-sand-200: #ebe3d1;
+  /* A step larger than Tailwind's defaults, for easier reading. */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.5rem;
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.75rem;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.75rem;
 
-  --color-primary-50: #eef4ff;
-  --color-primary-100: #dbe7fe;
-  --color-primary-200: #bbd2fd;
-  --color-primary-300: #90b5fa;
-  --color-primary-400: #6194f2;
-  --color-primary-500: #3272de;
-  --color-primary-600: #1758cc;
-  --color-primary-700: #1246af;
-  --color-primary-800: #14398d;
-  --color-primary-900: #122c64;
-  --color-primary-950: #0b1a3d;
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.75rem;
 
-  --color-secondary-50: #fdecec;
-  --color-secondary-100: #f9d0d0;
-  --color-secondary-200: #f2a1a1;
-  --color-secondary-300: #e86b6b;
-  --color-secondary-400: #d83c3c;
-  --color-secondary-500: #b8202a;
-  --color-secondary-600: #9a1a23;
-  --color-secondary-700: #7a151c;
-  --color-secondary-800: #5a1015;
-  --color-secondary-900: #3a0a0d;
+  /* The island on the maps */
+  --color-land: #8bd3a0;
+  --color-land-light: #b5e6c1;
 
-  --color-accent-50: #fdf8e7;
-  --color-accent-100: #faefc4;
-  --color-accent-200: #f5df8a;
-  --color-accent-300: #efcb4f;
-  --color-accent-400: #e5b52a;
-  --color-accent-500: #c99a14;
-  --color-accent-600: #a07a0f;
-  --color-accent-700: #7a5d0c;
-  --color-accent-800: #54400a;
-  --color-accent-900: #2f2405;
+  --color-sand-50: #ffffff;
+  --color-sand-100: #eef7f8;
+  --color-sand-200: #dcecef;
+
+  --color-primary-50: #ebf9fb;
+  --color-primary-100: #cff0f4;
+  --color-primary-200: #a2e0e9;
+  --color-primary-300: #66c9d8;
+  --color-primary-400: #2babc0;
+  --color-primary-500: #128ca2;
+  --color-primary-600: #0b7186;
+  --color-primary-700: #0a5a6c;
+  --color-primary-800: #0b4757;
+  --color-primary-900: #0a3644;
+  --color-primary-950: #04222d;
+
+  --color-secondary-50: #fff0ef;
+  --color-secondary-100: #ffdedb;
+  --color-secondary-200: #ffbab5;
+  --color-secondary-300: #ff8d86;
+  --color-secondary-400: #f4564f;
+  --color-secondary-500: #d92d2d;
+  --color-secondary-600: #ba2024;
+  --color-secondary-700: #981a1f;
+  --color-secondary-800: #77151a;
+  --color-secondary-900: #4d0d11;
+
+  --color-accent-50: #fff9e5;
+  --color-accent-100: #fff0bf;
+  --color-accent-200: #ffe285;
+  --color-accent-300: #ffd147;
+  --color-accent-400: #ffc11c;
+  --color-accent-500: #d99a00;
+  --color-accent-600: #a87500;
+  --color-accent-700: #7d5700;
+  --color-accent-800: #543b00;
+  --color-accent-900: #302200;
 
   --color-success-50: #e6f7ef;
   --color-success-100: #ccefdf;
@@ -81,16 +99,16 @@
   --color-error-800: #5a1212;
   --color-error-900: #2d0909;
 
-  --color-gray-50: #f8f9fa;
-  --color-gray-100: #f1f3f5;
-  --color-gray-200: #e9ecef;
-  --color-gray-300: #dee2e6;
-  --color-gray-400: #ced4da;
-  --color-gray-500: #adb5bd;
-  --color-gray-600: #868e96;
-  --color-gray-700: #495057;
-  --color-gray-800: #343a40;
-  --color-gray-900: #212529;
+  --color-gray-50: #f5f8f9;
+  --color-gray-100: #eaf0f2;
+  --color-gray-200: #dbe4e7;
+  --color-gray-300: #c1cdd2;
+  --color-gray-400: #93a3aa;
+  --color-gray-500: #5f6e75;
+  --color-gray-600: #4b5960;
+  --color-gray-700: #38454b;
+  --color-gray-800: #242f34;
+  --color-gray-900: #131c20;
 
   --animate-fade-in: fadeIn 180ms ease-out;
   --animate-slide-in: slideIn 0.5s ease-out;
@@ -154,9 +172,23 @@ div[id] {
   }
 
   body {
+    background-color: var(--color-sand-50);
     color: var(--color-gray-900);
+    font-size: 1.125rem;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Targets of in-page links take focus but are not controls. */
+  [tabindex='-1']:focus {
+    outline: none;
+  }
+
+  /* Room for the tab bar on small screens */
+  @media (width < 64rem) {
+    body {
+      padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+    }
   }
 
   h1,
@@ -172,50 +204,48 @@ div[id] {
   }
 }
 
-.portal-link {
-  color: var(--color-primary-700);
-  text-decoration: underline;
-  text-decoration-color: color-mix(
-    in srgb,
-    var(--color-primary-700) 35%,
-    transparent
-  );
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.22em;
-  transition:
-    color 150ms,
-    text-decoration-color 150ms;
-}
+/* In a layer so that utilities such as text-white can override it. */
+@layer components {
+  .portal-link {
+    color: var(--color-primary-700);
+    text-decoration: underline;
+    text-decoration-color: color-mix(
+      in srgb,
+      var(--color-primary-700) 35%,
+      transparent
+    );
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.22em;
+    transition:
+      color 150ms,
+      text-decoration-color 150ms;
+  }
 
-.portal-link:hover {
-  color: var(--color-primary-900);
-  text-decoration-color: currentColor;
+  .portal-link:hover {
+    color: var(--color-primary-900);
+    text-decoration-color: currentColor;
+  }
 }
 
 /* Shared surfaces and controls */
 @utility card {
-  border-radius: 1rem;
-  border: 1px solid var(--color-gray-200);
+  border-radius: 1.25rem;
   background-color: white;
   box-shadow:
-    0 1px 2px 0 rgb(16 24 40 / 0.04),
-    0 1px 3px 0 rgb(16 24 40 / 0.05);
+    0 0 0 1px rgb(10 54 68 / 0.07),
+    0 10px 30px -14px rgb(10 54 68 / 0.22);
 }
 
 @utility card-hover {
-  transition-property: transform, box-shadow, border-color, background-color;
-  transition-duration: 200ms;
-  transition-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  transition:
+    translate 220ms ease-out,
+    box-shadow 220ms ease-out;
 
   &:hover {
-    border-color: var(--color-primary-200);
-    box-shadow: 0 16px 36px -18px rgb(18 44 100 / 0.35);
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    &:hover {
-      transform: translateY(-2px);
-    }
+    translate: 0 -4px;
+    box-shadow:
+      0 0 0 1px rgb(10 54 68 / 0.1),
+      0 22px 44px -18px rgb(10 54 68 / 0.38);
   }
 }
 
@@ -225,23 +255,32 @@ div[id] {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 9999px;
+  border-radius: 0.875rem;
   padding-inline: 1.25rem;
-  font-size: 0.875rem;
+  font-size: 1rem;
   line-height: 1.25rem;
   font-weight: 600;
+  text-align: center;
   white-space: nowrap;
+
+  @media (width < 40rem) {
+    white-space: normal;
+  }
+
   transition:
     background-color 150ms,
     color 150ms,
     border-color 150ms,
-    box-shadow 150ms;
+    scale 150ms;
+
+  &:active {
+    scale: 0.97;
+  }
 }
 
 @utility btn-primary {
   background-color: var(--color-primary-700);
   color: white;
-  box-shadow: 0 1px 2px rgb(18 44 100 / 0.2);
 
   &:hover {
     background-color: var(--color-primary-800);
@@ -288,24 +327,22 @@ div[id] {
 }
 
 @utility eyebrow {
-  font-size: 0.75rem;
-  line-height: 1rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
   color: var(--color-primary-700);
 }
 
 @utility section-title {
   font-family: var(--font-display);
-  font-size: 1.625rem;
-  line-height: 1.2;
+  font-size: 2.125rem;
+  line-height: 1.08;
   font-weight: 800;
-  letter-spacing: -0.02em;
-  color: var(--color-gray-900);
+  letter-spacing: -0.025em;
+  color: var(--color-primary-950);
 
   @media (min-width: 640px) {
-    font-size: 2rem;
+    font-size: 3rem;
   }
 }
 
@@ -316,10 +353,9 @@ div[id] {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 0.75rem;
-  background-color: var(--color-primary-50);
-  color: var(--color-primary-700);
-  box-shadow: inset 0 0 0 1px var(--color-primary-100);
+  border-radius: 0.5rem;
+  background-color: var(--color-sand-100);
+  color: var(--color-primary-800);
 }
 
 @utility chip {
@@ -330,7 +366,7 @@ div[id] {
   border: 1px solid var(--color-primary-100);
   background-color: var(--color-primary-50);
   padding: 0.125rem 0.625rem;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   line-height: 1.25rem;
   font-weight: 600;
   color: var(--color-primary-800);
@@ -360,30 +396,27 @@ div[id] {
   &:focus-visible {
     outline: none;
     border-color: var(--color-primary-600);
-    box-shadow: 0 0 0 4px rgb(50 114 222 / 0.18);
+    box-shadow: 0 0 0 4px rgb(24 82 103 / 0.2);
+  }
+}
+
+/* One-line tab strip that scrolls sideways, fading out at the edge */
+@utility scroll-row {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-right: 2.5rem;
+  scrollbar-width: none;
+  white-space: nowrap;
+  mask-image: linear-gradient(to right, black calc(100% - 2.5rem), transparent);
+
+  &::-webkit-scrollbar {
+    display: none;
   }
 }
 
 /* Dark navy band used by page headers and the home hero */
 @utility hero-surface {
   background-color: var(--color-primary-950);
-  background-image:
-    radial-gradient(
-      60rem 30rem at 85% -10%,
-      rgb(50 114 222 / 0.45),
-      transparent 60%
-    ),
-    radial-gradient(
-      40rem 24rem at -10% 120%,
-      rgb(201 154 20 / 0.22),
-      transparent 60%
-    ),
-    linear-gradient(
-      135deg,
-      var(--color-primary-950),
-      var(--color-primary-900) 55%,
-      var(--color-primary-800)
-    );
   color: white;
 }
 
@@ -394,6 +427,173 @@ div[id] {
 
   details[open] .details-body {
     animation: fadeIn 200ms ease-out;
+  }
+
+  .hero-rise {
+    animation: hero-rise 700ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+
+  .sea-wave {
+    animation: sea-wave 8s linear infinite;
+  }
+
+  .sea-ship {
+    animation: sea-ship 5s ease-in-out infinite alternate;
+  }
+
+  .sky-float {
+    animation: sky-float 9s ease-in-out infinite alternate;
+  }
+
+  .ring-phone {
+    animation: ring-phone 700ms ease-in-out 1s 3;
+  }
+
+  :root[data-motion='paused'] :is(.sea-wave, .sea-ship, .sky-float) {
+    animation-play-state: paused;
+  }
+
+  /* Tied to scrolling, so nothing moves unless the reader does. */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 11rem;
+    }
+
+    .hero-drift {
+      animation: hero-drift linear both;
+      animation-timeline: scroll();
+      animation-range: 0px 50rem;
+    }
+
+    .photo-drift {
+      animation: photo-drift linear both;
+      animation-timeline: view();
+    }
+
+    .draw-down {
+      transform-origin: top;
+      animation: draw-down linear both;
+      animation-timeline: view();
+      animation-range: cover 30% cover 70%;
+    }
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    translate: 0 1.75rem;
+  }
+}
+
+@keyframes sea-wave {
+  to {
+    transform: translateX(-25%);
+  }
+}
+
+@keyframes sea-ship {
+  from {
+    transform: translate(-3rem, 3px) rotate(-3deg);
+  }
+  to {
+    transform: translate(1.5rem, -3px) rotate(3deg);
+  }
+}
+
+@keyframes sky-float {
+  to {
+    transform: translate(-1.25rem, 1rem) rotate(10deg);
+  }
+}
+
+@keyframes ring-phone {
+  25% {
+    rotate: -14deg;
+  }
+  75% {
+    rotate: 14deg;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0.15;
+    transform: translateY(3.5rem) scale(0.97);
+  }
+}
+
+@keyframes hero-drift {
+  to {
+    transform: translateY(7rem) scale(1.06);
+  }
+}
+
+@keyframes photo-drift {
+  from {
+    transform: scale(1.16) translateY(-5%);
+  }
+  to {
+    transform: scale(1.16) translateY(5%);
+  }
+}
+
+@keyframes draw-down {
+  from {
+    scale: 1 0;
+  }
+}
+
+/* Service guide tables: on phones each row becomes a card, so that the phone
+   number is never hidden off-screen. */
+.guide-table table {
+  margin: 0;
+}
+
+.guide-phone {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+@media (max-width: 639px) {
+  .guide-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .guide-table :is(table, tbody, tr, td) {
+    display: block;
+  }
+
+  .guide-table tr {
+    padding: 0.875rem 1rem;
+  }
+
+  .guide-table td {
+    padding: 0.125rem 0;
+  }
+
+  .guide-table td:first-child {
+    font-weight: 700;
+    color: var(--color-gray-900);
+  }
+
+  .guide-table td:not(:first-child)::before {
+    content: attr(data-label) ': ';
+    color: var(--color-gray-600);
+  }
+
+  .guide-table .guide-phone {
+    display: inline-flex;
+    min-height: 2.5rem;
+    align-items: center;
+    font-size: 1rem;
   }
 }
 

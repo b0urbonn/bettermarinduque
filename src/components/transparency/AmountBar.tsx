@@ -6,12 +6,13 @@ export default function AmountBar({
   amount,
   maximum,
   className,
-  fillClassName,
+  color,
 }: {
   amount: number;
   maximum: number;
   className?: string;
-  fillClassName?: string;
+  /** Matches the block for this amount in a chart nearby. */
+  color?: string;
 }) {
   const width = maximum > 0 ? (amount / maximum) * 100 : 0;
   const track = useRef<HTMLDivElement>(null);
@@ -37,13 +38,13 @@ export default function AmountBar({
       ref={track}
       aria-hidden="true"
       className={cn(
-        'transparency-amount-bar h-2 overflow-hidden rounded-full bg-gray-200',
+        'transparency-amount-bar h-2 overflow-hidden rounded-r bg-gray-200',
         className
       )}
     >
       <div
-        className={cn('h-full rounded-full bg-primary-700', fillClassName)}
-        style={{ width: `${width}%` }}
+        className="h-full rounded-r bg-primary-700"
+        style={{ width: `${width}%`, backgroundColor: color }}
       />
     </div>
   );

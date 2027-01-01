@@ -31,6 +31,8 @@ This is a React 19 + TypeScript + Vite app for Philippine Local Government Units
 - `/services/:category/:documentSlug` — Service guide viewer (markdown content)
 - `/government` / `/government/:category` / `/government/:category/:documentSlug` — Government section
 - `/transparency` / `/transparency/:slug` — Transparency portal and fund trackers
+- `/stories`, `/visit`, `/history` — Videos, travel guide, and province history
+- `/tools` — Other BetterGov.ph projects (`src/data/betterGov.ts`)
 - `/search` — Only when `VITE_MEILISEARCH_HOST` is set
 - `*` — NotFound page
 
@@ -40,7 +42,7 @@ Content is stored as YAML and Markdown files under `content/`. Two parallel cont
 
 #### Services (`content/services/`)
 
-1. **`src/data/services.yaml`** — Top-level service categories (name, slug, icon, description). The `icon` field must be a valid Lucide React icon name.
+1. **`src/data/services.yaml`** — Top-level service categories (name, slug, icon, description). The `icon` field must be a Lucide React icon listed in `src/lib/contentIcons.ts`.
 2. **`content/services/{category-slug}/index.yaml`** — Lists pages under each category (`pages:` array with `name`, `slug`, `description`, `levels`). `levels` is a list of government levels that deliver the service — one or more of `barangay`, `municipal`, `provincial`, `national` (see `src/data/levels.ts`). These power the level filter and level badges on the services page.
 3. **`content/services/{category-slug}/{page-slug}.md`** — Actual markdown content for each service page.
 

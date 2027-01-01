@@ -13,13 +13,13 @@ export default function Footer() {
   return (
     <footer className="hero-surface relative isolate overflow-hidden">
       <MarinduqueMap className="pointer-events-none absolute -right-24 -bottom-32 -z-10 size-[34rem] text-white/[0.05]" />
-      <div className="portal-container py-12 md:py-14">
-        <div className="mb-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/15 bg-white/[0.06] p-5 backdrop-blur-sm sm:p-6">
+      <div className="portal-container py-8 md:py-14">
+        <div className="mb-8 flex flex-wrap items-center md:mb-10 justify-between gap-4 rounded-2xl bg-primary-900 p-5 sm:p-6">
           <div>
             <p className="font-display text-lg font-bold">
               In an emergency, call 911.
             </p>
-            <p className="mt-1 text-sm text-white/75">
+            <p className="mt-1 text-sm text-white/75 max-sm:hidden">
               Police, fire, and medical response anywhere in Marinduque. Local
               hotlines are on the home page.
             </p>
@@ -33,8 +33,8 @@ export default function Footer() {
             </Link>
           </div>
         </div>
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
-          <div>
+        <div className="grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-10 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
+          <div className="max-sm:col-span-2">
             <Link
               to="/"
               aria-label="BetterMarinduque home"
@@ -69,7 +69,7 @@ export default function Footer() {
           </div>
           {footerNavigation.map(({ title, links }) => (
             <div key={title}>
-              <h2 className="mb-4 font-sans text-xs font-bold tracking-[0.14em] text-accent-300 uppercase">
+              <h2 className="mb-4 font-display text-lg font-bold text-accent-300">
                 {title}
               </h2>
               <ul className="space-y-1 text-sm">
@@ -103,7 +103,7 @@ export default function Footer() {
             </div>
           ))}
         </div>
-        <div className="mt-12 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-white/15 pt-6 text-sm text-white/65">
+        <div className="mt-8 flex flex-wrap md:mt-12 items-center justify-between gap-x-6 gap-y-2 border-t border-white/15 pt-6 text-sm text-white/65">
           <p>
             An independent community initiative. Not an official website of the
             Province of Marinduque.

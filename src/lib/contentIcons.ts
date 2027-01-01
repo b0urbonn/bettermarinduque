@@ -1,0 +1,40 @@
+import {
+  Building2,
+  ClipboardList,
+  FileCheck,
+  GraduationCap,
+  HardHat,
+  Heart,
+  Home,
+  Landmark,
+  Scale,
+  Shield,
+  Trash2,
+  TreePine,
+  Users,
+  Wallet,
+  Wheat,
+  Wrench,
+  type LucideIcon,
+} from 'lucide-react';
+
+// Icons that the YAML content may name. Listing them keeps the rest of the
+// icon library out of the download; add an icon here before using it in YAML.
+export const contentIcons: Partial<Record<string, LucideIcon>> = {
+  Building2,
+  ClipboardList,
+  FileCheck,
+  GraduationCap,
+  HardHat,
+  Heart,
+  Home,
+  Landmark,
+  Scale,
+  Shield,
+  Trash2,
+  TreePine,
+  Users,
+  Wallet,
+  Wheat,
+  Wrench,
+};

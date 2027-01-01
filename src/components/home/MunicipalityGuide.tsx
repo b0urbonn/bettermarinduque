@@ -1,4 +1,5 @@
 import { Fragment, useState } from 'react';
+import { useSearchParams } from 'react-router';
 import { ArrowUpRight, ChevronDown, ChevronRight } from 'lucide-react';
 import { municipalBarangays } from '../../data/municipalBarangays';
 import {
@@ -53,9 +54,7 @@ function CouncilPanel({
     <dl className="grid gap-x-8 gap-y-3 py-3 sm:grid-cols-2">
       {rows.map(({ role, names }) => (
         <div key={role}>
-          <dt className="text-xs font-bold uppercase tracking-widest text-gray-600">
-            {role}
-          </dt>
+          <dt className="text-sm font-semibold text-gray-600">{role}</dt>
           <dd className="mt-0.5">
             <ul className="space-y-0.5">
               {names.map(n => (
@@ -86,7 +85,8 @@ export default function MunicipalityGuide({
   sectionId = 'town-guide',
   expanded = false,
 }: MunicipalityGuideProps) {
-  const [query, setQuery] = useState('');
+  const [params] = useSearchParams();
+  const [query, setQuery] = useState(() => params.get('barangay') ?? '');
   const [sortBy, setSortBy] = useState('name');
   const [openBarangay, setOpenBarangay] = useState<string>();
   const [councils, setCouncils] = useState<Councils>();
@@ -122,32 +122,27 @@ export default function MunicipalityGuide({
       id={sectionId}
       lang="en"
       aria-labelledby={`town-guide-heading-${slug}`}
-      className="mt-8"
     >
-      <h2
-        id={`town-guide-heading-${slug}`}
-        className="mb-4 font-display text-2xl font-extrabold tracking-tight text-gray-900"
-      >
+      <h2 id={`town-guide-heading-${slug}`} className="section-title">
         {name} town guide
       </h2>
-      <div className="grid gap-4 md:grid-cols-2">
-        <div
-          id={`contacts-${slug}`}
-          className="scroll-mt-32 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm"
-        >
-          <h3 className="text-lg font-bold text-gray-900">Local contacts</h3>
-          <dl className="mt-3 divide-y divide-gray-200 text-sm">
+      <div className="mt-8 grid items-start gap-4 lg:grid-cols-[1fr_1.4fr]">
+        <div id={`contacts-${slug}`} className="card p-5 sm:p-7">
+          <h3 className="font-display text-2xl font-bold tracking-[-0.025em] text-primary-950">
+            Local contacts
+          </h3>
+          <dl className="mt-3 divide-y divide-gray-200">
             {contacts.map(({ label, number }) => (
               <div
                 key={label}
-                className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
+                className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2.5"
               >
                 <dt>{label}</dt>
                 <dd>
                   <a
                     href={`tel:+63${number.replace(/\D/g, '').slice(1)}`}
                     aria-label={`Call ${name} ${label}: ${number}`}
-                    className="portal-link inline-flex min-h-11 items-center whitespace-nowrap font-semibold tabular-nums"
+                    className="btn btn-primary px-4 whitespace-nowrap tabular-nums"
                   >
                     {number}
                   </a>
@@ -171,16 +166,13 @@ export default function MunicipalityGuide({
             .
           </p>
         </div>
-        <div
-          id={`places-${slug}`}
-          className="scroll-mt-32 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm"
-        >
-          <h3 className="text-lg font-bold text-gray-900">
+        <div id={`places-${slug}`} className="card p-5 sm:p-7">
+          <h3 className="font-display text-2xl font-bold tracking-[-0.025em] text-primary-950">
             Places and culture
           </h3>
-          <ul className="mt-3 space-y-3 text-sm">
+          <ul className="mt-3 divide-y divide-gray-200">
             {guide.places.map(place => (
-              <li key={place.name}>
+              <li key={place.name} className="py-4">
                 <a
                   href={place.source}
                   className="portal-link inline-flex items-baseline gap-1 font-semibold"
@@ -192,13 +184,11 @@ export default function MunicipalityGuide({
                     className="shrink-0"
                   />
                 </a>
-                <p className="mt-1 leading-relaxed text-gray-700">
-                  {place.description}
-                </p>
+                <p className="mt-1 text-gray-700">{place.description}</p>
               </li>
             ))}
           </ul>
-          <p className="mt-4 border-t border-gray-300 pt-3 text-sm text-gray-700">
+          <p className="mt-4 text-gray-700">
             Local celebration ·{' '}
             <a href={festivalSource} className="portal-link font-semibold">
               {guide.festival}
@@ -209,49 +199,55 @@ export default function MunicipalityGuide({
       <details
         id={`barangays-${slug}`}
         open={expanded}
-        className="group mt-4 scroll-mt-32 rounded-2xl border border-gray-200 bg-white shadow-sm"
+        className="card group mt-4 px-5 pb-5 sm:px-7"
       >
-        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 rounded-t-xl p-4 font-bold transition-colors hover:bg-gray-50 group-open:rounded-b-none [&::-webkit-details-marker]:hidden">
-          Barangay directory{' '}
-          <span className="mr-auto text-sm font-normal text-gray-700">
-            · {barangays.length} barangays
-          </span>
+        <summary className="relative flex cursor-pointer list-none flex-wrap items-baseline gap-x-3 pt-6 pr-9 pb-4 [&::-webkit-details-marker]:hidden">
+          <h3 className="font-display text-2xl font-bold tracking-[-0.025em] text-primary-950 sm:text-3xl">
+            Barangay directory
+          </h3>
+          <span className="text-gray-700">{barangays.length} barangays</span>
           <ChevronDown
-            size={19}
+            size={24}
             aria-hidden="true"
-            className="shrink-0 transition-transform duration-300 group-open:rotate-180"
+            className="absolute top-7 right-0 transition-transform duration-300 group-open:rotate-180"
           />
         </summary>
-        <div className="details-body border-t border-gray-200 px-4 py-4 sm:px-5">
-          <label
-            htmlFor={`barangay-search-${slug}`}
-            className="block text-sm font-semibold"
-          >
-            Search by barangay name or code
-          </label>
-          <input
-            id={`barangay-search-${slug}`}
-            type="search"
-            value={query}
-            onChange={event => setQuery(event.target.value)}
-            className="field mt-2 max-w-md"
-          />
-          <label
-            htmlFor={`barangay-sort-${slug}`}
-            className="mt-3 block text-sm font-semibold"
-          >
-            Sort barangays
-          </label>
-          <select
-            id={`barangay-sort-${slug}`}
-            value={sortBy}
-            onChange={event => setSortBy(event.target.value)}
-            className="field mt-2 w-auto text-sm"
-          >
-            <option value="name">Name · A to Z</option>
-            <option value="population">Population · highest first</option>
-          </select>
-          <p role="status" className="mt-2 text-sm text-gray-700">
+        <div className="details-body">
+          <div className="grid gap-4 sm:grid-cols-[minmax(0,1fr)_auto]">
+            <div>
+              <label
+                htmlFor={`barangay-search-${slug}`}
+                className="block text-sm font-semibold"
+              >
+                Search by barangay name or code
+              </label>
+              <input
+                id={`barangay-search-${slug}`}
+                type="search"
+                value={query}
+                onChange={event => setQuery(event.target.value)}
+                className="field mt-2"
+              />
+            </div>
+            <div>
+              <label
+                htmlFor={`barangay-sort-${slug}`}
+                className="block text-sm font-semibold"
+              >
+                Sort barangays
+              </label>
+              <select
+                id={`barangay-sort-${slug}`}
+                value={sortBy}
+                onChange={event => setSortBy(event.target.value)}
+                className="field mt-2"
+              >
+                <option value="name">Name · A to Z</option>
+                <option value="population">Population · highest first</option>
+              </select>
+            </div>
+          </div>
+          <p role="status" className="mt-4 text-sm text-gray-700">
             {searchTerm
               ? `${matches.length} of ${barangays.length} barangays shown`
               : `${barangays.length} barangays`}
@@ -261,14 +257,14 @@ export default function MunicipalityGuide({
               role="region"
               aria-label={`${name} barangay directory`}
               tabIndex={0}
-              className="mt-3 max-h-[28rem] overflow-auto rounded-xl border border-gray-200"
+              className="mt-3 max-h-96 sm:max-h-[34rem] overflow-auto border-b border-gray-300"
             >
               <table className="w-full text-left text-sm">
                 <caption className="sr-only">
                   {name} barangays, their punong barangay, and 2024 census
                   populations
                 </caption>
-                <thead className="sticky top-0 border-y border-gray-200 bg-gray-50">
+                <thead className="sticky top-0 z-10 bg-sand-100 text-primary-950">
                   <tr>
                     <th scope="col" className="px-2 py-2.5">
                       Barangay
@@ -295,7 +291,7 @@ export default function MunicipalityGuide({
                               type="button"
                               aria-expanded={open}
                               onClick={() => toggleBarangay(psgc)}
-                              className="inline-flex items-center gap-1.5 rounded-sm text-left transition-colors hover:text-primary-700 hover:underline"
+                              className="inline-flex min-h-9 items-center gap-1.5 rounded-sm text-left transition-colors hover:text-primary-700 hover:underline"
                             >
                               <ChevronRight
                                 size={14}
@@ -321,7 +317,10 @@ export default function MunicipalityGuide({
                         </tr>
                         {open && (
                           <tr>
-                            <td colSpan={4} className="bg-gray-50 px-3 text-sm">
+                            <td
+                              colSpan={4}
+                              className="bg-sand-100 px-3 text-sm"
+                            >
                               <div className="motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-top-1 motion-safe:duration-200">
                                 {councils ? (
                                   <CouncilPanel

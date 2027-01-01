@@ -1,12 +1,23 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, ArrowUpRight, Search } from 'lucide-react';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BookOpenCheck,
+  Building2,
+  FileText,
+  Landmark,
+  Search,
+} from 'lucide-react';
 import { Link, useLocation, useSearchParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { ResultsSkeleton } from '../ui/LoadingSkeleton';
-import PageGraphic from '../brand/PageGraphic';
+import headerPhoto from '../../assets/shore-header.jpg';
 import PageHeader from '../ui/PageHeader';
+import { normalizeSearch } from '../../lib/utils';
 import OnlineServices from './OnlineServices';
 import { citizenCharter, provincialWebsite } from '../../data/province';
+import { contentIcons } from '../../lib/contentIcons';
+import { toneFor } from '../../lib/tones';
 import { levelOrder } from '../../data/levels';
 import {
   getCategorySubcategories,
@@ -24,11 +35,46 @@ async function loadGuides() {
   );
 }
 
-type ServiceGuide = Awaited<ReturnType<typeof loadGuides>>[number];
-
-function normalizeSearch(text: string) {
-  return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
+function CategoryIcon({
+  slug,
+  className,
+}: {
+  slug: string;
+  className: string;
+}) {
+  const index = categories.findIndex(category => category.slug === slug);
+  const Icon = contentIcons[categories[index].icon] ?? FileText;
+  return (
+    <span
+      className={`inline-flex shrink-0 items-center justify-center ${toneFor(index)} ${className}`}
+    >
+      <Icon className="size-1/2" aria-hidden="true" />
+    </span>
+  );
 }
+
+const officialResources = [
+  {
+    key: 'charter',
+    href: citizenCharter,
+    external: true,
+    Icon: BookOpenCheck,
+  },
+  {
+    key: 'officeDirectory',
+    href: provincialWebsite + '/contact-us/',
+    external: true,
+    Icon: Building2,
+  },
+  {
+    key: 'departments',
+    href: '/government',
+    external: false,
+    Icon: Landmark,
+  },
+] as const;
+
+type ServiceGuide = Awaited<ReturnType<typeof loadGuides>>[number];
 
 // Guide text is matched from the start of a word, so that a short term such
 // as "id" does not match inside "said".
@@ -90,6 +136,7 @@ export default function ServicesSection() {
           // Title matches come before guides that only mention the words.
           .sort((a, b) => Number(a.mentionOnly) - Number(b.mentionOnly));
   const ready = results !== undefined;
+  const filtering = Boolean(query || activeCategory || activeLevel);
 
   useEffect(() => {
     if (!searching || bodies) return;
@@ -149,26 +196,21 @@ export default function ServicesSection() {
   return (
     <div lang={i18n.resolvedLanguage}>
       <PageHeader
+        photo={headerPhoto}
         title={t('directory.heading')}
         description={t('directory.description')}
-        illustration={<PageGraphic kind="services" />}
         breadcrumbItems={[
           { label: t('navbar.home'), href: '/' },
           { label: t('navbar.services') },
         ]}
       />
-      <div className="portal-container py-7 sm:py-9">
-        {i18n.resolvedLanguage === 'fil' && (
-          <p className="mb-5 rounded-xl border border-primary-100 bg-primary-50 px-4 py-3 text-sm text-primary-900">
-            {t('directory.englishGuides')}
-          </p>
-        )}
+      <div className="portal-container pb-8 sm:pb-14">
         <div
           role="search"
           aria-label={t('hero.searchLabel')}
-          className="card p-4 sm:p-6"
+          className="card relative z-10 mt-4 p-4 sm:p-6 md:-mt-10"
         >
-          <div className="grid gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(12rem,0.5fr)]">
+          <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_18rem]">
             <div>
               <label
                 htmlFor="service-search"
@@ -178,9 +220,9 @@ export default function ServicesSection() {
               </label>
               <div className="relative">
                 <Search
-                  size={19}
+                  size={22}
                   aria-hidden="true"
-                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-500"
+                  className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-primary-700"
                 />
                 <input
                   id="service-search"
@@ -188,7 +230,7 @@ export default function ServicesSection() {
                   value={query}
                   onChange={event => updateFilter('q', event.target.value)}
                   placeholder={t('hero.searchPlaceholder')}
-                  className="field pl-10"
+                  className="field min-h-14 pl-12 text-lg"
                 />
               </div>
             </div>
@@ -203,7 +245,7 @@ export default function ServicesSection() {
                 id="service-category"
                 value={activeCategory?.slug ?? ''}
                 onChange={event => updateFilter('category', event.target.value)}
-                className="field"
+                className="field min-h-14"
               >
                 <option value="">{t('directory.allCategories')}</option>
                 {categories.map(({ category, slug }) => (
@@ -214,83 +256,121 @@ export default function ServicesSection() {
               </select>
             </div>
           </div>
-          <div
-            role="group"
-            aria-label={t('directory.level')}
-            className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-2 border-t border-gray-100 pt-4"
-          >
-            <span className="text-sm font-semibold text-gray-800">
-              {t('directory.level')}
-            </span>
-            <button
-              type="button"
-              aria-pressed={!activeLevel}
-              onClick={() => updateFilter('level', '')}
-              className={`min-h-9 rounded-full border px-3.5 text-sm font-semibold transition-colors duration-150 ${
-                activeLevel
-                  ? 'border-gray-300 bg-white text-gray-700 hover:border-primary-400 hover:text-primary-800'
-                  : 'border-primary-700 bg-primary-700 text-white'
-              }`}
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+            <div
+              role="group"
+              aria-label={t('directory.level')}
+              className="flex flex-wrap gap-2"
             >
-              {t('directory.allLevels')}
-            </button>
-            {levelOrder
-              .filter(level => level !== 'national')
-              .map(level => (
+              {[
+                undefined,
+                ...levelOrder.filter(level => level !== 'national'),
+              ].map(level => (
                 <button
-                  key={level}
+                  key={level ?? 'all'}
                   type="button"
                   aria-pressed={activeLevel === level}
-                  onClick={() => updateFilter('level', level)}
-                  className={`min-h-9 rounded-full border px-3.5 text-sm font-semibold transition-colors duration-150 ${
+                  onClick={() => updateFilter('level', level ?? '')}
+                  className={`min-h-11 rounded-xl px-4 text-sm font-semibold transition-colors duration-150 ${
                     activeLevel === level
-                      ? 'border-primary-700 bg-primary-700 text-white'
-                      : 'border-gray-300 bg-white text-gray-700 hover:border-primary-400 hover:text-primary-800'
+                      ? 'bg-primary-700 text-white'
+                      : 'bg-sand-100 text-gray-800 hover:bg-primary-100'
                   }`}
                 >
-                  {t(`levels.${level}`)}
+                  {t(level ? `levels.${level}` : 'directory.allLevels')}
                 </button>
               ))}
-          </div>
-          <div className="mt-1 flex min-h-11 flex-wrap items-center justify-between gap-x-3">
-            <p role="status" className="text-sm text-gray-600">
-              {results
-                ? t('directory.resultCount', { count: results.length })
-                : t('directory.loading')}
-            </p>
-            {(query || activeCategory || activeLevel) && (
-              <button
-                type="button"
-                onClick={clearFilters}
-                className="min-h-11 rounded-sm px-1 text-sm font-semibold text-primary-700 underline underline-offset-4"
-              >
-                {t('directory.clear')}
-              </button>
-            )}
+            </div>
+            <div className="flex min-h-11 flex-wrap items-center gap-x-4">
+              <p role="status" className="text-sm text-gray-700">
+                {results
+                  ? t('directory.resultCount', { count: results.length })
+                  : t('directory.loading')}
+              </p>
+              {filtering && (
+                <button
+                  type="button"
+                  onClick={clearFilters}
+                  className="min-h-11 rounded-sm px-1 text-sm font-semibold text-primary-700 underline underline-offset-4"
+                >
+                  {t('directory.clear')}
+                </button>
+              )}
+            </div>
           </div>
         </div>
-        <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-10">
-          <section aria-labelledby="service-results-heading">
-            <h2
-              id="service-results-heading"
-              className="font-display text-xl font-extrabold tracking-tight text-gray-900"
-            >
-              {t('directory.guides')}
-            </h2>
-            {results?.length === 0 && (
-              <p className="py-5 text-gray-700">{t('directory.noResults')}</p>
-            )}
-            {!results && (
-              <div className="mt-3">
-                <ResultsSkeleton />
-              </div>
-            )}
+
+        <section
+          aria-labelledby="service-results-heading"
+          className="mt-10 sm:mt-14"
+        >
+          <h2
+            id="service-results-heading"
+            lang={activeCategory ? 'en' : undefined}
+            className="section-title"
+          >
+            {activeCategory?.category ?? t('directory.guides')}
+          </h2>
+          {i18n.resolvedLanguage === 'fil' && (
+            <p className="mt-2 text-gray-700">{t('directory.englishGuides')}</p>
+          )}
+          {results?.length === 0 && (
+            <p className="mt-4 text-lg text-gray-700">
+              {t('directory.noResults')}
+            </p>
+          )}
+          {!results && (
+            <div className="mt-6">
+              <ResultsSkeleton />
+            </div>
+          )}
+          {results && !filtering && (
             <ul
               lang="en"
-              hidden={!results?.length}
-              className="mt-3 space-y-2.5 motion-safe:animate-fade-in"
+              className="mt-6 grid gap-4 motion-safe:animate-fade-in sm:mt-8 md:grid-cols-2 lg:grid-cols-3"
             >
-              {results?.map(({ guide, mentionOnly }) => {
+              {categories.map(({ category, slug, description }) => (
+                <li key={slug} className="card flex flex-col p-5 sm:p-6">
+                  <div className="flex items-center gap-4">
+                    <CategoryIcon slug={slug} className="size-14 rounded-2xl" />
+                    <h3 className="text-xl leading-tight font-bold text-primary-950">
+                      {category}
+                    </h3>
+                  </div>
+                  <p className="mt-3 text-sm text-gray-600 max-sm:hidden">
+                    {description}
+                  </p>
+                  <ul className="mt-3 -mx-2">
+                    {results
+                      .filter(({ guide }) => guide.category.slug === slug)
+                      .map(({ guide }) => (
+                        <li key={guide.slug}>
+                          <Link
+                            id={`service-result-${slug}/${guide.slug}`}
+                            to={`/services/${slug}/${guide.slug}`}
+                            state={{ serviceSearch: '' }}
+                            className="group flex min-h-11 items-center justify-between gap-3 rounded-xl px-2 py-2 text-base leading-snug font-semibold text-primary-800 hover:bg-primary-50"
+                          >
+                            {guide.name}
+                            <ArrowRight
+                              size={18}
+                              aria-hidden="true"
+                              className="shrink-0 text-primary-500 transition-transform duration-200 group-hover:translate-x-1"
+                            />
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </li>
+              ))}
+            </ul>
+          )}
+          {results && filtering && (
+            <ul
+              lang="en"
+              className="mt-6 grid gap-4 motion-safe:animate-fade-in sm:mt-8 md:grid-cols-2 lg:grid-cols-3"
+            >
+              {results.map(({ guide, mentionOnly }) => {
                 const { name, slug, category, description, levels } = guide;
                 const guideKey = `${category.slug}/${slug}`;
                 return (
@@ -300,108 +380,93 @@ export default function ServicesSection() {
                       aria-labelledby={`service-title-${guideKey}`}
                       to={`/services/${guideKey}`}
                       state={{ serviceSearch: params.toString() }}
-                      className="group card card-hover flex min-h-14 items-center justify-between gap-3 p-4"
+                      className="card card-hover group flex h-full flex-col p-5 sm:p-6"
                     >
-                      <div className="min-w-0">
-                        <p className="text-xs font-semibold tracking-wide text-primary-700 uppercase">
-                          {category.category}
-                        </p>
-                        <h3
-                          id={`service-title-${guideKey}`}
-                          className="mt-0.5 text-base leading-snug font-bold text-gray-900 group-hover:text-primary-800"
-                        >
-                          {name}
-                        </h3>
-                        {description && (
-                          <p className="mt-1.5 text-sm leading-relaxed text-gray-700">
-                            {description}
-                          </p>
-                        )}
-                        {mentionOnly && (
-                          <p
-                            lang={i18n.resolvedLanguage}
-                            className="mt-1.5 text-xs text-gray-600 italic"
-                          >
-                            {t('directory.mentioned')}
-                          </p>
-                        )}
-                        {levels && (
-                          <p
-                            lang={i18n.resolvedLanguage}
-                            className="mt-2 flex flex-wrap gap-1.5"
-                          >
-                            {levels.map(level => (
-                              <span
-                                key={level}
-                                className="chip px-2.5 py-0.5 text-xs"
-                              >
-                                {t(`levels.${level}`)}
-                              </span>
-                            ))}
-                          </p>
-                        )}
-                      </div>
-                      <span className="icon-tile size-9 shrink-0 bg-primary-50 text-primary-700 transition-colors duration-200 group-hover:bg-primary-700 group-hover:text-white">
-                        <ArrowRight
-                          size={16}
-                          aria-hidden="true"
-                          className="transition-transform duration-200 group-hover:translate-x-0.5"
+                      <span className="flex items-center gap-3 text-sm text-gray-700">
+                        <CategoryIcon
+                          slug={category.slug}
+                          className="size-10 rounded-xl"
                         />
+                        {category.category}
                       </span>
+                      <h3
+                        id={`service-title-${guideKey}`}
+                        className="mt-3 text-xl leading-snug font-bold text-primary-950 underline-offset-4 group-hover:underline"
+                      >
+                        {name}
+                      </h3>
+                      {description && (
+                        <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-700">
+                          {description}
+                        </p>
+                      )}
+                      {mentionOnly && (
+                        <p
+                          lang={i18n.resolvedLanguage}
+                          className="mt-2 text-sm text-gray-600 italic"
+                        >
+                          {t('directory.mentioned')}
+                        </p>
+                      )}
+                      {levels && (
+                        <p
+                          lang={i18n.resolvedLanguage}
+                          className="mt-4 flex flex-wrap gap-1.5"
+                        >
+                          {levels.map(level => (
+                            <span key={level} className="chip">
+                              {t(`levels.${level}`)}
+                            </span>
+                          ))}
+                        </p>
+                      )}
                     </Link>
                   </li>
                 );
               })}
             </ul>
-          </section>
-          <aside
-            aria-labelledby="official-resources-heading"
-            className="card self-start p-5"
+          )}
+        </section>
+
+        <aside aria-labelledby="official-resources-heading" className="mt-14">
+          <h2
+            id="official-resources-heading"
+            className="text-2xl font-extrabold tracking-tight text-primary-950"
           >
-            <h2
-              id="official-resources-heading"
-              className="font-display text-lg font-extrabold tracking-tight text-gray-900"
-            >
-              {t('directory.officialResources')}
-            </h2>
-            <ul className="mt-1 text-sm">
-              <li>
-                <a
-                  href={citizenCharter}
-                  className="portal-link inline-flex min-h-11 items-center gap-1"
-                >
-                  {t('directory.charter')}{' '}
-                  <ArrowUpRight
-                    size={14}
-                    className="shrink-0"
+            {t('directory.officialResources')}
+          </h2>
+          <ul className="mt-4 grid gap-3 md:grid-cols-3">
+            {officialResources.map(({ key, href, external, Icon }) => {
+              const Arrow = external ? ArrowUpRight : ArrowRight;
+              const content = (
+                <>
+                  <Icon
+                    size={24}
+                    className="shrink-0 text-primary-700"
                     aria-hidden="true"
                   />
-                </a>
-              </li>
-              <li>
-                <a
-                  href={provincialWebsite + '/contact-us/'}
-                  className="portal-link inline-flex min-h-11 items-center gap-1"
-                >
-                  {t('directory.officeDirectory')}{' '}
-                  <ArrowUpRight
-                    size={14}
-                    className="shrink-0"
-                    aria-hidden="true"
-                  />
-                </a>
-              </li>
-              <li>
-                <Link
-                  to="/government"
-                  className="portal-link inline-flex min-h-11 items-center"
-                >
-                  {t('directory.departments')}
-                </Link>
-              </li>
-            </ul>
-          </aside>
-        </div>
+                  <span className="flex-1">{t(`directory.${key}`)}</span>
+                  <Arrow size={18} className="shrink-0" aria-hidden="true" />
+                </>
+              );
+              const className =
+                'card card-hover flex min-h-16 items-center gap-3 px-5 py-3 font-semibold text-primary-900';
+              return (
+                <li key={key}>
+                  {external ? (
+                    <a href={href} className={className}>
+                      {content}
+                    </a>
+                  ) : (
+                    <Link to={href} className={className}>
+                      {content}
+                    </Link>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </aside>
         <OnlineServices />
       </div>
     </div>

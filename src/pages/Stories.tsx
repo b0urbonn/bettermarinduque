@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Clapperboard, Play, X } from 'lucide-react';
+import { ArrowUpRight, Play, X } from 'lucide-react';
 import SEO from '../components/SEO';
+import headerPhoto from '../assets/moriones-header.jpg';
 import PageHeader from '../components/ui/PageHeader';
 import Section from '../components/ui/Section';
-import { Heading } from '../components/ui/Heading';
 import { storiesVideos, videoEmbed, type StoryVideo } from '../data/stories';
 import { formatPartialDate } from '../lib/transparencyFormat';
 import { contactMailto } from '../data/navigation';
@@ -83,10 +83,10 @@ function VideoModal({
         <div className="p-5">
           <div className="flex items-start justify-between gap-4">
             <div className="min-w-0">
-              <h2 className="font-display text-xl font-extrabold tracking-tight text-gray-900">
+              <h2 className="text-2xl font-bold text-primary-950">
                 {video.title}
               </h2>
-              <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500">
+              <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gray-700">
                 {video.date && <span>{formatPartialDate(video.date)}</span>}
                 {video.date && video.source && (
                   <span aria-hidden="true">·</span>
@@ -109,7 +109,7 @@ function VideoModal({
               type="button"
               onClick={onClose}
               aria-label="Close video"
-              className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-gray-200 text-gray-600 hover:bg-gray-100"
+              className="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-gray-200 text-gray-600 hover:bg-gray-100"
             >
               <X size={18} aria-hidden="true" />
             </button>
@@ -154,71 +154,69 @@ export default function Stories() {
         keywords="Marinduque stories, Marinduque videos, province updates"
       />
       <PageHeader
+        photo={headerPhoto}
         eyebrow="Videos"
         title="Stories"
-        description="Watch stories and videos about Marinduque — announcements, events, and moments from the province and its communities. Tap a card to watch."
+        description="Watch stories and videos about Marinduque — announcements, events, and moments from the province and its communities. Select a video to watch."
         breadcrumbItems={[{ label: 'Home', href: '/' }, { label: 'Stories' }]}
       />
       <Section>
         {storiesVideos.length === 0 ? (
-          <div className="card mx-auto max-w-xl p-8 text-center">
-            <span className="icon-tile mx-auto mb-3">
-              <Clapperboard className="size-6" aria-hidden="true" />
-            </span>
-            <Heading level={2}>No stories yet</Heading>
-            <p className="mt-2 text-sm text-gray-600">
+          <div className="max-w-2xl">
+            <h2 className="section-title">No stories yet</h2>
+            <p className="mt-4 leading-relaxed text-gray-800">
               Videos will appear here once they are added. If you have a public
               video about Marinduque, suggest it and we will take a look.
             </p>
-            <a href={SUGGEST_URL} className="btn btn-secondary mt-5">
+            <a href={SUGGEST_URL} className="btn btn-secondary mt-6">
               Suggest a story
-              <ArrowUpRight size={15} aria-hidden="true" />
+              <ArrowUpRight size={16} aria-hidden="true" />
             </a>
           </div>
         ) : (
-          <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="divide-y divide-gray-300">
             {storiesVideos.map(video => {
               const embed = videoEmbed(video.url);
               const cover = video.cover ?? embed?.thumbnailUrl;
               return (
-                <li key={video.url}>
+                <li key={video.url} className="py-10 first:pt-0 last:pb-0">
                   <button
                     type="button"
                     onClick={() => setActive(video)}
-                    className="card card-hover group flex w-full flex-col overflow-hidden p-0 text-left"
+                    className="group grid w-full cursor-pointer gap-6 text-left lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] lg:items-center lg:gap-14"
                     aria-label={`Watch: ${video.title}`}
                   >
-                    <div className="relative aspect-video w-full overflow-hidden bg-primary-950">
+                    <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-primary-950">
                       {cover ? (
                         <img
                           src={cover}
                           alt=""
                           loading="lazy"
-                          className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          className="absolute inset-0 size-full object-cover"
                         />
                       ) : (
-                        <div className="absolute inset-0 bg-linear-to-br from-primary-900 to-primary-700" />
+                        <div className="absolute inset-0 bg-primary-900" />
                       )}
                       <div className="absolute inset-0 bg-primary-950/20 transition-colors duration-200 group-hover:bg-primary-950/10" />
-                      <span className="absolute inset-0 flex items-center justify-center">
-                        <span className="flex size-14 items-center justify-center rounded-full bg-white/95 text-primary-800 shadow-lg transition-transform duration-200 group-hover:scale-110">
+                      <span className="absolute bottom-4 left-4 sm:bottom-6 sm:left-6">
+                        <span className="flex size-16 items-center justify-center rounded-full bg-accent-300 text-primary-950 transition-colors duration-200 group-hover:bg-white">
                           <Play
-                            className="ml-0.5 size-6 fill-current"
+                            className="ml-1 size-7 fill-current"
                             aria-hidden="true"
                           />
                         </span>
                       </span>
                     </div>
-                    <div className="flex flex-1 flex-col p-5">
-                      <h2 className="font-display text-lg leading-snug font-extrabold tracking-tight text-gray-900 group-hover:text-primary-800">
+                    <div className="min-w-0">
+                      <h2 className="text-3xl leading-tight font-bold text-primary-950 underline-offset-4 group-hover:underline sm:text-4xl">
                         {video.title}
                       </h2>
                       {video.description && (
-                        <p className="mt-1.5 line-clamp-3 flex-1 text-sm leading-relaxed text-gray-600">
+                        <p className="mt-4 leading-relaxed text-gray-800">
                           {video.description}
                         </p>
                       )}
-                      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500">
+                      <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gray-700">
                         {video.date && (
                           <span>{formatPartialDate(video.date)}</span>
                         )}
@@ -245,19 +243,23 @@ export default function Stories() {
           </ul>
         )}
       </Section>
-      <Section className="border-t border-gray-200 bg-sand-50">
-        <Heading level={2}>Suggest a story</Heading>
-        <p className="max-w-3xl text-gray-700">
-          Know a public video about Marinduque — an announcement, event recap,
-          or community story? Send us the link and we will consider adding it.
-          Only public YouTube, Facebook, and Google Drive videos can be embedded
-          on this page.
-        </p>
-        <div className="mt-4">
-          <a href={SUGGEST_URL} className="btn btn-secondary">
-            Suggest a story by email
-            <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
+      <Section className="bg-sand-100">
+        <div className="grid gap-5 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-16">
+          <h2 className="text-3xl leading-tight font-bold text-primary-950">
+            Suggest a story
+          </h2>
+          <div className="max-w-3xl">
+            <p className="leading-relaxed text-gray-800">
+              Know a public video about Marinduque — an announcement, event
+              recap, or community story? Send us the link and we will consider
+              adding it. Only public YouTube, Facebook, and Google Drive videos
+              can be embedded on this page.
+            </p>
+            <a href={SUGGEST_URL} className="btn btn-secondary mt-6">
+              Suggest a story by email
+              <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
+          </div>
         </div>
       </Section>
       {active && <VideoModal video={active} onClose={() => setActive(null)} />}

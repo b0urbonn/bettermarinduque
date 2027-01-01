@@ -25,7 +25,7 @@ export default function Government() {
       title={t('government.unavailableTitle')}
       description={t('government.unavailableDescription')}
     >
-      <div className="portal-container py-8">
+      <div className="portal-container py-14 lg:py-20">
         <Link
           to={governmentPaths.overview}
           className="portal-link inline-flex min-h-11 items-center gap-2 font-semibold"

@@ -28,7 +28,10 @@
     "censusSource": "2024 census · PSA",
     "psgcSource": "Municipalities and barangays · PSA",
     "eyebrow": "The Heart of the Philippines · MIMAROPA",
-    "factsEyebrow": "The province"
+    "factsEyebrow": "The province",
+    "aboutProvince": "About the province",
+    "pauseMotion": "Pause moving backgrounds",
+    "playMotion": "Play moving backgrounds"
   },
   "services": {
     "browse": "Browse service guides",
@@ -96,7 +99,9 @@
     "official": "Official provincial website",
     "language": "Interface language",
     "mainNavigation": "Main navigation",
-    "emergencyHint": "Dial 911"
+    "emergencyHint": "Dial 911",
+    "call911": "Call 911",
+    "quickNavigation": "Quick navigation"
   },
   "joinUs": {
     "stripTitle": "🚀 Join the #CivicTech Revolution",
@@ -364,5 +369,84 @@
     "charter": "Provincial Citizen’s Charter",
     "officeDirectory": "Provincial office directory",
     "departments": "Government departments"
+  },
+  "explore": {
+    "heading": "Get to know the island",
+    "visit": {
+      "title": "Getting to Marinduque",
+      "description": "The bus and ferry route from Manila, and how to get around once you land."
+    },
+    "history": {
+      "title": "History and culture",
+      "description": "From Pulang Lupa to the Moryonan: the events and traditions that shaped the province."
+    }
+  },
+  "search": {
+    "count_one": "{{count}} result",
+    "count_other": "{{count}} results",
+    "empty": "Nothing found for “{{query}}”. Try a shorter word.",
+    "all": "Search all service guides",
+    "kinds": {
+      "guide": "Service guide",
+      "town": "Town",
+      "barangay": "Barangay",
+      "page": "Page"
+    },
+    "label": "Search services, towns, and barangays",
+    "placeholder": "Search a service or barangay"
+  },
+  "today": {
+    "heading": "Marinduque right now",
+    "weatherTitle": "Weather in Boac",
+    "loading": "Checking the weather…",
+    "unavailable": "The live weather is not available right now. Please check PAGASA.",
+    "wind": "Wind {{speed}} km/h",
+    "rain": "{{percent}}% rain",
+    "seaTitle": "Sea between Lucena and Balanacan",
+    "waves": "Wave height now",
+    "wavesTomorrow": "Tomorrow: up to {{height}}",
+    "ferryTitle": "Lucena–Balanacan ferry fares",
+    "fares": {
+      "regular": "Regular",
+      "student": "Student",
+      "senior": "Senior or PWD",
+      "half": "Half fare"
+    },
+    "ferryNote": "Starhorse fares from {{date}}. Call the port for today’s trips. Source:",
+    "book": "Book on FerryEasy",
+    "caution": "These are computer forecasts, not official warnings. The Coast Guard and shipping lines decide if ferries sail.",
+    "pagasa": "Check PAGASA for official warnings",
+    "sky": {
+      "clear": "Clear",
+      "cloudy": "Cloudy",
+      "fog": "Foggy",
+      "rain": "Rain",
+      "storm": "Thunderstorm"
+    }
+  },
+  "hotlines": {
+    "heading": "Need help now?",
+    "description": "For police, fire, or medical emergencies, call 911. For local numbers, choose your town.",
+    "chooseTown": "Choose your town",
+    "police": "Police",
+    "fire": "Fire station",
+    "province": "Province-wide",
+    "hospitals": "Public hospitals",
+    "goToEmergencyRoom": "Go straight to the emergency room",
+    "save": "Save these numbers to your phone",
+    "whatToBring": "What to bring to the hospital",
+    "note": "Numbers come from public directories and the offices’ own posts, checked November 2026. Lines can change.",
+    "verify": "Check the provincial emergency directory"
+  },
+  "tools": {
+    "heading": "More free tools for Filipinos",
+    "description": "BetterGov.ph volunteers also build these sites.",
+    "all": "See all tools"
+  },
+  "tabs": {
+    "home": "Home",
+    "services": "Services",
+    "towns": "Towns",
+    "hotlines": "Hotlines"
   }
 }
