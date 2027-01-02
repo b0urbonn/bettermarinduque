@@ -7,6 +7,10 @@ export interface Hotline {
   description: string;
   number: string;
   tone: 'urgent' | 'default';
+  // Page that shows this number, and the month a person or a check last saw it
+  // there. Left out when no page could be opened: see docs/marinduque-facts.md.
+  source?: string;
+  checked?: string;
 }
 
 export const provincialHotlines: Hotline[] = [
@@ -15,18 +19,24 @@ export const provincialHotlines: Hotline[] = [
     description: 'Police, fire, and medical emergencies, nationwide',
     number: '911',
     tone: 'urgent',
+    source: 'https://ehotlines.e.gov.ph/',
+    checked: '2027-01',
   },
   {
     name: 'Philippine Red Cross',
     description: 'National hotline for ambulance and emergency help',
     number: '143',
     tone: 'urgent',
+    source: 'https://redcross.org.ph/contact-us/',
+    checked: '2027-01',
   },
   {
     name: 'Marinduque PDRRMO',
     description: 'Provincial disaster response and rescue, Capitol, Boac',
     number: '0968-226-5727',
     tone: 'default',
+    source: 'https://thedirectory.ph/marinduque/',
+    checked: '2027-01',
   },
   {
     name: 'Red Cross Marinduque Chapter',
@@ -48,6 +58,8 @@ export interface Hospital {
   location: string;
   description: string;
   number?: string;
+  source?: string;
+  checked?: string;
 }
 
 // The province has three government-owned hospitals (provincial
@@ -64,12 +76,18 @@ export const publicHospitals: Hospital[] = [
     location: 'Santa Cruz',
     description: 'Government district hospital in Santa Cruz.',
     number: '(042) 754-4306',
+    source:
+      'https://www.clinicfinderph.com/clinic/santa-cruz-sta-cruz-district-hospital',
+    checked: '2027-01',
   },
   {
     name: 'Torrijos Municipal Hospital',
     location: 'Torrijos',
     description: 'Government municipal hospital in Torrijos.',
     number: '(042) 753-0322',
+    source:
+      'https://mentalhealthph.org/directory/listing/torrijos-municipal-hospital/',
+    checked: '2027-01',
   },
 ];
 

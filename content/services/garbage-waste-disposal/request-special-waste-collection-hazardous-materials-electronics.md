@@ -34,3 +34,4 @@ Fees depend on the type and volume of waste and the transporter — confirm with
 
 - [Learn proper waste segregation and disposal methods](/services/garbage-waste-disposal/learn-proper-waste-segregation-and-disposal-methods)
 - [Check garbage collection schedules](/services/garbage-waste-disposal/check-garbage-collection-schedules-and-request-pickup)
+- [Ecological Solid Waste Management Act (RA 9003)](https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html)

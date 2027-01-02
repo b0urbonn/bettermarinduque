@@ -47,3 +47,5 @@ Reporting is free.
 
 - [Report illegal dumping](/services/garbage-waste-disposal/report-illegal-dumping-or-waste-management-violations)
 - [Join clean-up drives and tree planting activities](/services/environment/join-clean-up-drives-and-tree-planting-activities)
+- [Amended Fisheries Code (RA 10654)](https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html)
+- [Revised Forestry Code (PD 705)](https://lawphil.net/statutes/presdecs/pd1975/pd_705_1975.html)

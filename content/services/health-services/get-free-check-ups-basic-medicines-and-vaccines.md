@@ -36,3 +36,5 @@ Consultations, routine immunizations, prenatal care, and TB-DOTS at the RHU are 
 
 - [Access maternal care and child immunization](/services/health-services/access-maternal-care-and-child-immunization)
 - [Join health programs (nutrition, dengue control, TB treatment)](/services/health-services/join-health-programs-nutrition-dengue-control-tb-treatment)
+- [PhilHealth on free check-ups and medicines under YAKAP](https://www.philhealth.gov.ph/news/up/article/2026/news_6a0ab07d0e298.php)
+- [Mandatory Infants and Children Health Immunization Act (RA 10152)](https://lawphil.net/statutes/repacts/ra2011/ra_10152_2011.html)

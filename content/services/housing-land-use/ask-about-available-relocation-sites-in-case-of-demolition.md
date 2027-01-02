@@ -34,3 +34,4 @@ Consultation and registration are free.
 
 - [Apply for socialized housing or relocation projects](/services/housing-land-use/apply-for-socialized-housing-or-relocation-projects)
 - [Receive relief goods or cash aid during disasters](/services/social-welfare/receive-relief-goods-or-cash-aid-during-disasters)
+- [Urban Development and Housing Act (RA 7279)](https://lawphil.net/statutes/repacts/ra1992/ra_7279_1992.html)

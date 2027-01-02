@@ -35,3 +35,4 @@ Relief goods and government cash aid are free — never pay anyone to get on a l
 
 - [Learn about emergency response procedures and evacuation routes](/services/disaster-preparedness/learn-about-emergency-response-procedures-and-evacuation-routes)
 - [Ask about available relocation sites](/services/housing-land-use/ask-about-available-relocation-sites-in-case-of-demolition)
+- [DSWD crisis assistance (AICS)](https://crisis-intervention.dswd.gov.ph/)

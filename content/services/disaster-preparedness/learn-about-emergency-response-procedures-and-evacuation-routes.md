@@ -45,3 +45,5 @@ Local numbers are compiled from public directories and office pages (November 20
 
 - [Join disaster drills and evacuation planning](/services/disaster-preparedness/join-disaster-drills-and-evacuation-planning)
 - [Access disaster preparedness information and early warning systems](/services/disaster-preparedness/access-disaster-preparedness-information-and-early-warning-systems)
+- [DILG on the nationwide 911 hotline](https://calabarzon.dilg.gov.ph/one-number-for-all-emergencies-unified-911-to-launch-nationwide/)
+- [Disaster Risk Reduction and Management Act (RA 10121)](https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html)

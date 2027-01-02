@@ -44,3 +44,4 @@ Set by your municipality's revenue code — ask the Municipal Treasurer's Office
 
 - [Rent stalls in public markets](/services/business/rent-stalls-in-public-markets)
 - [Use public facilities](/services/infrastructure-public-works/use-public-facilities-like-gyms-barangay-halls-or-multipurpose-centers)
+- [Local Government Code (RA 7160)](https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html)

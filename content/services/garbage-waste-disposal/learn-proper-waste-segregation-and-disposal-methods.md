@@ -29,3 +29,4 @@ Segregation is free. Fines for violations (like illegal dumping or burning) are 
 
 - [Check garbage collection schedules and request pickup](/services/garbage-waste-disposal/check-garbage-collection-schedules-and-request-pickup)
 - [Report illegal dumping](/services/garbage-waste-disposal/report-illegal-dumping-or-waste-management-violations)
+- [Ecological Solid Waste Management Act (RA 9003)](https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html)

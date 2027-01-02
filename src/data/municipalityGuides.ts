@@ -21,6 +21,9 @@ interface MunicipalityGuide {
   localResponse: { label: string; number: string };
   // PNP municipal police station mobile line (directory and station posts).
   police: string;
+  // Page that shows the police number (a directory not run by the government,
+  // checked January 2027). The fire and response numbers have none yet.
+  policeSource?: string;
 }
 
 export const municipalityGuides = {
@@ -48,6 +51,8 @@ export const municipalityGuides = {
       number: '(042) 332-0166',
     },
     police: '0998-598-5802',
+    policeSource:
+      'https://police.contactnumbersph.com/boac-municipal-police-station/',
   },
   buenavista: {
     festival: 'Tubaan Festival',
@@ -73,6 +78,8 @@ export const municipalityGuides = {
       number: '0918-441-0544',
     },
     police: '0998-598-5804',
+    policeSource:
+      'https://police.contactnumbersph.com/buenavista-municipal-police-station-2/',
   },
   gasan: {
     festival: 'Gasang-gasang Festival',
@@ -97,6 +104,8 @@ export const municipalityGuides = {
       number: '(042) 332-0833',
     },
     police: '0998-598-5803',
+    policeSource:
+      'https://police.contactnumbersph.com/gasan-municipal-police-station/',
   },
   mogpog: {
     festival: 'Kangga Festival',
@@ -122,6 +131,8 @@ export const municipalityGuides = {
       number: '0917-813-7880',
     },
     police: '0998-598-5807',
+    policeSource:
+      'https://police.contactnumbersph.com/mogpog-municipal-police-station/',
   },
   'santa-cruz': {
     festival: 'Seafood Festival',
@@ -147,6 +158,8 @@ export const municipalityGuides = {
       number: '0920-455-4034',
     },
     police: '0998-598-5806',
+    policeSource:
+      'https://police.contactnumbersph.com/sta-cruz-municipal-police-station-3/',
   },
   torrijos: {
     festival: 'Torrijos Festival',
@@ -172,5 +185,7 @@ export const municipalityGuides = {
       number: '0919-523-7119',
     },
     police: '0998-598-5805',
+    policeSource:
+      'https://police.contactnumbersph.com/torrijos-municipal-police-station/',
   },
 } satisfies Record<string, MunicipalityGuide>;

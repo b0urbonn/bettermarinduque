@@ -33,3 +33,6 @@ Social welfare services are free.
 
 - [Apply for senior citizen, solo parent, or PWD assistance](/services/social-welfare/apply-for-senior-citizen-solo-parent-or-pwd-assistance)
 - [Receive relief goods or cash aid during disasters](/services/social-welfare/receive-relief-goods-or-cash-aid-during-disasters)
+- [DSWD crisis assistance (AICS)](https://crisis-intervention.dswd.gov.ph/)
+- [4Ps Act (RA 11310)](https://lawphil.net/statutes/repacts/ra2019/ra_11310_2019.html)
+- [Anti-Violence Against Women and Their Children Act (RA 9262)](https://lawphil.net/statutes/repacts/ra2004/ra_9262_2004.html)

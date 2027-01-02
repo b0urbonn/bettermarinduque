@@ -44,3 +44,4 @@ Reporting is free.
 
 - [Learn proper waste segregation and disposal methods](/services/garbage-waste-disposal/learn-proper-waste-segregation-and-disposal-methods)
 - [Report illegal logging, quarrying, or fishing](/services/environment/report-illegal-logging-quarrying-or-fishing)
+- [Ecological Solid Waste Management Act (RA 9003)](https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html)

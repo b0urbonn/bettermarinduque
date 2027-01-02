@@ -31,3 +31,4 @@ Barangay facilities are often free for residents or charge a small fee; municipa
 ## Related links
 
 - [Rent stalls in public markets or use LGU-managed cemeteries](/services/infrastructure-public-works/rent-stalls-in-public-markets-or-use-lgu-managed-cemeteries)
+- [Local Government Code (RA 7160)](https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html)

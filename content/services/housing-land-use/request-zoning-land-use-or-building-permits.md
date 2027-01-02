@@ -46,3 +46,4 @@ Fees depend on project cost and are set by the national building code and your m
 ## Related links
 
 - [Apply for barangay clearance and mayor's business permits](/services/business/apply-for-barangay-clearance-and-mayors-business-permits)
+- [National Building Code (PD 1096), permits](https://lawplayer.com/ph/act/pd-1096/section/chapter-3)

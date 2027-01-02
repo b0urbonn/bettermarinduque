@@ -42,3 +42,4 @@ Regular household collection is covered by your municipality; special pickups ma
 
 - [Learn proper waste segregation and disposal methods](/services/garbage-waste-disposal/learn-proper-waste-segregation-and-disposal-methods)
 - [Request special waste collection](/services/garbage-waste-disposal/request-special-waste-collection-hazardous-materials-electronics)
+- [Ecological Solid Waste Management Act (RA 9003)](https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html)

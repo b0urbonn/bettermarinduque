@@ -32,3 +32,4 @@ Connection fees and monthly dues are set by the water association or provider â€
 ## Related links
 
 - [Use public facilities like gyms, barangay halls, or multipurpose centers](/services/infrastructure-public-works/use-public-facilities-like-gyms-barangay-halls-or-multipurpose-centers)
+- [Local Government Code (RA 7160)](https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html)

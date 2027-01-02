@@ -163,6 +163,71 @@ Torrijos municipal government mobile: 0908-608-4894 (DILG directory; verify befo
   were read from search results of those pages: call to confirm. Older directories list
   (042) 332-1837.
 
+## Sources of the phone numbers (checked 2027-01-02)
+
+"Opened" means the page was opened and shows that number for that office. No number was
+changed. Most of these pages are directories not run by the government and show no date:
+call the office to be sure.
+
+- 911: [eGov hotlines](https://ehotlines.e.gov.ph/). 143:
+  [Philippine Red Cross](https://redcross.org.ph/contact-us/). Opened.
+- PDRRMO 0968-226-5727: [TheDirectory.ph](https://thedirectory.ph/marinduque/). Opened.
+- Santa Cruz District Hospital:
+  [ClinicFinder PH](https://www.clinicfinderph.com/clinic/santa-cruz-sta-cruz-district-hospital).
+  Torrijos Municipal Hospital:
+  [MentalHealthPH](https://mentalhealthph.org/directory/listing/torrijos-municipal-hospital/). Opened.
+- Mobile numbers of the six police stations:
+  [Police Stations Philippines](https://police.contactnumbersph.com/category/marinduque/). Opened.
+- Ferry ports: [Starhorse route page](https://starhorse.com.ph/routes/lucena-to-balanacan)
+  shows both numbers. Opened.
+- Not opened, because these sites refuse automated reading: the
+  [provincial emergency directory](https://marinduque.gov.ph/emergency-contacts/),
+  [DILG MIMAROPA](https://mimaropa.dilg.gov.ph/contact-us/field-office/),
+  [PNP directory, June 2026](https://pnp.gov.ph/wp-content/uploads/2026/07/PNP-TELEPHONE-DIRECTORY-As-of-JUNE-2026.pdf),
+  [BFP MIMAROPA](https://region4b.bfp.gov.ph/bfp-directory/bfp-mimaropa-directory/),
+  [Torrijos](https://hamossatorrijos.gov.ph/contact-us/) and
+  [MARELCO](https://marelco.org.ph/contact_us). A person should open them in a browser.
+- So these have no source yet: Red Cross Marinduque Chapter, MARELCO, all six fire
+  stations, and all six local response numbers.
+
+Conflicts for the owner to settle by calling. "Search" means the other number was only
+seen in search results of that page:
+
+- Santa Cruz MDRRMO: ours 0920-455-4034, also on
+  [Marinduque Guide](https://www.marinduqueguide.com/places/amara-sands) (opened). The
+  provincial directory lists 0949-996-7911 (search).
+- Torrijos MDRRMO: ours 0919-523-7119, as in the provincial directory (search). The town's
+  own site lists 0917-570-7825 and 0938-252-5227 (search); Marinduque Guide 0967-306-7372.
+- Torrijos fire: ours 0948-633-1549, as in the provincial directory (search). The town's
+  own site lists 0999-102-8059 and 0915-603-1549 (search).
+- Torrijos police: ours 0998-598-5805, also on the town's own site (search). The provincial
+  directory lists 0948-473-8803 (search).
+- Mogpog, Buenavista and Gasan MDRRMO: ours are as in the provincial directory (search).
+  Marinduque Guide lists 0917-164-3068, 0947-761-3187 and 0909-109-9922. It gives that
+  last number to the Coast Guard too, so be careful with this list.
+- Boac police landline: ours (042) 332-0166, as in the provincial directory (search).
+  Police Stations Philippines lists (042) 311-1547.
+- Boac fire: ours (042) 332-0255, as in the provincial directory (search). Marinduque News
+  lists 332-0160 (search).
+- Red Cross Marinduque Chapter: ours 0917-826-1395, as in the provincial directory
+  (search). Marinduque Guide lists 0947-164-8130, the same as its veterinary office.
+
+## Sources of the service guides (checked 2027-01-02)
+
+The 18 guides that had no outside link now have at least one under "Related links". Each
+page was opened and covers the main point of the guide, not every step. Town schedules,
+fees and papers have no online source: keep "ask your Municipal Hall". Differences found,
+with the guides left as they are:
+
+- Garbage collection: RA 9003, Section 10, gives barangays the collection of biodegradable
+  and reusable waste, and towns the rest. The guide calls it a municipal service.
+- Building permits: PD 1096, Section 302, asks for a certified copy of the land title, or
+  also a lease contract if the applicant is not the owner. The guide says "land title or tax declaration".
+- AICS: the DSWD page says to go to the nearest DSWD office. Two guides say to apply
+  through the MSWDO.
+- Demolition: RA 7279, Section 28, requires 30 days' notice and relocation for
+  underprivileged and homeless families. The guide does not mention this right.
+
 ## Online services added 2027-01-01
 
 - National ID: https://national-id.gov.ph (PSA).

@@ -32,3 +32,4 @@ Volunteering is free.
 
 - [Report illegal logging, quarrying, or fishing](/services/environment/report-illegal-logging-quarrying-or-fishing)
 - [Learn proper waste segregation](/services/garbage-waste-disposal/learn-proper-waste-segregation-and-disposal-methods)
+- [Arbor Day Act (RA 10176)](https://lawphil.net/statutes/repacts/ra2012/ra_10176_2012.html)

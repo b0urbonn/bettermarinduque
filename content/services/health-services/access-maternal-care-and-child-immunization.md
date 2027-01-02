@@ -39,3 +39,4 @@ Prenatal check-ups, immunizations, and TB-DOTS at the RHU are free. Hospital ser
 
 - [Get free check-ups, basic medicines, and vaccines](/services/health-services/get-free-check-ups-basic-medicines-and-vaccines)
 - [Go to the local hospital for treatment or confinement](/services/health-services/go-to-the-local-hospital-for-treatment-or-confinement)
+- [Mandatory Infants and Children Health Immunization Act (RA 10152)](https://lawphil.net/statutes/repacts/ra2011/ra_10152_2011.html)
