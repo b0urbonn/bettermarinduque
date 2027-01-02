@@ -55,7 +55,7 @@ export const municipalityGuides = {
       {
         name: 'National Museum of the Philippines – Marinduque',
         description:
-          'The museum in Barangay Malusak has exhibits on Moryonan, Marinduque shipwrecks, and the Philippine Rise.',
+          '(TEST UPDATE) The museum in Barangay Malusak has exhibits on Moryonan, Marinduque shipwrecks, and the Philippine Rise.',
         source:
           'https://www.nationalmuseum.gov.ph/our-museums-regional-area-and-site-museums-marinduque-romblon/',
       },

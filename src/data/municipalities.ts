@@ -11,7 +11,7 @@ export const municipalities = [
     mayor: 'Armi Carrion',
     viceMayor: 'Mark Anthony Seño',
     incomeClass: '1st',
-    tagline: 'Provincial capital',
+    tagline: 'Provincial capital (TEST UPDATE)',
     description:
       'The provincial capital and most populous town, home to Boac Cathedral and the National Museum of the Philippines – Marinduque.',
   },
