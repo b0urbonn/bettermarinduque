@@ -65,3 +65,4 @@ terraform.rc
 
 # Data watchdog report (generated in CI)
 WATCHDOG-REPORT.md
+FACTS-REPORT.md

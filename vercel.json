@@ -6,8 +6,31 @@
   "devCommand": "npm run dev",
   "rewrites": [
     {
+      "source": "/app/v1/:file*",
+      "destination": "https://raw.githubusercontent.com/b0urbonn/bettermarinduque/app-data/v1/:file*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/app/v1/:file*",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "1"
+        },
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "max-age=300, stale-if-error=604800"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "comment": "Sources checked daily by scripts/watchdog.mjs. Add or remove entries freely — each needs a unique url. 'note' explains what a change might mean for the curated content.",
+  "comment": "Sources checked daily by scripts/watchdog.mjs. Add or remove entries freely — each needs a unique url. 'note' explains what a change might mean for the curated content. 'read' (fares) compares only those facts and reports the old and new ones.",
   "sources": [
     {
       "name": "DILG Full Disclosure Policy Portal",
@@ -55,6 +55,12 @@
       "name": "BetterGov.ph Budget API (FY 2027)",
       "url": "https://budget.bettergov.ph/api/v1/hgab/2027",
       "note": "Live source for the national budget page. Changes here affect what visitors see at runtime; curated YAML only needs review when the budget moves from proposal to enactment."
+    },
+    {
+      "name": "Starhorse fares, Lucena to Balanacan",
+      "url": "https://starhorse.com.ph/routes/lucena-to-balanacan",
+      "read": "fares",
+      "note": "Update ferryFares and ferryFaresFrom in src/data/ferry.ts."
     }
   ]
 }

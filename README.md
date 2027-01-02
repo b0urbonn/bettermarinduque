@@ -128,6 +128,8 @@ Content is plain Markdown and YAML committed to this repo — no CMS, no databas
 - **Transparency trackers**: add `content/transparency/{slug}.yaml`, list it in `index.yaml`, and register it in `src/data/transparency.ts`.
 - **Template placeholders**: a `.md` file can have a same-named `.json` companion; `{PLACEHOLDER}` tokens in the markdown are filled from it (falling back to `VITE_*` env vars).
 
+Mobile app: a change to these facts on `main` reaches the app without a deploy. See [docs/app-data.md](docs/app-data.md).
+
 Guides: [CONTENT-GUIDE.md](CONTENT-GUIDE.md) · [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md) (non-technical editing)
 
 ## 📚 Data Provenance

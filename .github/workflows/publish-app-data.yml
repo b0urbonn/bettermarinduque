@@ -1,0 +1,202 @@
+name: Publish App Data
+
+# The mobile app downloads its facts and project lists from /app/v1/ of the
+# website. vercel.json serves that path from the `app-data` branch, and this
+# workflow writes that branch after every change to the facts on main, and once
+# a day for the government project lists. No deploy is needed.
+# The script and its checks are in the app's repo: scripts/publish-data.mjs.
+# For the owner: docs/app-data.md.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/**'
+      - 'src/data/**'
+      - '.github/workflows/publish-app-data.yml'
+  schedule:
+    # 05:30 Philippine time (UTC+8), daily
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+    inputs:
+      allow-removal:
+        description: 'I removed many guides, places or hotlines on purpose'
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: publish-app-data
+  cancel-in-progress: false
+
+# With this, a failure inside a pipe also stops the step.
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # Runs code from the app's repo and from npm, so it may only read.
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.build.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: b0urbonn/bettermarinduque-mobileapp
+          ref: main
+          path: app
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install the four packages that the script needs
+        working-directory: app
+        run: |
+          node scripts/data-packages.mjs .
+          npm ci --ignore-scripts
+      - name: Get what was published last
+        run: |
+          status=0
+          git -C site ls-remote --exit-code --heads origin app-data || status=$?
+          if [ "$status" = 0 ]; then
+            git -C site fetch --depth 1 origin app-data
+            mkdir previous
+            git -C site archive FETCH_HEAD v1 | tar -x -C previous
+          elif [ "$status" != 2 ]; then
+            # 2 means that the branch is not there yet.
+            exit "$status"
+          fi
+      - name: Build and check
+        id: build
+        env:
+          ALLOW_REMOVAL: ${{ inputs.allow-removal }}
+        run: |
+          options=()
+          if [ -d previous ]; then options+=(--previous previous/v1); fi
+          if [ "$ALLOW_REMOVAL" = true ]; then options+=(--allow-removal); fi
+          status=0
+          node app/scripts/publish-data.mjs site out "${options[@]}" > report.md 2>&1 || status=$?
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "$status" != 0 ]; then exit "$status"; fi
+          if [ -d previous ] && diff -qr previous/v1 out; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report
+          path: report.md
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outputs.changed == 'true'
+        with:
+          name: app-data
+          path: out
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+      - uses: actions/download-artifact@v4
+        with:
+          name: app-data
+          path: out
+      - name: Push to the app-data branch
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          status=0
+          git -C site ls-remote --exit-code --heads origin app-data || status=$?
+          if [ "$status" = 0 ]; then
+            git -C site fetch --depth 1 origin app-data
+            git -C site worktree add --detach ../data FETCH_HEAD
+          elif [ "$status" = 2 ]; then
+            git -C site worktree add --orphan -b app-data ../data
+          else
+            exit "$status"
+          fi
+          mkdir -p data/v1
+          for name in manifest content projects local-projects; do
+            cp "out/$name.json" "data/v1/$name.json"
+          done
+          cat > data/README.md <<'README'
+          # Data for the BetterMarinduque app
+
+          Written by `.github/workflows/publish-app-data.yml` on `main`. Do not edit it
+          here: the next run replaces it. To change or undo a fact, see
+          `docs/app-data.md` on `main`.
+          README
+          git -C data add README.md v1
+          if git -C data diff --cached --quiet; then exit 0; fi
+          git -C data commit --quiet \
+            -m "Publish $(jq -r .version out/manifest.json)" \
+            -m "From $GITHUB_SHA"
+          # Never forced: history stays, and a run that lost a race fails.
+          git -C data push origin HEAD:refs/heads/app-data
+
+  report:
+    needs: [build, publish]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: report
+      - name: Open or update issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          {
+            echo "# The app did not get the newest data"
+            echo
+            echo "The app keeps the last good copy. Correct the problem on main, and it runs again. Then close this issue."
+            echo
+            if [ -s report.md ]; then cat report.md; else echo "It stopped before the checks."; fi
+            echo
+            echo "---"
+            echo "Commit $GITHUB_SHA, [full log]($RUN_URL), [what to do]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/main/docs/app-data.md)"
+          } > issue.md
+          gh label create app-data \
+            --color D93F0B \
+            --description "The app's data was not published" \
+            --force
+          EXISTING=$(gh issue list --label app-data --state open \
+            --json number --jq '.[0].number')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file issue.md
+          else
+            gh issue create \
+              --title "App data was not published" \
+              --label app-data \
+              --body-file issue.md
+          fi

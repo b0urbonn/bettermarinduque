@@ -3,13 +3,15 @@ name: Data Watchdog
 # Checks the official sources listed in scripts/watchdog-sources.json every
 # day and opens (or updates) a GitHub issue when a source's content changes,
 # so a human can review and update content/transparency/ if needed.
+# Ferry fares get an issue of their own, with the old and the new value,
+# because people act on them.
 # The site pulls FY 2027 budget data live from the BetterGov.ph API, so no
 # data files are edited automatically.
 
 on:
   schedule:
     # 09:00 Philippine time (UTC+8), daily
-    - cron: "0 1 * * *"
+    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -52,4 +54,23 @@ jobs:
               --title "Data watchdog: official source changes detected" \
               --label data-watchdog \
               --body-file WATCHDOG-REPORT.md
+          fi
+      - name: Open or update the issue about facts
+        if: steps.watchdog.outputs.facts == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create check-facts \
+            --color B60205 \
+            --description "A fare changed at its source" \
+            --force
+          EXISTING=$(gh issue list --label check-facts --state open \
+            --json number --jq '.[0].number')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file FACTS-REPORT.md
+          else
+            gh issue create \
+              --title "Check these facts: they changed at their source" \
+              --label check-facts \
+              --body-file FACTS-REPORT.md
           fi
