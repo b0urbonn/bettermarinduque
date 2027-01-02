@@ -1,0 +1,51 @@
+name: Magdagdag ng lugar sa mapa / Add a place to the map
+description: Pasyalan, kainan, tindahan, o opisina na wala pa sa mapa. A place that the map does not have yet.
+title: 'Bagong lugar: '
+labels: [new-place]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Salamat! Mga pampublikong lugar at negosyo lang, **hindi pribadong bahay**. Makikita ng lahat ang form na ito, kaya huwag maglagay ng pribadong detalye.
+
+        *Public places and businesses only, never a private home. This form is public.*
+  - type: input
+    id: name
+    attributes:
+      label: Pangalan ng lugar / Name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Anong klase? / What kind?
+      options:
+        - Pasyalan / Place to visit
+        - Matutuluyan / Place to stay
+        - Kainan / Food
+        - Tindahan o palengke / Shop or market
+        - Opisina ng gobyerno / Government office
+        - Pulis o bumbero / Police or fire station
+        - Ospital o health center / Hospital or health center
+        - Paaralan / School
+        - Simbahan / Church
+        - Bangko o padala / Bank or money
+        - Gasolinahan / Fuel
+        - Terminal, pantalan, o airport / Terminal, port, or airport
+    validations:
+      required: true
+  - type: input
+    id: pin
+    attributes:
+      label: Pin sa mapa / Pin
+      description: Sa Google Maps, pindutin nang matagal ang lugar, tapos kopyahin ang dalawang numero. Puwede ring link ng mapa.
+      placeholder: 13.44781, 121.84012
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Paano mo nalaman? / How do you know?
+      description: Link ng page ng lugar, o sabihing nakapunta ka na roon.
+    validations:
+      required: true

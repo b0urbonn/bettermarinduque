@@ -346,5 +346,293 @@
     "lat": 13.32424,
     "lon": 121.84526,
     "source": "https://www.marinduqueguide.com/places/gasan-pinamalayan-ferry"
+  },
+  {
+    "kind": "health",
+    "name": "Bachao Ibaba Barangay Health Station",
+    "pin": "13.29853, 121.85942",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Bagacay Barangay Health Station",
+    "pin": "13.25139, 121.97280",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Balanacan Barangay Health Station",
+    "pin": "13.52949, 121.86786",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Bintakay Barangay Health Station",
+    "pin": "13.49944, 121.87931",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Binunga Barangay Health Station",
+    "pin": "13.40266, 121.91214",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Bonliw Barangay Health Station",
+    "pin": "13.37331, 122.11528",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Buangan Barangay Health Station",
+    "pin": "13.31195, 122.06855",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Butansapa Barangay Health Station",
+    "pin": "13.47809, 121.91345",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Cabugao Barangay Health Station",
+    "pin": "13.35382, 121.84243",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Cawit Barangay Health Station",
+    "pin": "13.38113, 121.82521",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Dawis Barangay Health Station",
+    "pin": "13.28425, 121.88979",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Hupi Barangay Health Station",
+    "pin": "13.50151, 122.02834",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Landy Barangay Health Station",
+    "pin": "13.49066, 122.00603",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Magapua Barangay Health Station",
+    "pin": "13.47176, 121.88713",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Malibago Barangay Health Station",
+    "pin": "13.27260, 122.00758",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Maranlig Barangay Health Station",
+    "pin": "13.34497, 122.06306",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Masiga Barangay Health Station",
+    "pin": "13.36170, 121.82754",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Matalaba Barangay Health Station",
+    "pin": "13.45890, 122.06167",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Matuyatuya Barangay Health Station",
+    "pin": "13.39317, 122.10431",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Maybo Barangay Health Station",
+    "pin": "13.41981, 121.85448",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Mongpong Barangay Health Station",
+    "pin": "13.51915, 122.16992",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Pulong-parang Barangay Health Station",
+    "pin": "13.42404, 122.06043",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Sayao Barangay Health Station",
+    "pin": "13.52099, 121.91904",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Tamayo Barangay Health Station",
+    "pin": "13.44927, 122.09358",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Taytay Barangay Health Station",
+    "pin": "13.42174, 122.08696",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Tiguion Barangay Health Station",
+    "pin": "13.33494, 121.86043",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Tigwi Barangay Health Station",
+    "pin": "13.27169, 122.04339",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Timbo Barangay Health Station",
+    "pin": "13.26652, 121.97629",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "hospital",
+    "name": "Santa Cruz District Hospital",
+    "pin": "13.47876, 122.03225",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Gasan Rural Health Unit",
+    "pin": "13.32586, 121.84706",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Mogpog Rural Health Unit",
+    "pin": "13.47392, 121.86081",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Pablo N. Marquez Memorial Health and Diagnostic Center",
+    "pin": "13.44578, 121.84023",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Santa Cruz Rural Health Unit I",
+    "pin": "13.47507, 122.02776",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "health",
+    "name": "Torrijos Rural Health Unit",
+    "pin": "13.31950, 122.08400",
+    "source": "https://data.bettergov.ph/datasets/26"
+  },
+  {
+    "kind": "visit",
+    "name": "Polo Island",
+    "town": "santa-cruz",
+    "pin": "13.51182, 122.08227",
+    "source": "https://www.openstreetmap.org/way/4318052"
+  },
+  {
+    "kind": "visit",
+    "name": "Mongpong Island",
+    "town": "santa-cruz",
+    "pin": "13.51648, 122.17809",
+    "source": "https://www.openstreetmap.org/way/5179669"
+  },
+  {
+    "kind": "visit",
+    "name": "Salomague Island",
+    "pin": "13.41106, 122.13517",
+    "source": "https://www.openstreetmap.org/way/4318030"
+  },
+  {
+    "kind": "visit",
+    "name": "Baltasar Island",
+    "town": "gasan",
+    "pin": "13.22504, 121.81191",
+    "source": "https://www.openstreetmap.org/way/5179610"
+  },
+  {
+    "kind": "visit",
+    "name": "Melchor Island",
+    "town": "gasan",
+    "pin": "13.23462, 121.83284",
+    "source": "https://www.openstreetmap.org/way/28792747"
+  },
+  {
+    "kind": "visit",
+    "name": "Hidalgo Island",
+    "town": "mogpog",
+    "pin": "13.53030, 121.85992",
+    "source": "https://www.openstreetmap.org/way/579045432"
+  },
+  {
+    "kind": "visit",
+    "name": "San Andres Islands",
+    "town": "mogpog",
+    "pin": "13.56561, 121.84165",
+    "source": "https://www.openstreetmap.org/way/263449446"
+  },
+  {
+    "kind": "stay",
+    "name": "Hilltop Hotel",
+    "pin": "13.47244, 121.86357",
+    "source": "https://www.openstreetmap.org/node/1769481736"
+  },
+  {
+    "kind": "stay",
+    "name": "Seaside View Events Place",
+    "pin": "13.43263, 121.81962",
+    "source": "https://www.openstreetmap.org/way/1203874184"
+  },
+  {
+    "kind": "visit",
+    "name": "Salvador del Mundo historical marker",
+    "pin": "13.44676, 121.84153",
+    "source": "https://www.wikidata.org/entity/Q43276986"
+  },
+  {
+    "kind": "visit",
+    "name": "Mark of the 100th Year of Founding historical marker",
+    "pin": "13.44608, 121.83984",
+    "source": "https://www.wikidata.org/entity/Q55506318"
+  },
+  {
+    "kind": "visit",
+    "name": "Ricardo M. Paras, Jr. historical marker",
+    "pin": "13.44238, 121.82808",
+    "source": "https://www.wikidata.org/entity/Q63107829"
+  },
+  {
+    "kind": "police",
+    "name": "Camp Col. Maximo Abad",
+    "pin": "13.44189, 121.82723",
+    "source": "https://www.openstreetmap.org/node/4847119322"
   }
 ]

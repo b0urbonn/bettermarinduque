@@ -20,6 +20,36 @@ by itself. There is no app update and no deploy.
 3. Call a phone number before you publish it. A wrong emergency number can hurt
    someone.
 
+## Add a place to the map
+
+1. Open [`src/data/morePlaces.json`](../src/data/morePlaces.json) and press the pencil.
+2. Copy this to the top, just below the first `[`, and change the values:
+
+   ```json
+     {
+       "kind": "visit",
+       "name": "Name of the place",
+       "pin": "13.44781, 121.84012",
+       "source": "https://page-that-tells-about-it"
+     },
+   ```
+
+3. Press **Commit changes** to `main`. The pin shows on the map in about 15 minutes, and
+   the bell in the app says that the map changed.
+
+- **`pin`**: on Google Maps, hold the place on a phone or right-click it on a computer,
+  and copy the two numbers. The app finds the town and barangay from it.
+- **`kind`**: `visit`, `stay`, `food`, `shop`, `office`, `hall`, `police`, `fire`,
+  `hospital`, `health`, `school`, `church`, `money`, `fuel`, `terminal`, `port` or
+  `transport`. Never a new word: older apps would refuse the whole file.
+- **`source`**: the page of the place or its office. Do not copy lists from Google Maps.
+- Never add a private home, also when it is mapped as a guest house.
+- For an island or a spot far from land, also add `"town": "mogpog"`.
+
+A wrong kind, a pin outside Marinduque or the same place twice stops the workflow, and
+its issue says which place to correct. People without access can ask for a place with the
+[form](https://github.com/b0urbonn/bettermarinduque/issues/new?template=new-place.yml).
+
 ## What happens next
 
 1. The workflow [Publish App Data](https://github.com/b0urbonn/bettermarinduque/actions/workflows/publish-app-data.yml)

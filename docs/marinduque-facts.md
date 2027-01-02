@@ -366,5 +366,13 @@ listings. Positions were checked against the barangay shapes, not on site.
 
 - Kabugsakan Falls: only the barangay (Tugos) is known, so the pin is its middle.
 - Santa Cruz Van Terminal: from a traveler's blog. Confirm with the town.
+- Added January 2, 2027: Santa Cruz District Hospital, 5 health units and centers, and 28
+  barangay health stations from BetterGov's
+  [Philippine Critical Facilities](https://data.bettergov.ph/datasets/26) (from UP WebGIS).
+  Each station's pin is in the barangay of its name. It does not prove that one is open.
+  Left out: Kilo-kilo, whose pin is in Libjo.
+- Also added then: seven islands, two places to stay and the PNP camp in Boac from
+  OpenStreetMap, and three historical markers from Wikidata. Elefante Island is a private
+  resort, so it is left out.
 - Left out: Pangi Butterfly Farm (reported closed), and Ka Amon Cave, Bintakay
   Cave and Norada Falls (no reliable position found).
