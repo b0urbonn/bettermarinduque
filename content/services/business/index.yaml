@@ -24,3 +24,9 @@ pages:
     slug: 'join-trade-fairs-business-expos-or-tourism-promotions'
     description: 'Participate in local trade fairs, business expos, and tourism promotion activities.'
     levels: [municipal, provincial]
+
+  - name: 'Find a job through PESO'
+    slug: 'find-a-job-through-peso'
+    keywords: [trabaho, hanapbuhay, DOLE, job fair, OFW]
+    description: 'How PESO helps jobseekers, and the free documents for first-time jobseekers.'
+    levels: [municipal, national]

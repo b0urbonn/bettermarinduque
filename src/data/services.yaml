@@ -25,7 +25,7 @@ categories:
   # Social Welfare Services
   - category: 'Social Welfare'
     slug: 'social-welfare'
-    description: 'What assistance is available for seniors, PWDs, solo parents, and indigent families, plus details on relief goods, and livelihood aid.'
+    description: 'What assistance is available for seniors, PWDs, solo parents, and indigent families, plus details on relief goods, livelihood aid, the National ID, and voter registration.'
     icon: 'Users'
 
   # Agriculture & Fisheries Services
@@ -61,5 +61,5 @@ categories:
   # Housing & Land Use Services
   - category: 'Housing & Land Use'
     slug: 'housing-land-use'
-    description: 'How to apply for housing projects, what zoning and building permits are needed, and where relocation sites are available.'
+    description: 'How to apply for housing projects, what zoning and building permits are needed, how to pay property tax or request a land title copy, and where relocation sites are available.'
     icon: 'Home'

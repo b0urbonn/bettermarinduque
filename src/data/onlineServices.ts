@@ -47,6 +47,28 @@ export const nationalServices: OnlineService[] = [
     url: 'https://psaserbilis.com.ph',
   },
   {
+    name: 'National ID',
+    description: 'Official PSA website of the Philippine National ID.',
+    url: 'https://national-id.gov.ph',
+  },
+  {
+    name: 'COMELEC Voter Registration',
+    description:
+      'Official election website, with voter registration information and forms.',
+    url: 'https://comelec.gov.ph',
+  },
+  {
+    name: 'PhilJobNet',
+    description: 'Free government job matching portal of DOLE.',
+    url: 'https://philjobnet.gov.ph',
+  },
+  {
+    name: 'LRA eSerbisyo (land titles)',
+    description:
+      'Request a certified true copy of a land title, delivered by courier.',
+    url: 'https://eserbisyo.lra.gov.ph',
+  },
+  {
     name: 'NBI Clearance',
     description: 'Apply for or renew an NBI clearance online.',
     url: 'https://clearance.nbi.gov.ph',
