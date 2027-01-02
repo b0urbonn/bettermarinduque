@@ -1,6 +1,6 @@
 # Join Trade Fairs, Business Expos, or Tourism Promotions
 
-(TEST UPDATE) How Marinduque businesses can join trade fairs, expos, and tourism promotions run by DTI, the province, and the municipalities.
+How Marinduque businesses can join trade fairs, expos, and tourism promotions run by DTI, the province, and the municipalities.
 
 ## Who can use this
 
