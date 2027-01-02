@@ -165,7 +165,11 @@
     "town": "santa-cruz",
     "lat": 13.51726,
     "lon": 121.95039,
-    "source": "https://www.marinduqueguide.com/places/bagumbungan-cave"
+    "source": "https://www.marinduqueguide.com/places/bagumbungan-cave",
+    "note": {
+      "en": "A travel guide said in October 2025 that the cave was closed to visitors. Ask the town of Santa Cruz before you go.",
+      "fil": "Ayon sa isang travel guide noong Oktubre 2025, sarado ang kuweba sa mga bisita. Magtanong muna sa munisipyo ng Santa Cruz bago pumunta."
+    }
   },
   {
     "kind": "visit",
@@ -634,5 +638,1189 @@
     "name": "Camp Col. Maximo Abad",
     "pin": "13.44189, 121.82723",
     "source": "https://www.openstreetmap.org/node/4847119322"
+  },
+  {
+    "kind": "church",
+    "name": "Bantad Catholic Chapel",
+    "town": "boac",
+    "pin": "13.45544, 121.84739",
+    "approximate": true,
+    "source": "https://www.facebook.com/286939415068056"
+  },
+  {
+    "kind": "church",
+    "name": "Door of Faith Church, Mahunig",
+    "town": "gasan",
+    "pin": "13.31369, 121.85249",
+    "approximate": true,
+    "source": "https://www.facebook.com/109069334251038"
+  },
+  {
+    "kind": "church",
+    "name": "Gasan Gospel Church",
+    "town": "gasan",
+    "pin": "13.32204, 121.84724",
+    "approximate": true,
+    "source": "https://www.facebook.com/450716834802362"
+  },
+  {
+    "kind": "church",
+    "name": "Matandang Gasan SDA Church",
+    "town": "gasan",
+    "pin": "13.32412, 121.86207",
+    "approximate": true,
+    "source": "https://www.facebook.com/109143808185894"
+  },
+  {
+    "kind": "church",
+    "name": "Our Mother of Perpetual Help Chapel",
+    "town": "mogpog",
+    "pin": "13.54199, 121.89184",
+    "approximate": true,
+    "source": "https://www.facebook.com/101073939357634"
+  },
+  {
+    "kind": "church",
+    "name": "St. Joseph the Worker Chapel",
+    "town": "mogpog",
+    "pin": "13.48607, 121.92071",
+    "approximate": true,
+    "source": "https://www.facebook.com/173184472535921"
+  },
+  {
+    "kind": "church",
+    "name": "Christian Bible Church of Kilo-Kilo",
+    "town": "santa-cruz",
+    "pin": "13.43737, 121.99161",
+    "approximate": true,
+    "source": "https://www.facebook.com/102515594851726"
+  },
+  {
+    "kind": "church",
+    "name": "Our Lady of Lourdes Parish",
+    "town": "torrijos",
+    "pin": "13.27146, 122.00684",
+    "approximate": true,
+    "source": "https://www.facebook.com/114969576877170"
+  },
+  {
+    "kind": "food",
+    "name": "10 Year Old Cafe",
+    "town": "boac",
+    "pin": "13.41928, 121.82239",
+    "approximate": true,
+    "source": "https://www.facebook.com/2046547812289307"
+  },
+  {
+    "kind": "food",
+    "name": "BFC Restaurant",
+    "town": "boac",
+    "pin": "13.44740, 121.83926",
+    "approximate": true,
+    "source": "https://www.facebook.com/452664388128064"
+  },
+  {
+    "kind": "food",
+    "name": "BesTea",
+    "town": "boac",
+    "pin": "13.44842, 121.83831",
+    "approximate": true,
+    "source": "https://www.facebook.com/905963999790316"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Rajo",
+    "town": "boac",
+    "pin": "13.44854, 121.83952",
+    "approximate": true,
+    "source": "https://www.facebook.com/873899635817255"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Ma Mita Restaurant",
+    "town": "boac",
+    "pin": "13.44847, 121.84063",
+    "approximate": true,
+    "source": "https://www.facebook.com/106453494420302"
+  },
+  {
+    "kind": "food",
+    "name": "Casa De Don Emilio",
+    "town": "boac",
+    "pin": "13.44802, 121.84008",
+    "approximate": true,
+    "source": "https://www.facebook.com/190269701039066"
+  },
+  {
+    "kind": "food",
+    "name": "Cely’s Kitchenette",
+    "town": "boac",
+    "pin": "13.44823, 121.83989",
+    "approximate": true,
+    "source": "https://www.facebook.com/194093401062728"
+  },
+  {
+    "kind": "food",
+    "name": "Chi Wing’s Panciteria",
+    "town": "boac",
+    "pin": "13.44773, 121.83937",
+    "approximate": true,
+    "source": "https://www.facebook.com/497507320682797"
+  },
+  {
+    "kind": "food",
+    "name": "Chinggay’s",
+    "town": "boac",
+    "pin": "13.44867, 121.84025",
+    "approximate": true,
+    "source": "https://www.facebook.com/497513080119984"
+  },
+  {
+    "kind": "food",
+    "name": "D’ Fort Cafe & Restaurant",
+    "town": "boac",
+    "pin": "13.44584, 121.84032",
+    "approximate": true,
+    "source": "https://www.facebook.com/1350203341674746"
+  },
+  {
+    "kind": "food",
+    "name": "Doughboys Cafe and Bakeshop",
+    "town": "boac",
+    "pin": "13.44748, 121.83926",
+    "approximate": true,
+    "source": "https://www.facebook.com/405626612919138"
+  },
+  {
+    "kind": "food",
+    "name": "Eomma K-Grill",
+    "town": "boac",
+    "pin": "13.41887, 121.82232",
+    "approximate": true,
+    "source": "https://www.facebook.com/103920955849174"
+  },
+  {
+    "kind": "food",
+    "name": "Nalu Night’s Bar&Restaurant",
+    "town": "boac",
+    "pin": "13.46648, 121.83276",
+    "approximate": true,
+    "source": "https://www.facebook.com/745128805357595"
+  },
+  {
+    "kind": "food",
+    "name": "Picaro Cafe",
+    "town": "boac",
+    "pin": "13.44750, 121.83961",
+    "approximate": true,
+    "source": "https://www.facebook.com/113364823842147"
+  },
+  {
+    "kind": "food",
+    "name": "Porknok Grill",
+    "town": "boac",
+    "pin": "13.44298, 121.82702",
+    "approximate": true,
+    "source": "https://www.facebook.com/375772202296924"
+  },
+  {
+    "kind": "food",
+    "name": "Potato Corner",
+    "town": "boac",
+    "pin": "13.44811, 121.84036",
+    "approximate": true,
+    "source": "https://overturemaps.org/"
+  },
+  {
+    "kind": "food",
+    "name": "Route 460",
+    "town": "boac",
+    "pin": "13.44920, 121.83670",
+    "approximate": true,
+    "source": "https://www.facebook.com/106179778307467"
+  },
+  {
+    "kind": "food",
+    "name": "Solomons Bakery",
+    "town": "boac",
+    "pin": "13.44805, 121.83882",
+    "approximate": true,
+    "source": "https://www.facebook.com/215548098980983"
+  },
+  {
+    "kind": "food",
+    "name": "T-Spot Tea Shop",
+    "town": "boac",
+    "pin": "13.44802, 121.84024",
+    "approximate": true,
+    "source": "https://www.facebook.com/104102260945762"
+  },
+  {
+    "kind": "food",
+    "name": "The Penthouse by Marina",
+    "town": "boac",
+    "pin": "13.41873, 121.82175",
+    "approximate": true,
+    "source": "https://www.facebook.com/106474505050518"
+  },
+  {
+    "kind": "food",
+    "name": "Tyang’s Restaurant",
+    "town": "boac",
+    "pin": "13.44879, 121.83657",
+    "approximate": true,
+    "source": "https://www.facebook.com/105784671974787"
+  },
+  {
+    "kind": "food",
+    "name": "Zmoke",
+    "town": "boac",
+    "pin": "13.44471, 121.82925",
+    "approximate": true,
+    "source": "https://www.facebook.com/102913861085754"
+  },
+  {
+    "kind": "food",
+    "name": "Happy Tummy",
+    "town": "boac",
+    "pin": "13.44821, 121.83974",
+    "approximate": true,
+    "source": "https://www.facebook.com/413350105670076"
+  },
+  {
+    "kind": "food",
+    "name": "Curba Grill",
+    "town": "buenavista",
+    "pin": "13.25741, 121.94507",
+    "approximate": true,
+    "source": "https://www.facebook.com/196084137598894"
+  },
+  {
+    "kind": "food",
+    "name": "Kadence Place and Restaurant",
+    "town": "buenavista",
+    "pin": "13.26808, 121.95361",
+    "approximate": true,
+    "source": "https://www.facebook.com/415368352592726"
+  },
+  {
+    "kind": "food",
+    "name": "Neighbor’s Crust",
+    "town": "buenavista",
+    "pin": "13.25424, 121.94218",
+    "approximate": true,
+    "source": "https://www.facebook.com/107874551344368"
+  },
+  {
+    "kind": "food",
+    "name": "Tambayan sa Curba",
+    "town": "buenavista",
+    "pin": "13.25714, 121.94483",
+    "approximate": true,
+    "source": "https://www.facebook.com/103651612406599"
+  },
+  {
+    "kind": "food",
+    "name": "A&D Hotel and Restobar",
+    "town": "gasan",
+    "pin": "13.32478, 121.84545",
+    "approximate": true,
+    "source": "https://www.facebook.com/266790269844182"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Tribu Gasan",
+    "town": "gasan",
+    "pin": "13.32886, 121.84531",
+    "approximate": true,
+    "source": "https://www.facebook.com/100459181656336"
+  },
+  {
+    "kind": "food",
+    "name": "Marigold Kitchenette",
+    "town": "gasan",
+    "pin": "13.32428, 121.84540",
+    "approximate": true,
+    "source": "https://www.facebook.com/327589044071226"
+  },
+  {
+    "kind": "stay",
+    "name": "RandB Bed and Breakfast",
+    "town": "gasan",
+    "pin": "13.37114, 121.82451",
+    "approximate": true,
+    "source": "https://www.facebook.com/996005897144677"
+  },
+  {
+    "kind": "food",
+    "name": "Ristorante D’L Jose",
+    "town": "gasan",
+    "pin": "13.32381, 121.84683",
+    "approximate": true,
+    "source": "https://www.facebook.com/143679745695276"
+  },
+  {
+    "kind": "food",
+    "name": "Ate Bry’s Smoothies and Snack House",
+    "town": "mogpog",
+    "pin": "13.47514, 121.85886",
+    "approximate": true,
+    "source": "https://www.facebook.com/1055661427836865"
+  },
+  {
+    "kind": "food",
+    "name": "Bethany Cafe",
+    "town": "mogpog",
+    "pin": "13.47466, 121.86288",
+    "approximate": true,
+    "source": "https://www.facebook.com/100659916298410"
+  },
+  {
+    "kind": "food",
+    "name": "Cuisina Indiano",
+    "town": "mogpog",
+    "pin": "13.47518, 121.85882",
+    "approximate": true,
+    "source": "https://www.facebook.com/103115771577008"
+  },
+  {
+    "kind": "food",
+    "name": "Doña Aurora Café",
+    "town": "mogpog",
+    "pin": "13.47506, 121.86005",
+    "approximate": true,
+    "source": "https://www.facebook.com/100855911751894"
+  },
+  {
+    "kind": "food",
+    "name": "MM’s Snack Bar",
+    "town": "mogpog",
+    "pin": "13.47277, 121.85983",
+    "approximate": true,
+    "source": "https://www.facebook.com/100961504984231"
+  },
+  {
+    "kind": "food",
+    "name": "Mariano’s Food Stop",
+    "town": "mogpog",
+    "pin": "13.47822, 121.91283",
+    "approximate": true,
+    "source": "https://www.facebook.com/101560458320353"
+  },
+  {
+    "kind": "food",
+    "name": "Poblacion Pares",
+    "town": "mogpog",
+    "pin": "13.47542, 121.86007",
+    "approximate": true,
+    "source": "https://www.facebook.com/102252322336349"
+  },
+  {
+    "kind": "food",
+    "name": "Quenchies Tea Shop",
+    "town": "mogpog",
+    "pin": "13.47473, 121.86138",
+    "approximate": true,
+    "source": "https://www.facebook.com/108803170668659"
+  },
+  {
+    "kind": "food",
+    "name": "Sarang-Jin Keopi Hub",
+    "town": "mogpog",
+    "pin": "13.47497, 121.85985",
+    "approximate": true,
+    "source": "https://www.facebook.com/136423906212305"
+  },
+  {
+    "kind": "food",
+    "name": "Villa Negro Cafe",
+    "town": "mogpog",
+    "pin": "13.54945, 121.86563",
+    "approximate": true,
+    "source": "https://www.facebook.com/villanegrocafe"
+  },
+  {
+    "kind": "food",
+    "name": "Buen Cha",
+    "town": "santa-cruz",
+    "pin": "13.47985, 122.02788",
+    "approximate": true,
+    "source": "https://www.facebook.com/641510276290708"
+  },
+  {
+    "kind": "food",
+    "name": "Ka Ambos Crispy Pata",
+    "town": "santa-cruz",
+    "pin": "13.47536, 122.02670",
+    "approximate": true,
+    "source": "https://www.facebook.com/472778533218560"
+  },
+  {
+    "kind": "food",
+    "name": "Lhiam’s Place Restaurant",
+    "town": "santa-cruz",
+    "pin": "13.47624, 122.02859",
+    "approximate": true,
+    "source": "https://www.facebook.com/201080547011390"
+  },
+  {
+    "kind": "food",
+    "name": "Basyao café",
+    "town": "torrijos",
+    "pin": "13.31810, 122.08362",
+    "approximate": true,
+    "source": "https://www.facebook.com/545732641953672"
+  },
+  {
+    "kind": "food",
+    "name": "Ludy’s Original Halo-Halo",
+    "town": "torrijos",
+    "pin": "13.32315, 122.08786",
+    "approximate": true,
+    "source": "https://www.facebook.com/306499749976915"
+  },
+  {
+    "kind": "fuel",
+    "name": "I- Refill Gasoline Station",
+    "town": "boac",
+    "pin": "13.39792, 121.82652",
+    "approximate": true,
+    "source": "https://www.facebook.com/118958201187376"
+  },
+  {
+    "kind": "fuel",
+    "name": "Total",
+    "town": "boac",
+    "pin": "13.44690, 121.84495",
+    "approximate": true,
+    "source": "https://www.facebook.com/233468357603536"
+  },
+  {
+    "kind": "fuel",
+    "name": "TotalEnergies",
+    "town": "gasan",
+    "pin": "13.32700, 121.84698",
+    "approximate": true,
+    "source": "https://overturemaps.org/"
+  },
+  {
+    "kind": "fuel",
+    "name": "Lapu-Lapu Gasoline Station",
+    "town": "santa-cruz",
+    "pin": "13.47638, 122.03286",
+    "approximate": true,
+    "source": "https://www.facebook.com/812662722224651"
+  },
+  {
+    "kind": "health",
+    "name": "Classicus Dentista Centre",
+    "town": "boac",
+    "pin": "13.44774, 121.83881",
+    "approximate": true,
+    "source": "https://www.facebook.com/104347861199121"
+  },
+  {
+    "kind": "health",
+    "name": "D’ Eye Doctor",
+    "town": "boac",
+    "pin": "13.44858, 121.83796",
+    "approximate": true,
+    "source": "https://www.facebook.com/1525667177664224"
+  },
+  {
+    "kind": "health",
+    "name": "Lavares Clinic",
+    "town": "boac",
+    "pin": "13.44838, 121.84067",
+    "approximate": true,
+    "source": "https://www.facebook.com/215691221631008"
+  },
+  {
+    "kind": "health",
+    "name": "Miraculous Medal Clinic",
+    "town": "boac",
+    "pin": "13.44504, 121.83913",
+    "approximate": true,
+    "source": "https://www.facebook.com/1808691399354056"
+  },
+  {
+    "kind": "health",
+    "name": "Nepomuceno-Josue Dental Clinic",
+    "town": "mogpog",
+    "pin": "13.47474, 121.86179",
+    "approximate": true,
+    "source": "https://www.facebook.com/144462216249364"
+  },
+  {
+    "kind": "health",
+    "name": "RN Dental Clinic",
+    "town": "mogpog",
+    "pin": "13.47369, 121.86150",
+    "approximate": true,
+    "source": "https://www.facebook.com/763619003675193"
+  },
+  {
+    "kind": "health",
+    "name": "Dr. Meynard L. Vertucio Memorial Polyclinic",
+    "town": "santa-cruz",
+    "pin": "13.47656, 122.02718",
+    "approximate": true,
+    "source": "https://www.facebook.com/778014418883535"
+  },
+  {
+    "kind": "health",
+    "name": "Pimentel Dental Care",
+    "town": "santa-cruz",
+    "pin": "13.47753, 122.02838",
+    "approximate": true,
+    "source": "https://www.facebook.com/103806798020469"
+  },
+  {
+    "kind": "money",
+    "name": "RCBC",
+    "town": "boac",
+    "pin": "13.44852, 121.83961",
+    "approximate": true,
+    "source": "https://www.facebook.com/1687752261275661"
+  },
+  {
+    "kind": "money",
+    "name": "Western Union",
+    "town": "boac",
+    "pin": "13.44855, 121.83720",
+    "approximate": true,
+    "source": "https://overturemaps.org/"
+  },
+  {
+    "kind": "money",
+    "name": "Card Bank",
+    "town": "torrijos",
+    "pin": "13.32018, 122.08457",
+    "approximate": true,
+    "source": "https://www.facebook.com/163582057649985"
+  },
+  {
+    "kind": "office",
+    "name": "Bureau of the Treasury",
+    "town": "boac",
+    "pin": "13.44539, 121.84032",
+    "approximate": true,
+    "source": "https://www.facebook.com/361400781174448"
+  },
+  {
+    "kind": "office",
+    "name": "DTI Marinduque",
+    "town": "boac",
+    "pin": "13.44359, 121.84450",
+    "approximate": true,
+    "source": "https://www.dti.gov.ph/regions/mimaropa/"
+  },
+  {
+    "kind": "office",
+    "name": "Ihatub Barangay Hall",
+    "town": "boac",
+    "pin": "13.42576, 121.82189",
+    "approximate": true,
+    "source": "https://www.facebook.com/1264481930287680"
+  },
+  {
+    "kind": "office",
+    "name": "Bagtingon Barangay Hall",
+    "town": "buenavista",
+    "pin": "13.28948, 121.93834",
+    "approximate": true,
+    "source": "https://www.facebook.com/2209959939245859"
+  },
+  {
+    "kind": "office",
+    "name": "Malbog Barangay Hall",
+    "town": "buenavista",
+    "pin": "13.26706, 121.95058",
+    "approximate": true,
+    "source": "https://www.facebook.com/2207862429466790"
+  },
+  {
+    "kind": "fire",
+    "name": "Buenavista Municipal Fire Station",
+    "town": "buenavista",
+    "pin": "13.25627, 121.94321",
+    "approximate": true,
+    "source": "https://www.facebook.com/109261543942154"
+  },
+  {
+    "kind": "police",
+    "name": "Buenavista Municipal Police Station",
+    "town": "buenavista",
+    "pin": "13.25634, 121.94327",
+    "approximate": true,
+    "source": "https://www.facebook.com/517229601997870"
+  },
+  {
+    "kind": "office",
+    "name": "Bangbang Barangay Hall",
+    "town": "gasan",
+    "pin": "13.34364, 121.83452",
+    "approximate": true,
+    "source": "https://www.facebook.com/1402573333121951"
+  },
+  {
+    "kind": "office",
+    "name": "Barangay Uno Community Hall",
+    "town": "gasan",
+    "pin": "13.32620, 121.84657",
+    "approximate": true,
+    "source": "https://www.facebook.com/326721171078255"
+  },
+  {
+    "kind": "office",
+    "name": "Antipolo Barangay Hall",
+    "town": "gasan",
+    "pin": "13.27851, 121.90813",
+    "approximate": true,
+    "source": "https://www.facebook.com/436221987179179"
+  },
+  {
+    "kind": "office",
+    "name": "Dawis Barangay Hall",
+    "town": "gasan",
+    "pin": "13.28438, 121.88964",
+    "approximate": true,
+    "source": "https://www.facebook.com/2279365008776242"
+  },
+  {
+    "kind": "money",
+    "name": "Cebuana Lhuillier Pawnshop",
+    "town": "gasan",
+    "pin": "13.32449, 121.84689",
+    "approximate": true,
+    "source": "https://www.facebook.com/646732928739771"
+  },
+  {
+    "kind": "police",
+    "name": "Gasan Municipal Police Station",
+    "town": "gasan",
+    "pin": "13.32641, 121.84663",
+    "approximate": true,
+    "source": "https://www.facebook.com/721378231295957"
+  },
+  {
+    "kind": "office",
+    "name": "Pangi Barangay Hall",
+    "town": "gasan",
+    "pin": "13.33608, 121.83898",
+    "approximate": true,
+    "source": "https://www.facebook.com/1867044066873682"
+  },
+  {
+    "kind": "office",
+    "name": "Butansapa Barangay Hall",
+    "town": "mogpog",
+    "pin": "13.47815, 121.91254",
+    "approximate": true,
+    "source": "https://www.facebook.com/298531940578819"
+  },
+  {
+    "kind": "police",
+    "name": "PNP Marinduque Maritime Police Station",
+    "town": "mogpog",
+    "pin": "13.53366, 121.86635",
+    "approximate": true,
+    "source": "https://www.facebook.com/104722947602072"
+  },
+  {
+    "kind": "office",
+    "name": "Buyabod Barangay Hall",
+    "town": "santa-cruz",
+    "pin": "13.46775, 122.05221",
+    "approximate": true,
+    "source": "https://www.facebook.com/1946912965595179"
+  },
+  {
+    "kind": "office",
+    "name": "Kilo-Kilo Barangay Hall",
+    "town": "santa-cruz",
+    "pin": "13.43690, 121.99055",
+    "approximate": true,
+    "source": "https://www.facebook.com/2273919639321683"
+  },
+  {
+    "kind": "office",
+    "name": "Masalukot Barangay Hall",
+    "town": "santa-cruz",
+    "pin": "13.40619, 122.04333",
+    "approximate": true,
+    "source": "https://www.facebook.com/1995604244067920"
+  },
+  {
+    "kind": "office",
+    "name": "Matalaba Barangay Hall",
+    "town": "santa-cruz",
+    "pin": "13.45877, 122.06152",
+    "approximate": true,
+    "source": "https://www.facebook.com/346658612403321"
+  },
+  {
+    "kind": "office",
+    "name": "Sibuyao Barangay Hall",
+    "town": "torrijos",
+    "pin": "13.34109, 122.01244",
+    "approximate": true,
+    "source": "https://www.facebook.com/2266054486986298"
+  },
+  {
+    "kind": "office",
+    "name": "Malibago Barangay Hall",
+    "town": "torrijos",
+    "pin": "13.27162, 122.00753",
+    "approximate": true,
+    "source": "https://www.facebook.com/1489720107706424"
+  },
+  {
+    "kind": "shop",
+    "name": "ABC Central Hardware",
+    "town": "boac",
+    "pin": "13.44681, 121.83892",
+    "approximate": true,
+    "source": "https://www.facebook.com/577590772916574"
+  },
+  {
+    "kind": "shop",
+    "name": "Gmart21",
+    "town": "boac",
+    "pin": "13.41903, 121.82223",
+    "approximate": true,
+    "source": "https://www.facebook.com/111702208025211"
+  },
+  {
+    "kind": "shop",
+    "name": "M&L Household Goods Trading",
+    "town": "boac",
+    "pin": "13.44760, 121.84031",
+    "approximate": true,
+    "source": "https://www.facebook.com/122402204179540"
+  },
+  {
+    "kind": "food",
+    "name": "Moriones Baker’s Shoppe",
+    "town": "boac",
+    "pin": "13.44871, 121.83949",
+    "approximate": true,
+    "source": "https://www.facebook.com/2350457331654639"
+  },
+  {
+    "kind": "shop",
+    "name": "Oriental Minimart",
+    "town": "boac",
+    "pin": "13.44783, 121.83893",
+    "approximate": true,
+    "source": "https://www.facebook.com/101940908247380"
+  },
+  {
+    "kind": "shop",
+    "name": "YSA’S One Stop Pasalubong & Souvenir Shop",
+    "town": "boac",
+    "pin": "13.44855, 121.84067",
+    "approximate": true,
+    "source": "https://www.facebook.com/100861934986035"
+  },
+  {
+    "kind": "shop",
+    "name": "Doris General Merchandise",
+    "town": "buenavista",
+    "pin": "13.25439, 121.94333",
+    "approximate": true,
+    "source": "https://www.facebook.com/1391297517780876"
+  },
+  {
+    "kind": "shop",
+    "name": "Apostol Feeds Supply",
+    "town": "gasan",
+    "pin": "13.32375, 121.84605",
+    "approximate": true,
+    "source": "https://www.facebook.com/188438418330980"
+  },
+  {
+    "kind": "shop",
+    "name": "Happyroo",
+    "town": "gasan",
+    "pin": "13.37294, 121.82711",
+    "approximate": true,
+    "source": "https://www.facebook.com/100396459325002"
+  },
+  {
+    "kind": "shop",
+    "name": "Libtangin Tiangge Market",
+    "town": "gasan",
+    "pin": "13.34813, 121.83205",
+    "approximate": true,
+    "source": "https://www.facebook.com/409757486238987"
+  },
+  {
+    "kind": "shop",
+    "name": "7TWENTY2",
+    "town": "mogpog",
+    "pin": "13.47413, 121.86129",
+    "approximate": true,
+    "source": "https://www.facebook.com/376222432234758"
+  },
+  {
+    "kind": "shop",
+    "name": "Rosita Commercial Building",
+    "town": "mogpog",
+    "pin": "13.47850, 121.91328",
+    "approximate": true,
+    "source": "https://www.facebook.com/104724348711788"
+  },
+  {
+    "kind": "shop",
+    "name": "Plamio Furnitures",
+    "town": "santa-cruz",
+    "pin": "13.47582, 122.02853",
+    "approximate": true,
+    "source": "https://www.facebook.com/104508570136207"
+  },
+  {
+    "kind": "shop",
+    "name": "Red’s Convenience Store",
+    "town": "santa-cruz",
+    "pin": "13.47622, 122.02854",
+    "approximate": true,
+    "source": "https://www.facebook.com/2200051750265709"
+  },
+  {
+    "kind": "shop",
+    "name": "Prime8 Hardware and Construction Supply",
+    "town": "torrijos",
+    "pin": "13.32227, 122.08744",
+    "approximate": true,
+    "source": "https://www.facebook.com/104700828182722"
+  },
+  {
+    "kind": "stay",
+    "name": "Aurora Resort",
+    "town": "boac",
+    "pin": "13.41146, 121.82406",
+    "approximate": true,
+    "source": "https://www.facebook.com/302436806501749"
+  },
+  {
+    "kind": "stay",
+    "name": "Balar Hotel and Spa",
+    "town": "boac",
+    "pin": "13.41906, 121.82230",
+    "approximate": true,
+    "source": "https://www.facebook.com/211125496283013"
+  },
+  {
+    "kind": "stay",
+    "name": "Ferguz Cloud Resort",
+    "town": "boac",
+    "pin": "13.37902, 121.82688",
+    "approximate": true,
+    "source": "https://www.facebook.com/153981607971832"
+  },
+  {
+    "kind": "stay",
+    "name": "Marina Marinduque Hotel & Resort",
+    "town": "boac",
+    "pin": "13.41282, 121.82347",
+    "approximate": true,
+    "source": "https://www.facebook.com/106200431671704"
+  },
+  {
+    "kind": "stay",
+    "name": "Nine Balconies Island Stay",
+    "town": "boac",
+    "pin": "13.44869, 121.84029",
+    "approximate": true,
+    "source": "https://www.facebook.com/101699842494306"
+  },
+  {
+    "kind": "stay",
+    "name": "Malindig Skies & Seas Hotel",
+    "town": "buenavista",
+    "pin": "13.25398, 121.94359",
+    "approximate": true,
+    "source": "https://www.facebook.com/158856327308747"
+  },
+  {
+    "kind": "stay",
+    "name": "Baeside Bed & Breakfast",
+    "town": "gasan",
+    "pin": "13.31049, 121.85409",
+    "approximate": true,
+    "source": "https://www.facebook.com/116680991499775"
+  },
+  {
+    "kind": "stay",
+    "name": "De Azzura Pension House",
+    "town": "gasan",
+    "pin": "13.36065, 121.82764",
+    "approximate": true,
+    "source": "https://www.facebook.com/227637480433683"
+  },
+  {
+    "kind": "stay",
+    "name": "Pinky’s Taha Beach Resort",
+    "town": "gasan",
+    "pin": "13.33180, 121.84237",
+    "approximate": true,
+    "source": "https://www.facebook.com/405350582973435"
+  },
+  {
+    "kind": "stay",
+    "name": "RGSA Resort",
+    "town": "gasan",
+    "pin": "13.33307, 121.84060",
+    "approximate": true,
+    "source": "https://www.facebook.com/1503464639917959"
+  },
+  {
+    "kind": "stay",
+    "name": "Spencer’s Transient Inn",
+    "town": "gasan",
+    "pin": "13.37178, 121.82557",
+    "approximate": true,
+    "source": "https://www.facebook.com/101162571506941"
+  },
+  {
+    "kind": "stay",
+    "name": "Bonbons Event Place & Hotel",
+    "town": "santa-cruz",
+    "pin": "13.47475, 122.02991",
+    "approximate": true,
+    "source": "https://www.facebook.com/536622056195526"
+  },
+  {
+    "kind": "stay",
+    "name": "Casa Marino Resort",
+    "town": "santa-cruz",
+    "pin": "13.52201, 122.17259",
+    "approximate": true,
+    "source": "https://www.facebook.com/205155542858592"
+  },
+  {
+    "kind": "stay",
+    "name": "D’Arco Resort",
+    "town": "santa-cruz",
+    "pin": "13.47889, 122.02565",
+    "approximate": true,
+    "source": "https://www.facebook.com/1403167459960226"
+  },
+  {
+    "kind": "stay",
+    "name": "Dewey Hotel and Restaurant",
+    "town": "santa-cruz",
+    "pin": "13.47683, 122.02942",
+    "approximate": true,
+    "source": "https://www.facebook.com/157962814386808"
+  },
+  {
+    "kind": "stay",
+    "name": "Don Ruffael Beach Resort",
+    "town": "santa-cruz",
+    "pin": "13.52720, 122.11306",
+    "approximate": true,
+    "source": "https://www.facebook.com/1681004952201958"
+  },
+  {
+    "kind": "stay",
+    "name": "Donalyn Beach Resort",
+    "town": "santa-cruz",
+    "pin": "13.52834, 122.12147",
+    "approximate": true,
+    "source": "https://www.facebook.com/376624746420903"
+  },
+  {
+    "kind": "stay",
+    "name": "Islas Moriones Beach Resort",
+    "town": "santa-cruz",
+    "pin": "13.52906, 122.11008",
+    "approximate": true,
+    "source": "https://www.facebook.com/101489049217572"
+  },
+  {
+    "kind": "stay",
+    "name": "Oromismo Hotel",
+    "town": "santa-cruz",
+    "pin": "13.47618, 122.02864",
+    "approximate": true,
+    "source": "https://www.facebook.com/128332387248057"
+  },
+  {
+    "kind": "stay",
+    "name": "Panuluyan Farmstay",
+    "town": "santa-cruz",
+    "pin": "13.40799, 122.04330",
+    "approximate": true,
+    "source": "https://www.facebook.com/105729801151754"
+  },
+  {
+    "kind": "stay",
+    "name": "Tagpuan Nature Resort",
+    "town": "santa-cruz",
+    "pin": "13.48981, 121.95139",
+    "approximate": true,
+    "source": "https://www.facebook.com/107783298930822"
+  },
+  {
+    "kind": "stay",
+    "name": "A.DL LODGE",
+    "town": "torrijos",
+    "pin": "13.32987, 122.09974",
+    "approximate": true,
+    "source": "https://www.facebook.com/243564476500450"
+  },
+  {
+    "kind": "stay",
+    "name": "Bagasbas Beach Resort",
+    "town": "torrijos",
+    "pin": "13.28116, 122.05260",
+    "approximate": true,
+    "source": "https://www.facebook.com/433506206513032"
+  },
+  {
+    "kind": "stay",
+    "name": "Beach Club Cagpo",
+    "town": "torrijos",
+    "pin": "13.33683, 122.11290",
+    "approximate": true,
+    "source": "https://www.facebook.com/409696996071986"
+  },
+  {
+    "kind": "stay",
+    "name": "Flintstone Cave House",
+    "town": "torrijos",
+    "pin": "13.33978, 122.11469",
+    "approximate": true,
+    "source": "https://www.facebook.com/204695676963032"
+  },
+  {
+    "kind": "stay",
+    "name": "Ian’s High Mountain Resort",
+    "town": "torrijos",
+    "pin": "13.33797, 122.07301",
+    "approximate": true,
+    "source": "https://www.facebook.com/1930272870318976"
+  },
+  {
+    "kind": "stay",
+    "name": "JL Bamboo Beach Resort",
+    "town": "torrijos",
+    "pin": "13.26176, 122.04446",
+    "approximate": true,
+    "source": "https://jlbamboobeachresort.com/"
+  },
+  {
+    "kind": "stay",
+    "name": "Murillo’s Beach Resort",
+    "town": "torrijos",
+    "pin": "13.32987, 122.09974",
+    "approximate": true,
+    "source": "https://www.facebook.com/profile.php?id=100093179146863"
+  },
+  {
+    "kind": "stay",
+    "name": "Royal East Guest House and Event’s Place",
+    "town": "torrijos",
+    "pin": "13.39278, 122.09890",
+    "approximate": true,
+    "source": "https://www.facebook.com/107326212030661"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Herminia’s Beach Resort",
+    "town": "torrijos",
+    "pin": "13.32987, 122.09974",
+    "approximate": true,
+    "source": "https://www.facebook.com/741197369079276"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Macaria Nature Resort",
+    "town": "torrijos",
+    "pin": "13.28804, 122.05520",
+    "approximate": true,
+    "source": "https://www.facebook.com/1499416756775157"
+  },
+  {
+    "kind": "visit",
+    "name": "Aroma Beach",
+    "town": "gasan",
+    "pin": "13.28131, 121.87595",
+    "approximate": true,
+    "source": "https://www.facebook.com/221138308069276"
+  },
+  {
+    "kind": "visit",
+    "name": "Lovely’s Garden Farm",
+    "town": "gasan",
+    "pin": "13.37556, 121.82790",
+    "approximate": true,
+    "source": "https://www.facebook.com/866002523495651"
+  },
+  {
+    "kind": "visit",
+    "name": "Nature’s Way Garden",
+    "town": "gasan",
+    "pin": "13.35420, 121.82985",
+    "approximate": true,
+    "source": "https://www.facebook.com/111866288190552"
+  },
+  {
+    "kind": "visit",
+    "name": "Luzon Datum of 1911",
+    "town": "mogpog",
+    "pin": "13.55755, 121.86088",
+    "approximate": true,
+    "source": "https://www.facebook.com/204181342940396"
+  },
+  {
+    "kind": "port",
+    "name": "Maniwaya Wharf",
+    "town": "santa-cruz",
+    "pin": "13.52775, 122.11868",
+    "approximate": true,
+    "source": "https://overturemaps.org/"
+  },
+  {
+    "kind": "stay",
+    "name": "CRB Pension House",
+    "town": "torrijos",
+    "pin": "13.32162, 122.08846",
+    "approximate": true,
+    "source": "https://www.facebook.com/194045114658942"
+  },
+  {
+    "kind": "visit",
+    "name": "Ka Claudio’s Farm",
+    "town": "torrijos",
+    "pin": "13.32987, 122.09974",
+    "approximate": true,
+    "source": "https://www.facebook.com/188558558347211"
+  },
+  {
+    "kind": "stay",
+    "name": "Love Beach Resort",
+    "town": "torrijos",
+    "pin": "13.33977, 122.11469",
+    "approximate": true,
+    "source": "https://www.facebook.com/120003354524137"
+  },
+  {
+    "kind": "visit",
+    "name": "Stella Maris Golden Farm",
+    "town": "torrijos",
+    "pin": "13.26565, 122.00767",
+    "approximate": true,
+    "source": "https://www.facebook.com/104619875236634"
+  },
+  {
+    "kind": "hall",
+    "name": "Torrijos Municipal Hall",
+    "town": "torrijos",
+    "pin": "13.32082, 122.08595",
+    "approximate": true,
+    "source": "https://www.facebook.com/1501727253200498"
   }
 ]

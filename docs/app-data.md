@@ -42,6 +42,7 @@ by itself. There is no app update and no deploy.
 - **`kind`**: `visit`, `stay`, `food`, `shop`, `office`, `hall`, `police`, `fire`,
   `hospital`, `health`, `school`, `church`, `money`, `fuel`, `terminal`, `port` or
   `transport`. Never a new word: older apps would refuse the whole file.
+- **`"approximate": true`**: add it when you are not sure of the exact spot. The app says so.
 - **`source`**: the page of the place or its office. Do not copy lists from Google Maps.
 - Never add a private home, also when it is mapped as a guest house.
 - For an island or a spot far from land, also add `"town": "mogpog"`.

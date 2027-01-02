@@ -374,5 +374,17 @@ listings. Positions were checked against the barangay shapes, not on site.
 - Also added then: seven islands, two places to stay and the PNP camp in Boac from
   OpenStreetMap, and three historical markers from Wikidata. Elefante Island is a private
   resort, so it is left out.
+- Also added then: 148 businesses and offices from
+  [Overture Maps](https://docs.overturemaps.org/guides/places/) (release 2026-12-16.0, CDLA
+  Permissive 2.0), which takes most of them from Facebook pages. Each `source` is that page.
+  Measured against places we know, about 4 in 10 of all its pins were more than 1 km off.
+  So only places whose address names the barangay of the pin, or a street, were taken from
+  its 1,799, then picked by eye, and all are `approximate`. Homes, and businesses of other
+  provinces, were left out. Never import that list as a whole.
+- The police of Gasan and Buenavista, the fire station of Buenavista and the town hall of
+  Torrijos are among these. Confirm their pins first.
+- Bagumbungan Cave:
+  [a travel guide](https://www.taraletsanywhere.com/best-marinduque-tourist-spots/) says that
+  it was closed in October 2025. Confirm with the town.
 - Left out: Pangi Butterfly Farm (reported closed), and Ka Amon Cave, Bintakay
   Cave and Norada Falls (no reliable position found).
