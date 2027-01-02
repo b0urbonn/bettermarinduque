@@ -5,7 +5,7 @@ import type { MunicipalitySlug } from './municipalities';
 // Only places that OpenStreetMap names are listed; see docs/marinduque-facts.md.
 
 export interface MapPlace {
-  kind: 'hospital' | 'police' | 'fire' | 'hall' | 'port' | 'office';
+  kind: 'hospital' | 'police' | 'fire' | 'hall' | 'port' | 'office' | 'visit';
   name: string;
   town: MunicipalitySlug;
   lat: number;
@@ -80,4 +80,25 @@ export const mapPlaces: MapPlace[] = [
   ),
   place('office', 'boac', 'DSWD Marinduque', 13.44191, 121.82816),
   place('office', 'boac', 'Register of Deeds, Marinduque', 13.44039, 121.8281),
+  // Places to visit. Names match municipalityGuides where it describes them.
+  place(
+    'visit',
+    'boac',
+    'National Museum of the Philippines – Marinduque',
+    13.44768,
+    121.84006
+  ),
+  place('visit', 'boac', 'Boac Cathedral', 13.44859, 121.8415),
+  place('visit', 'boac', 'Duyay Falls', 13.37357, 121.89166),
+  place('visit', 'buenavista', 'Malbog Hot Spring', 13.26863, 121.95969),
+  place('visit', 'buenavista', 'Mount Malindig', 13.24124, 122.01327),
+  place('visit', 'buenavista', 'Bulusukan Falls', 13.29946, 121.95211),
+  place('visit', 'gasan', 'Tres Reyes Islands', 13.23746, 121.83664),
+  place('visit', 'gasan', 'St. Joseph Parish Church', 13.32316, 121.84768),
+  place('visit', 'mogpog', 'Station Balanacan', 13.56008, 121.86884),
+  place('visit', 'mogpog', 'Balanacan View Deck', 13.51866, 121.86002),
+  place('visit', 'mogpog', 'Paadjao Falls', 13.46637, 121.93697),
+  place('visit', 'santa-cruz', 'Maniwaya Island', 13.53494, 122.12737),
+  place('visit', 'santa-cruz', 'Palad Sandbar', 13.54242, 122.13536),
+  place('visit', 'torrijos', 'Poctoy White Beach', 13.32648, 122.10039),
 ];

@@ -1,0 +1,2704 @@
+[
+  {
+    "kind": "church",
+    "name": "Birhan De Barangay Catholic Chapel",
+    "lat": 13.33547,
+    "lon": 121.83874
+  },
+  {
+    "kind": "church",
+    "name": "Boac Cathedral",
+    "lat": 13.44859,
+    "lon": 121.8415
+  },
+  {
+    "kind": "church",
+    "name": "Boac Gospel Church",
+    "lat": 13.44726,
+    "lon": 121.84309
+  },
+  {
+    "kind": "church",
+    "name": "Cabugao Chapel",
+    "lat": 13.35376,
+    "lon": 121.84283
+  },
+  {
+    "kind": "church",
+    "name": "Cawit Church",
+    "lat": 13.38201,
+    "lon": 121.82548
+  },
+  {
+    "kind": "church",
+    "name": "Holy Cross Parish",
+    "lat": 13.47558,
+    "lon": 122.02726
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia Ni Cristo",
+    "lat": 13.49056,
+    "lon": 121.99271
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia Ni Cristo",
+    "lat": 13.44705,
+    "lon": 121.83771
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia Ni Cristo - Locale of Torrijos",
+    "lat": 13.3183,
+    "lon": 122.0881
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehovah's Witnesses",
+    "lat": 13.46146,
+    "lon": 121.84935
+  },
+  {
+    "kind": "church",
+    "name": "Laylay Chapel",
+    "lat": 13.43874,
+    "lon": 121.81802
+  },
+  {
+    "kind": "church",
+    "name": "Maniwaya Gospel Church",
+    "lat": 13.52759,
+    "lon": 122.11644
+  },
+  {
+    "kind": "church",
+    "name": "Mary Help of Christians Parish Church",
+    "lat": 13.43376,
+    "lon": 121.88154
+  },
+  {
+    "kind": "church",
+    "name": "Our Lady of Peace and Good Voyage Parish",
+    "lat": 13.5288,
+    "lon": 121.86926
+  },
+  {
+    "kind": "church",
+    "name": "Sacred Heart Parish",
+    "lat": 13.45811,
+    "lon": 121.83187
+  },
+  {
+    "kind": "church",
+    "name": "San Isidro Labrador Parish Church",
+    "lat": 13.47285,
+    "lon": 121.86249
+  },
+  { "kind": "church", "name": "Santo Niño", "lat": 13.25526, "lon": 121.9418 },
+  {
+    "kind": "church",
+    "name": "Santo Niño de Buenavista Parish Church",
+    "lat": 13.25436,
+    "lon": 121.94297
+  },
+  {
+    "kind": "church",
+    "name": "St. Clare Monastery",
+    "lat": 13.46701,
+    "lon": 121.85158
+  },
+  {
+    "kind": "church",
+    "name": "St. Ignatius of Loyola Church",
+    "lat": 13.32012,
+    "lon": 122.08533
+  },
+  {
+    "kind": "church",
+    "name": "St. John the Baptist Chapel",
+    "lat": 13.30681,
+    "lon": 121.85499
+  },
+  {
+    "kind": "church",
+    "name": "St. Joseph Parish Church",
+    "lat": 13.32316,
+    "lon": 121.84768
+  },
+  {
+    "kind": "church",
+    "name": "The Church of Jesus Christ of Latter-day Saints",
+    "lat": 13.4755,
+    "lon": 121.86815
+  },
+  {
+    "kind": "church",
+    "name": "The Church of Jesus Christ of Latter-day Saints",
+    "lat": 13.3342,
+    "lon": 121.83958
+  },
+  {
+    "kind": "food",
+    "name": "Brendon Lomi House",
+    "lat": 13.34092,
+    "lon": 122.11795
+  },
+  {
+    "kind": "food",
+    "name": "Capitol Organic Restaurant",
+    "lat": 13.44263,
+    "lon": 121.82813
+  },
+  { "kind": "food", "name": "Cocotime", "lat": 13.46785, "lon": 122.04903 },
+  {
+    "kind": "food",
+    "name": "Cooperative Canteen",
+    "lat": 13.44281,
+    "lon": 121.82832
+  },
+  { "kind": "food", "name": "Curba Grill", "lat": 13.47285, "lon": 121.85975 },
+  {
+    "kind": "food",
+    "name": "Dany’s bakery",
+    "lat": 13.52833,
+    "lon": 121.86809
+  },
+  { "kind": "food", "name": "Dory's", "lat": 13.47375, "lon": 121.86253 },
+  {
+    "kind": "food",
+    "name": "Etra Restaurant",
+    "lat": 13.47654,
+    "lon": 122.02695
+  },
+  {
+    "kind": "food",
+    "name": "Gonzales' Bakery & Sari Sari Store",
+    "lat": 13.32187,
+    "lon": 122.08663
+  },
+  { "kind": "food", "name": "Goodchow", "lat": 13.44809, "lon": 121.8402 },
+  {
+    "kind": "food",
+    "name": "Goods Food Hub",
+    "lat": 13.44517,
+    "lon": 121.82981
+  },
+  {
+    "kind": "food",
+    "name": "Island Bakeshop",
+    "lat": 13.47669,
+    "lon": 122.02746
+  },
+  {
+    "kind": "food",
+    "name": "Iyah's Food Hub",
+    "lat": 13.32058,
+    "lon": 122.08677
+  },
+  { "kind": "food", "name": "Jollibee", "lat": 13.44748, "lon": 121.84301 },
+  {
+    "kind": "food",
+    "name": "Kusina sa Plaza",
+    "lat": 13.44807,
+    "lon": 121.84004
+  },
+  { "kind": "food", "name": "Laconcha", "lat": 13.44786, "lon": 121.83936 },
+  { "kind": "food", "name": "McDonald's", "lat": 13.44897, "lon": 121.83607 },
+  {
+    "kind": "food",
+    "name": "Monserrat Pizza",
+    "lat": 13.44539,
+    "lon": 121.84026
+  },
+  {
+    "kind": "food",
+    "name": "Oh yeah milk tea in the house",
+    "lat": 13.34687,
+    "lon": 121.82978
+  },
+  {
+    "kind": "food",
+    "name": "Rico's Inn Restaurant",
+    "lat": 13.52786,
+    "lon": 122.10979
+  },
+  {
+    "kind": "food",
+    "name": "Rochi's Bakery",
+    "lat": 13.47486,
+    "lon": 121.86165
+  },
+  {
+    "kind": "food",
+    "name": "San Mig Bakery",
+    "lat": 13.4489,
+    "lon": 121.83958
+  },
+  { "kind": "food", "name": "YNP Pizza", "lat": 13.45393, "lon": 121.83778 },
+  { "kind": "fuel", "name": "Caltex", "lat": 13.47667, "lon": 121.86034 },
+  { "kind": "fuel", "name": "D'ARCO", "lat": 13.30365, "lon": 121.85653 },
+  { "kind": "fuel", "name": "Filoil", "lat": 13.4726, "lon": 121.8596 },
+  { "kind": "fuel", "name": "Filoil", "lat": 13.25564, "lon": 121.93875 },
+  { "kind": "fuel", "name": "FilOil", "lat": 13.44958, "lon": 121.83504 },
+  {
+    "kind": "fuel",
+    "name": "Joepen Gas Station",
+    "lat": 13.32619,
+    "lon": 122.08876
+  },
+  { "kind": "fuel", "name": "Petron", "lat": 13.4476, "lon": 121.84243 },
+  { "kind": "fuel", "name": "Petron", "lat": 13.47812, "lon": 121.85688 },
+  { "kind": "fuel", "name": "Petron", "lat": 13.47673, "lon": 122.0289 },
+  { "kind": "fuel", "name": "Petron", "lat": 13.31763, "lon": 122.0831 },
+  { "kind": "fuel", "name": "S-Oil", "lat": 13.39088, "lon": 121.82675 },
+  { "kind": "fuel", "name": "Total", "lat": 13.31577, "lon": 122.08244 },
+  { "kind": "fuel", "name": "Zoom", "lat": 13.37598, "lon": 121.82665 },
+  {
+    "kind": "health",
+    "name": "Arevalo Optical Clinic",
+    "lat": 13.44785,
+    "lon": 121.83906
+  },
+  {
+    "kind": "health",
+    "name": "Balimbing Barangay Health Station",
+    "lat": 13.43668,
+    "lon": 121.87791
+  },
+  {
+    "kind": "health",
+    "name": "Boac Rural Health Unit Ⅱ",
+    "lat": 13.42933,
+    "lon": 121.89544
+  },
+  {
+    "kind": "health",
+    "name": "Botica Infant Jesus",
+    "lat": 13.44855,
+    "lon": 121.83932
+  },
+  {
+    "kind": "health",
+    "name": "Buenasvista Rural Health Unit",
+    "lat": 13.25642,
+    "lon": 121.94355
+  },
+  {
+    "kind": "health",
+    "name": "Caigangan Barangay Health Station",
+    "lat": 13.25858,
+    "lon": 121.93108
+  },
+  {
+    "kind": "health",
+    "name": "Claretian Pharmacy",
+    "lat": 13.4746,
+    "lon": 121.86033
+  },
+  {
+    "kind": "health",
+    "name": "Dr. Damian Reyes Provincial Hospital",
+    "lat": 13.44311,
+    "lon": 121.8287
+  },
+  {
+    "kind": "health",
+    "name": "Dr. Magdalena Murillo Pegris",
+    "lat": 13.32368,
+    "lon": 121.84718
+  },
+  {
+    "kind": "health",
+    "name": "Health, Nutrition and Evacuation Center",
+    "lat": 13.45925,
+    "lon": 121.82957
+  },
+  { "kind": "health", "name": "iDent", "lat": 13.4764, "lon": 122.02915 },
+  {
+    "kind": "health",
+    "name": "Lorena De Luna Ob-Gyne",
+    "lat": 13.47756,
+    "lon": 122.02644
+  },
+  {
+    "kind": "health",
+    "name": "Malubay Eye Clinic",
+    "lat": 13.44879,
+    "lon": 121.83914
+  },
+  {
+    "kind": "health",
+    "name": "Mercury Drug",
+    "lat": 13.47581,
+    "lon": 122.02839
+  },
+  {
+    "kind": "health",
+    "name": "Mercury Drug",
+    "lat": 13.44857,
+    "lon": 121.83855
+  },
+  {
+    "kind": "health",
+    "name": "Mogpog Health Center",
+    "lat": 13.4741,
+    "lon": 121.86087
+  },
+  {
+    "kind": "health",
+    "name": "Monte's Unicare Dental Clinic",
+    "lat": 13.32044,
+    "lon": 121.84727
+  },
+  {
+    "kind": "health",
+    "name": "MPH Multi-purpose Cooperative Botica",
+    "lat": 13.44283,
+    "lon": 121.82841
+  },
+  {
+    "kind": "health",
+    "name": "Rejano's Pharmacy",
+    "lat": 13.47565,
+    "lon": 122.02635
+  },
+  {
+    "kind": "health",
+    "name": "Robys Dental Clinic",
+    "lat": 13.47685,
+    "lon": 122.02783
+  },
+  { "kind": "health", "name": "TGP", "lat": 13.44855, "lon": 121.83839 },
+  {
+    "kind": "health",
+    "name": "Torrijos Municipal Hospital",
+    "lat": 13.31984,
+    "lon": 122.08403
+  },
+  {
+    "kind": "health",
+    "name": "Torrijos Public Health and Diagnostic Center",
+    "lat": 13.3195,
+    "lon": 122.08396
+  },
+  { "kind": "health", "name": "Watsons", "lat": 13.44845, "lon": 121.83845 },
+  {
+    "kind": "health",
+    "name": "Yook Barangay Health Station",
+    "lat": 13.21952,
+    "lon": 121.97197
+  },
+  { "kind": "money", "name": "BDO", "lat": 13.4481, "lon": 121.83926 },
+  {
+    "kind": "money",
+    "name": "Cebuana Lhuillier",
+    "lat": 13.4759,
+    "lon": 122.02847
+  },
+  {
+    "kind": "money",
+    "name": "Fair Deal MPC",
+    "lat": 13.47706,
+    "lon": 122.02672
+  },
+  { "kind": "money", "name": "Landbank", "lat": 13.44854, "lon": 121.84016 },
+  { "kind": "money", "name": "M Lhuillier", "lat": 13.47481, "lon": 121.86184 },
+  {
+    "kind": "money",
+    "name": "Palawan Pawnshop",
+    "lat": 13.47641,
+    "lon": 122.02718
+  },
+  { "kind": "money", "name": "PNB", "lat": 13.44857, "lon": 121.83868 },
+  { "kind": "money", "name": "RCBC", "lat": 13.47929, "lon": 122.03108 },
+  {
+    "kind": "money",
+    "name": "Taytay sa Kauswagan",
+    "lat": 13.44497,
+    "lon": 121.84022
+  },
+  {
+    "kind": "money",
+    "name": "Taytay sa Kauswagan",
+    "lat": 13.47521,
+    "lon": 122.0283
+  },
+  {
+    "kind": "office",
+    "name": "Amoingon Baranggay Hall",
+    "lat": 13.40011,
+    "lon": 121.8263
+  },
+  {
+    "kind": "office",
+    "name": "Bahay Pamahalaan ng Barangay Balogo",
+    "lat": 13.5006,
+    "lon": 122.04555
+  },
+  {
+    "kind": "office",
+    "name": "Bahay Pamahalaan ng Barangay Tungib-Lipata",
+    "lat": 13.20384,
+    "lon": 121.99981
+  },
+  {
+    "kind": "office",
+    "name": "Bicas-bicas Barangay Hall",
+    "lat": 13.2386,
+    "lon": 121.98222
+  },
+  {
+    "kind": "office",
+    "name": "Boac Municipal Hall",
+    "lat": 13.44681,
+    "lon": 121.84161
+  },
+  {
+    "kind": "office",
+    "name": "Boac Post Office",
+    "lat": 13.44713,
+    "lon": 121.84083
+  },
+  {
+    "kind": "office",
+    "name": "Buenasvista Municipal Health Office",
+    "lat": 13.25647,
+    "lon": 121.94345
+  },
+  {
+    "kind": "office",
+    "name": "Buenavista District Office",
+    "lat": 13.25501,
+    "lon": 121.9425
+  },
+  {
+    "kind": "office",
+    "name": "Buenavista Local Government Unit",
+    "lat": 13.2564,
+    "lon": 121.94323
+  },
+  {
+    "kind": "office",
+    "name": "Buenavista Municipal Hall",
+    "lat": 13.25638,
+    "lon": 121.94312
+  },
+  {
+    "kind": "office",
+    "name": "Bulwagan ng Katarungan",
+    "lat": 13.44226,
+    "lon": 121.82814
+  },
+  {
+    "kind": "office",
+    "name": "Bulwagang Barangay ng Landy",
+    "lat": 13.49023,
+    "lon": 122.00619
+  },
+  { "kind": "office", "name": "Casa Real", "lat": 13.4479, "lon": 121.83986 },
+  {
+    "kind": "office",
+    "name": "Civil Service Commission",
+    "lat": 13.44042,
+    "lon": 121.82834
+  },
+  {
+    "kind": "office",
+    "name": "Department of Labor and Employment Field Office",
+    "lat": 13.44689,
+    "lon": 121.83064
+  },
+  {
+    "kind": "office",
+    "name": "Department of Public Works and Highways",
+    "lat": 13.44159,
+    "lon": 121.8289
+  },
+  {
+    "kind": "office",
+    "name": "Department of Science and Technology",
+    "lat": 13.44057,
+    "lon": 121.8285
+  },
+  {
+    "kind": "office",
+    "name": "DepED Santa Cruz District",
+    "lat": 13.47652,
+    "lon": 122.0276
+  },
+  {
+    "kind": "office",
+    "name": "DILG Provincial Office",
+    "lat": 13.44243,
+    "lon": 121.8285
+  },
+  {
+    "kind": "office",
+    "name": "Dolores Barangay Hall",
+    "lat": 13.49182,
+    "lon": 121.97432
+  },
+  {
+    "kind": "office",
+    "name": "DSWD Marinduque",
+    "lat": 13.44191,
+    "lon": 121.82816
+  },
+  {
+    "kind": "office",
+    "name": "Gasan Municipal Building",
+    "lat": 13.32416,
+    "lon": 121.84653
+  },
+  {
+    "kind": "office",
+    "name": "Gitnang Bayan Barangay Hall",
+    "lat": 13.47374,
+    "lon": 121.86141
+  },
+  {
+    "kind": "office",
+    "name": "Land Transportation Office",
+    "lat": 13.44023,
+    "lon": 121.82863
+  },
+  { "kind": "office", "name": "LBC", "lat": 13.47554, "lon": 122.02884 },
+  {
+    "kind": "office",
+    "name": "Mangyan Mababad Barangay Hall",
+    "lat": 13.47688,
+    "lon": 121.88129
+  },
+  {
+    "kind": "office",
+    "name": "Maniwaya Barangay Hall",
+    "lat": 13.52718,
+    "lon": 122.11851
+  },
+  {
+    "kind": "office",
+    "name": "Marinduque Provincial Capitol",
+    "lat": 13.44197,
+    "lon": 121.82776
+  },
+  {
+    "kind": "office",
+    "name": "Mogpog Municipal Hall",
+    "lat": 13.47393,
+    "lon": 121.86026
+  },
+  {
+    "kind": "office",
+    "name": "Mogpog Municipal Trial Court",
+    "lat": 13.4737,
+    "lon": 121.86015
+  },
+  {
+    "kind": "office",
+    "name": "Nangka 1 Barangay Hall",
+    "lat": 13.47741,
+    "lon": 121.8592
+  },
+  {
+    "kind": "office",
+    "name": "NIA Marinduque",
+    "lat": 13.44213,
+    "lon": 121.82837
+  },
+  {
+    "kind": "office",
+    "name": "Office of the Provincial Agriculturist",
+    "lat": 13.44235,
+    "lon": 121.82857
+  },
+  {
+    "kind": "office",
+    "name": "Poras Barangay Hall",
+    "lat": 13.45812,
+    "lon": 121.83163
+  },
+  {
+    "kind": "office",
+    "name": "Provincial DOH Marinduque",
+    "lat": 13.44294,
+    "lon": 121.8286
+  },
+  {
+    "kind": "office",
+    "name": "Provincial Environment and Natural Resources Office",
+    "lat": 13.44215,
+    "lon": 121.82873
+  },
+  {
+    "kind": "office",
+    "name": "Provincial Veterinary Office",
+    "lat": 13.44252,
+    "lon": 121.82842
+  },
+  {
+    "kind": "office",
+    "name": "Regional Trial Court, Branch № 38",
+    "lat": 13.4422,
+    "lon": 121.82798
+  },
+  {
+    "kind": "office",
+    "name": "Regional Trial Court, Branch № 9",
+    "lat": 13.44217,
+    "lon": 121.828
+  },
+  {
+    "kind": "office",
+    "name": "Regional Trial Court, Branch № 94",
+    "lat": 13.44215,
+    "lon": 121.82803
+  },
+  {
+    "kind": "office",
+    "name": "Register of Deeds - Marinduque",
+    "lat": 13.44039,
+    "lon": 121.8281
+  },
+  {
+    "kind": "office",
+    "name": "San Miguel Barangay Hall",
+    "lat": 13.44892,
+    "lon": 121.83944
+  },
+  {
+    "kind": "office",
+    "name": "Sangguniang Barangay ng Landy",
+    "lat": 13.4903,
+    "lon": 122.00618
+  },
+  {
+    "kind": "office",
+    "name": "Sangguniang Kabataan ng Tungib-Lipata",
+    "lat": 13.20382,
+    "lon": 121.99977
+  },
+  {
+    "kind": "office",
+    "name": "Sangguniang Pambarangay ng Tungib-Lipata",
+    "lat": 13.20383,
+    "lon": 121.99977
+  },
+  {
+    "kind": "office",
+    "name": "Santa Cruz Post Office",
+    "lat": 13.47535,
+    "lon": 122.0293
+  },
+  {
+    "kind": "office",
+    "name": "Santa Cruz Town Hall",
+    "lat": 13.47616,
+    "lon": 122.02832
+  },
+  { "kind": "office", "name": "SSS Boac", "lat": 13.44792, "lon": 121.84074 },
+  {
+    "kind": "office",
+    "name": "Tungib-Lipata Barangay Disaster Risk Reduction and Management Committee",
+    "lat": 13.20385,
+    "lon": 121.99977
+  },
+  {
+    "kind": "office",
+    "name": "Tungib-Lipata Local Government Unit",
+    "lat": 13.20386,
+    "lon": 121.99976
+  },
+  {
+    "kind": "school",
+    "name": "Agot Elementary School",
+    "lat": 13.44831,
+    "lon": 121.86055
+  },
+  {
+    "kind": "school",
+    "name": "Agumaymayan Elementary School",
+    "lat": 13.43951,
+    "lon": 121.88798
+  },
+  {
+    "kind": "school",
+    "name": "Alobo Elementary School",
+    "lat": 13.47589,
+    "lon": 122.09565
+  },
+  {
+    "kind": "school",
+    "name": "Alobo National High School",
+    "lat": 13.47603,
+    "lon": 122.09534
+  },
+  {
+    "kind": "school",
+    "name": "Amoingon Elementary School",
+    "lat": 13.39788,
+    "lon": 121.827
+  },
+  {
+    "kind": "school",
+    "name": "Angas Elementary School",
+    "lat": 13.43755,
+    "lon": 122.10694
+  },
+  {
+    "kind": "school",
+    "name": "Antipolo-Banuyo Elementary School",
+    "lat": 13.27552,
+    "lon": 121.90301
+  },
+  {
+    "kind": "school",
+    "name": "Argao Elementary School",
+    "lat": 13.55184,
+    "lon": 121.86575
+  },
+  {
+    "kind": "school",
+    "name": "Argao National High School",
+    "lat": 13.55251,
+    "lon": 121.86581
+  },
+  {
+    "kind": "school",
+    "name": "Aturan Elementary School",
+    "lat": 13.49145,
+    "lon": 121.99163
+  },
+  {
+    "kind": "school",
+    "name": "Bachao Elementary School",
+    "lat": 13.30712,
+    "lon": 121.8714
+  },
+  {
+    "kind": "school",
+    "name": "Bacongbacong Primary School",
+    "lat": 13.28659,
+    "lon": 121.86875
+  },
+  {
+    "kind": "school",
+    "name": "Bagacay Elementary School",
+    "lat": 13.24994,
+    "lon": 121.97411
+  },
+  {
+    "kind": "school",
+    "name": "Bagtingon Elementary School",
+    "lat": 13.28694,
+    "lon": 121.93708
+  },
+  {
+    "kind": "school",
+    "name": "Bagtingon National High School",
+    "lat": 13.28365,
+    "lon": 121.93816
+  },
+  {
+    "kind": "school",
+    "name": "Bahi Elementary School",
+    "lat": 13.373,
+    "lon": 121.8381
+  },
+  {
+    "kind": "school",
+    "name": "Balagasan Elementary School",
+    "lat": 13.42143,
+    "lon": 121.88387
+  },
+  {
+    "kind": "school",
+    "name": "Balanacan Elementary School",
+    "lat": 13.52943,
+    "lon": 121.86895
+  },
+  {
+    "kind": "school",
+    "name": "Balanacan National High School",
+    "lat": 13.52743,
+    "lon": 121.86822
+  },
+  {
+    "kind": "school",
+    "name": "Balaring-Caganhao Elementary School",
+    "lat": 13.41353,
+    "lon": 121.82418
+  },
+  {
+    "kind": "school",
+    "name": "Baliis Elementary School",
+    "lat": 13.49948,
+    "lon": 122.01212
+  },
+  {
+    "kind": "school",
+    "name": "Balimbing Elementary School",
+    "lat": 13.43963,
+    "lon": 121.87469
+  },
+  {
+    "kind": "school",
+    "name": "Balogo Elementary School",
+    "lat": 13.49819,
+    "lon": 122.04527
+  },
+  {
+    "kind": "school",
+    "name": "Bamban Elementary School",
+    "lat": 13.43155,
+    "lon": 121.86894
+  },
+  {
+    "kind": "school",
+    "name": "Bancoro Elementary School",
+    "lat": 13.26555,
+    "lon": 121.92083
+  },
+  {
+    "kind": "school",
+    "name": "Bangbang Elementary School",
+    "lat": 13.34373,
+    "lon": 121.83548
+  },
+  {
+    "kind": "school",
+    "name": "Bangbang National High School",
+    "lat": 13.34378,
+    "lon": 121.83637
+  },
+  {
+    "kind": "school",
+    "name": "Bangbangalon Elementary School",
+    "lat": 13.44232,
+    "lon": 121.82667
+  },
+  {
+    "kind": "school",
+    "name": "Bangcuangan Primary School",
+    "lat": 13.48158,
+    "lon": 122.00166
+  },
+  {
+    "kind": "school",
+    "name": "Bangwayin Elementary School",
+    "lat": 13.36614,
+    "lon": 122.0703
+  },
+  {
+    "kind": "school",
+    "name": "Banogbog Elementary School",
+    "lat": 13.44592,
+    "lon": 122.04273
+  },
+  {
+    "kind": "school",
+    "name": "Banot-Mahunig Elementary School",
+    "lat": 13.31256,
+    "lon": 121.8538
+  },
+  {
+    "kind": "school",
+    "name": "Bantauyan Primary School",
+    "lat": 13.46557,
+    "lon": 121.85086
+  },
+  {
+    "kind": "school",
+    "name": "Bantay Elementary School",
+    "lat": 13.4261,
+    "lon": 121.90033
+  },
+  {
+    "kind": "school",
+    "name": "Banukbok Primary School",
+    "lat": 13.28298,
+    "lon": 122.0287
+  },
+  {
+    "kind": "school",
+    "name": "Bayakbakin Elementary School",
+    "lat": 13.32755,
+    "lon": 122.05156
+  },
+  {
+    "kind": "school",
+    "name": "Bicas-bicas Elementary School",
+    "lat": 13.2398,
+    "lon": 121.97577
+  },
+  {
+    "kind": "school",
+    "name": "Biga Elementary School",
+    "lat": 13.47747,
+    "lon": 122.07742
+  },
+  {
+    "kind": "school",
+    "name": "Bintakay Elementary School",
+    "lat": 13.49756,
+    "lon": 121.87556
+  },
+  {
+    "kind": "school",
+    "name": "Binunga Elementary School",
+    "lat": 13.39946,
+    "lon": 121.91179
+  },
+  {
+    "kind": "school",
+    "name": "Binunga Elementary School",
+    "lat": 13.21617,
+    "lon": 121.97702
+  },
+  {
+    "kind": "school",
+    "name": "Boac South Central School",
+    "lat": 13.43774,
+    "lon": 121.82001
+  },
+  {
+    "kind": "school",
+    "name": "Bocboc Elementary School",
+    "lat": 13.47142,
+    "lon": 121.93371
+  },
+  {
+    "kind": "school",
+    "name": "Bognuyan Elementary School",
+    "lat": 13.29631,
+    "lon": 121.86188
+  },
+  {
+    "kind": "school",
+    "name": "Bognuyan National High School",
+    "lat": 13.29579,
+    "lon": 121.86234
+  },
+  {
+    "kind": "school",
+    "name": "Boi Elementary School",
+    "lat": 13.36458,
+    "lon": 121.93614
+  },
+  {
+    "kind": "school",
+    "name": "Bolo Primary School",
+    "lat": 13.38006,
+    "lon": 122.0938
+  },
+  {
+    "kind": "school",
+    "name": "Bonliw Elementary School",
+    "lat": 13.37198,
+    "lon": 122.11507
+  },
+  {
+    "kind": "school",
+    "name": "Bonliw National High School",
+    "lat": 13.3722,
+    "lon": 122.11337
+  },
+  {
+    "kind": "school",
+    "name": "Botilao Elementary School",
+    "lat": 13.53435,
+    "lon": 121.93861
+  },
+  {
+    "kind": "school",
+    "name": "Botilao National High School",
+    "lat": 13.53409,
+    "lon": 121.93731
+  },
+  {
+    "kind": "school",
+    "name": "Buangan Elementary School",
+    "lat": 13.31405,
+    "lon": 122.06862
+  },
+  {
+    "kind": "school",
+    "name": "Buenavista Central School",
+    "lat": 13.25554,
+    "lon": 121.94287
+  },
+  {
+    "kind": "school",
+    "name": "Buenavista National High School",
+    "lat": 13.25573,
+    "lon": 121.94236
+  },
+  {
+    "kind": "school",
+    "name": "Buenavista National High School – Bagacay Annex",
+    "lat": 13.25122,
+    "lon": 121.97495
+  },
+  {
+    "kind": "school",
+    "name": "Buenavista National High School – Daykitin Annex",
+    "lat": 13.2695,
+    "lon": 121.91149
+  },
+  {
+    "kind": "school",
+    "name": "Buenavista National High School – Lipata-Tungib Annex",
+    "lat": 13.20029,
+    "lon": 122.00561
+  },
+  {
+    "kind": "school",
+    "name": "Buenavista National High School – Sihi Annex",
+    "lat": 13.26666,
+    "lon": 121.99689
+  },
+  {
+    "kind": "school",
+    "name": "Buliasnin Elementary School",
+    "lat": 13.46024,
+    "lon": 121.83786
+  },
+  {
+    "kind": "school",
+    "name": "Butansapa Elementary School",
+    "lat": 13.4789,
+    "lon": 121.91391
+  },
+  {
+    "kind": "school",
+    "name": "Butansapa National High School",
+    "lat": 13.4793,
+    "lon": 121.91546
+  },
+  {
+    "kind": "school",
+    "name": "Buyabod Elementary School",
+    "lat": 13.46687,
+    "lon": 122.05249
+  },
+  {
+    "kind": "school",
+    "name": "Cabugao Elementary School",
+    "lat": 13.35256,
+    "lon": 121.84096
+  },
+  {
+    "kind": "school",
+    "name": "Cabuyo Elementary School",
+    "lat": 13.28433,
+    "lon": 122.05411
+  },
+  {
+    "kind": "school",
+    "name": "Cagpo Elementary School",
+    "lat": 13.34017,
+    "lon": 122.1135
+  },
+  {
+    "kind": "school",
+    "name": "Caigangan Elementary School",
+    "lat": 13.25886,
+    "lon": 121.93172
+  },
+  {
+    "kind": "school",
+    "name": "Canat Elementary School",
+    "lat": 13.37963,
+    "lon": 121.92976
+  },
+  {
+    "kind": "school",
+    "name": "Capayang Elementary School",
+    "lat": 13.50173,
+    "lon": 121.85628
+  },
+  {
+    "kind": "school",
+    "name": "Catubugan Elementary School",
+    "lat": 13.42453,
+    "lon": 121.87709
+  },
+  {
+    "kind": "school",
+    "name": "Cawit Elementary School",
+    "lat": 13.38273,
+    "lon": 121.82541
+  },
+  {
+    "kind": "school",
+    "name": "Cawit National Comprehensive High School",
+    "lat": 13.38328,
+    "lon": 121.82565
+  },
+  {
+    "kind": "school",
+    "name": "Cutcutan Elementary School",
+    "lat": 13.60838,
+    "lon": 122.24291
+  },
+  {
+    "kind": "school",
+    "name": "Daat Primary School",
+    "lat": 13.26962,
+    "lon": 121.98842
+  },
+  {
+    "kind": "school",
+    "name": "Dampulan Elementary School",
+    "lat": 13.2384,
+    "lon": 122.05021
+  },
+  {
+    "kind": "school",
+    "name": "Dating Bayan Elementary School",
+    "lat": 13.50768,
+    "lon": 121.95986
+  },
+  {
+    "kind": "school",
+    "name": "Dawis Elementary School",
+    "lat": 13.28596,
+    "lon": 121.88944
+  },
+  {
+    "kind": "school",
+    "name": "Daykitin Elementary School",
+    "lat": 13.27012,
+    "lon": 121.91188
+  },
+  {
+    "kind": "school",
+    "name": "Devilla Elementary School",
+    "lat": 13.41273,
+    "lon": 122.03195
+  },
+  {
+    "kind": "school",
+    "name": "Dolores Elementary School",
+    "lat": 13.49197,
+    "lon": 121.97266
+  },
+  {
+    "kind": "school",
+    "name": "Dolores National High School",
+    "lat": 13.49279,
+    "lon": 121.97275
+  },
+  {
+    "kind": "school",
+    "name": "Don Luis Hidalgo Memorial School",
+    "lat": 13.44667,
+    "lon": 121.83984
+  },
+  {
+    "kind": "school",
+    "name": "Don Severino Lardizabal Memorial School",
+    "lat": 13.42615,
+    "lon": 121.82218
+  },
+  {
+    "kind": "school",
+    "name": "Duyay Elementary School",
+    "lat": 13.37263,
+    "lon": 121.87226
+  },
+  {
+    "kind": "school",
+    "name": "Educational System Technological Institute (ESTI)",
+    "lat": 13.44855,
+    "lon": 121.83582
+  },
+  {
+    "kind": "school",
+    "name": "Gabaldon Elementary School",
+    "lat": 13.47688,
+    "lon": 122.02367
+  },
+  {
+    "kind": "school",
+    "name": "Gasan Central School",
+    "lat": 13.32443,
+    "lon": 121.84794
+  },
+  {
+    "kind": "school",
+    "name": "Gaspar Elementary School",
+    "lat": 13.25229,
+    "lon": 121.86583
+  },
+  {
+    "kind": "school",
+    "name": "Guisian Elementary School",
+    "lat": 13.54475,
+    "lon": 121.89101
+  },
+  {
+    "kind": "school",
+    "name": "Haguimit Elementary School",
+    "lat": 13.40055,
+    "lon": 122.06765
+  },
+  {
+    "kind": "school",
+    "name": "Hinadharan Primary School",
+    "lat": 13.515,
+    "lon": 121.9275
+  },
+  {
+    "kind": "school",
+    "name": "Hinanggayon Elementary School",
+    "lat": 13.55645,
+    "lon": 121.85868
+  },
+  {
+    "kind": "school",
+    "name": "Hinapulan Elementary School",
+    "lat": 13.41403,
+    "lon": 121.94828
+  },
+  {
+    "kind": "school",
+    "name": "Hupi Elementary School",
+    "lat": 13.50233,
+    "lon": 122.02924
+  },
+  {
+    "kind": "school",
+    "name": "Hupi National High School",
+    "lat": 13.50315,
+    "lon": 122.0273
+  },
+  { "kind": "school", "name": "IFI School", "lat": 13.25505, "lon": 121.94371 },
+  {
+    "kind": "school",
+    "name": "Ilaya National High School",
+    "lat": 13.43198,
+    "lon": 121.88016
+  },
+  {
+    "kind": "school",
+    "name": "Ino Elementary School",
+    "lat": 13.50726,
+    "lon": 121.85481
+  },
+  {
+    "kind": "school",
+    "name": "Ipil Elementary School",
+    "lat": 13.51074,
+    "lon": 121.98849
+  },
+  {
+    "kind": "school",
+    "name": "Ipil National High School",
+    "lat": 13.50985,
+    "lon": 121.9876
+  },
+  {
+    "kind": "school",
+    "name": "Kaganhao Elementary School",
+    "lat": 13.44467,
+    "lon": 122.02528
+  },
+  {
+    "kind": "school",
+    "name": "Kalangkang Elementary School",
+    "lat": 13.53367,
+    "lon": 122.01987
+  },
+  {
+    "kind": "school",
+    "name": "Kamandugan Elementary School",
+    "lat": 13.51277,
+    "lon": 121.99555
+  },
+  {
+    "kind": "school",
+    "name": "Kasily Elementary School",
+    "lat": 13.5188,
+    "lon": 122.01949
+  },
+  {
+    "kind": "school",
+    "name": "Kasily National High School",
+    "lat": 13.52044,
+    "lon": 122.01661
+  },
+  {
+    "kind": "school",
+    "name": "Kay Duke Primary School",
+    "lat": 13.37346,
+    "lon": 122.13085
+  },
+  {
+    "kind": "school",
+    "name": "Kilo-kilo National High School",
+    "lat": 13.44034,
+    "lon": 121.99434
+  },
+  {
+    "kind": "school",
+    "name": "Kiñaman Elementary School",
+    "lat": 13.45958,
+    "lon": 122.02673
+  },
+  {
+    "kind": "school",
+    "name": "Labo Elementary School",
+    "lat": 13.4361,
+    "lon": 121.96975
+  },
+  {
+    "kind": "school",
+    "name": "Lamesa Elementary School",
+    "lat": 13.4886,
+    "lon": 121.95154
+  },
+  {
+    "kind": "school",
+    "name": "Lamesa Elementary School",
+    "lat": 13.48727,
+    "lon": 121.94525
+  },
+  {
+    "kind": "school",
+    "name": "Landy National High School",
+    "lat": 13.49134,
+    "lon": 122.00758
+  },
+  {
+    "kind": "school",
+    "name": "Laon Elementary School",
+    "lat": 13.48502,
+    "lon": 121.85583
+  },
+  {
+    "kind": "school",
+    "name": "Libas Elementary School",
+    "lat": 13.24268,
+    "lon": 121.95618
+  },
+  {
+    "kind": "school",
+    "name": "Lipa Elementary School",
+    "lat": 13.48475,
+    "lon": 122.0183
+  },
+  {
+    "kind": "school",
+    "name": "Lipata Day Care Center",
+    "lat": 13.2037,
+    "lon": 121.99988
+  },
+  {
+    "kind": "school",
+    "name": "Lipata Elementary School",
+    "lat": 13.20479,
+    "lon": 122.00025
+  },
+  {
+    "kind": "school",
+    "name": "Lord of lords Christian School",
+    "lat": 13.37798,
+    "lon": 121.82695
+  },
+  {
+    "kind": "school",
+    "name": "Lupac-Tabigue Elementary School",
+    "lat": 13.45613,
+    "lon": 121.82459
+  },
+  {
+    "kind": "school",
+    "name": "Lusok Elementary School",
+    "lat": 13.49898,
+    "lon": 121.99956
+  },
+  {
+    "kind": "school",
+    "name": "Mabuhay Primary School",
+    "lat": 13.4022,
+    "lon": 122.09834
+  },
+  {
+    "kind": "school",
+    "name": "Macpac Elementary School",
+    "lat": 13.61396,
+    "lon": 122.23061
+  },
+  {
+    "kind": "school",
+    "name": "Magapua Elementary School",
+    "lat": 13.47397,
+    "lon": 121.88789
+  },
+  {
+    "kind": "school",
+    "name": "Mahinhin Elementary School",
+    "lat": 13.44173,
+    "lon": 121.94151
+  },
+  {
+    "kind": "school",
+    "name": "Mainit Elementary School",
+    "lat": 13.41387,
+    "lon": 121.89798
+  },
+  {
+    "kind": "school",
+    "name": "Makapuyat Elementary School",
+    "lat": 13.43591,
+    "lon": 122.0758
+  },
+  {
+    "kind": "school",
+    "name": "Makapuyat National High School",
+    "lat": 13.43458,
+    "lon": 122.07614
+  },
+  {
+    "kind": "school",
+    "name": "Makapuyat National High School – Masaguisi Annex",
+    "lat": 13.40642,
+    "lon": 122.09239
+  },
+  {
+    "kind": "school",
+    "name": "Makawayan Elementary School",
+    "lat": 13.26178,
+    "lon": 122.04551
+  },
+  {
+    "kind": "school",
+    "name": "Makulapnit Elementary School",
+    "lat": 13.40618,
+    "lon": 121.99992
+  },
+  {
+    "kind": "school",
+    "name": "Malbog Elementary School",
+    "lat": 13.26838,
+    "lon": 121.95402
+  },
+  {
+    "kind": "school",
+    "name": "Malibago Elementary School",
+    "lat": 13.27751,
+    "lon": 122.0137
+  },
+  {
+    "kind": "school",
+    "name": "Malibago National High School",
+    "lat": 13.27187,
+    "lon": 122.00588
+  },
+  {
+    "kind": "school",
+    "name": "Maligaya Elementary School",
+    "lat": 13.4785,
+    "lon": 121.83961
+  },
+  {
+    "kind": "school",
+    "name": "Malinao Primary School",
+    "lat": 13.38113,
+    "lon": 122.11248
+  },
+  {
+    "kind": "school",
+    "name": "Mampaitan Primary School",
+    "lat": 13.45868,
+    "lon": 121.88462
+  },
+  {
+    "kind": "school",
+    "name": "Maniwaya Elementary School",
+    "lat": 13.52674,
+    "lon": 122.11929
+  },
+  {
+    "kind": "school",
+    "name": "Maniwaya National High School",
+    "lat": 13.52958,
+    "lon": 122.12095
+  },
+  {
+    "kind": "school",
+    "name": "Manlibunan Elementary School",
+    "lat": 13.46434,
+    "lon": 122.0413
+  },
+  {
+    "kind": "school",
+    "name": "Mansiwat Primary School",
+    "lat": 13.4286,
+    "lon": 121.84778
+  },
+  {
+    "kind": "school",
+    "name": "Maranlig Elementary School",
+    "lat": 13.34462,
+    "lon": 122.06254
+  },
+  {
+    "kind": "school",
+    "name": "Maranlig National High School",
+    "lat": 13.35036,
+    "lon": 122.06251
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque Academy - Annex Campus",
+    "lat": 13.47302,
+    "lon": 121.86089
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque Academy Inc. (Administration Bldg.)",
+    "lat": 13.47399,
+    "lon": 121.8611
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque National High School",
+    "lat": 13.44583,
+    "lon": 121.83949
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque State Colleg - Torrijos",
+    "lat": 13.33223,
+    "lon": 122.09943
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque State University",
+    "lat": 13.45432,
+    "lon": 121.84469
+  },
+  {
+    "kind": "school",
+    "name": "Marlangga Elementary School",
+    "lat": 13.327,
+    "lon": 122.08996
+  },
+  {
+    "kind": "school",
+    "name": "Masaguisi Elementary School",
+    "lat": 13.40992,
+    "lon": 122.09488
+  },
+  {
+    "kind": "school",
+    "name": "Masalukot Elementary School",
+    "lat": 13.41267,
+    "lon": 122.04346
+  },
+  {
+    "kind": "school",
+    "name": "Masiga Elementary School",
+    "lat": 13.36058,
+    "lon": 121.82803
+  },
+  {
+    "kind": "school",
+    "name": "Matalaba Elementary School",
+    "lat": 13.45802,
+    "lon": 122.05795
+  },
+  {
+    "kind": "school",
+    "name": "Matalaba National High School",
+    "lat": 13.45726,
+    "lon": 122.05916
+  },
+  {
+    "kind": "school",
+    "name": "Matandang Gasan Elementary School",
+    "lat": 13.32256,
+    "lon": 121.85631
+  },
+  {
+    "kind": "school",
+    "name": "Matuyatuya Elementary School",
+    "lat": 13.39158,
+    "lon": 122.10522
+  },
+  {
+    "kind": "school",
+    "name": "Matuyatuya National High School",
+    "lat": 13.39236,
+    "lon": 122.10564
+  },
+  {
+    "kind": "school",
+    "name": "Maybo Elementary School",
+    "lat": 13.41804,
+    "lon": 121.85491
+  },
+  {
+    "kind": "school",
+    "name": "Mendez Elementary School",
+    "lat": 13.50676,
+    "lon": 121.90757
+  },
+  {
+    "kind": "school",
+    "name": "Mogpog Central School",
+    "lat": 13.47338,
+    "lon": 121.86195
+  },
+  {
+    "kind": "school",
+    "name": "Mogpog National Comprehensive High School",
+    "lat": 13.50276,
+    "lon": 121.85688
+  },
+  {
+    "kind": "school",
+    "name": "Mongpong Elementary School",
+    "lat": 13.51837,
+    "lon": 122.17067
+  },
+  {
+    "kind": "school",
+    "name": "Mongpong National High School",
+    "lat": 13.5177,
+    "lon": 122.17087
+  },
+  {
+    "kind": "school",
+    "name": "Morales Elementary School",
+    "lat": 13.46369,
+    "lon": 122.10236
+  },
+  {
+    "kind": "school",
+    "name": "Nangka Elementary School",
+    "lat": 13.36886,
+    "lon": 122.04923
+  },
+  {
+    "kind": "school",
+    "name": "Nangka Elementary School",
+    "lat": 13.47886,
+    "lon": 121.85062
+  },
+  {
+    "kind": "school",
+    "name": "Paciano A. Sena Memorial High School",
+    "lat": 13.31554,
+    "lon": 121.89755
+  },
+  {
+    "kind": "school",
+    "name": "Pag-asa Elementary School",
+    "lat": 13.26828,
+    "lon": 121.93667
+  },
+  {
+    "kind": "school",
+    "name": "Pakaskasan Primary School",
+    "lat": 13.3875,
+    "lon": 122.08086
+  },
+  {
+    "kind": "school",
+    "name": "Pangi Elementary School",
+    "lat": 13.33673,
+    "lon": 121.84202
+  },
+  {
+    "kind": "school",
+    "name": "Pansoy Elementary School",
+    "lat": 13.42534,
+    "lon": 122.05448
+  },
+  {
+    "kind": "school",
+    "name": "Pantayin Elementary School",
+    "lat": 13.44258,
+    "lon": 122.06286
+  },
+  {
+    "kind": "school",
+    "name": "Pawa Elementary School",
+    "lat": 13.45215,
+    "lon": 121.87702
+  },
+  {
+    "kind": "school",
+    "name": "Payanas Elementary School",
+    "lat": 13.32134,
+    "lon": 122.04189
+  },
+  {
+    "kind": "school",
+    "name": "Paye Elementary School",
+    "lat": 13.53111,
+    "lon": 121.89979
+  },
+  {
+    "kind": "school",
+    "name": "Pili Elementary School",
+    "lat": 13.48889,
+    "lon": 121.90086
+  },
+  {
+    "kind": "school",
+    "name": "Pili-Balogo Elementary School",
+    "lat": 13.46456,
+    "lon": 121.82202
+  },
+  {
+    "kind": "school",
+    "name": "Pinggan Elementary School",
+    "lat": 13.28165,
+    "lon": 121.88008
+  },
+  {
+    "kind": "school",
+    "name": "Poctoy Elementary School",
+    "lat": 13.33279,
+    "lon": 122.0982
+  },
+  {
+    "kind": "school",
+    "name": "Poctoy Elementary School",
+    "lat": 13.43296,
+    "lon": 121.85893
+  },
+  {
+    "kind": "school",
+    "name": "Poctoy National High School",
+    "lat": 13.33389,
+    "lon": 122.09927
+  },
+  {
+    "kind": "school",
+    "name": "Polo Elementary School",
+    "lat": 13.5024,
+    "lon": 122.08921
+  },
+  {
+    "kind": "school",
+    "name": "Polo National High School",
+    "lat": 13.50075,
+    "lon": 122.08733
+  },
+  {
+    "kind": "school",
+    "name": "Poras Elementary School",
+    "lat": 13.45691,
+    "lon": 121.83196
+  },
+  {
+    "kind": "school",
+    "name": "Pulong Parang Elementary School",
+    "lat": 13.42355,
+    "lon": 122.05978
+  },
+  {
+    "kind": "school",
+    "name": "Punong Elementary School",
+    "lat": 13.50467,
+    "lon": 121.9457
+  },
+  {
+    "kind": "school",
+    "name": "Punong National High School",
+    "lat": 13.50541,
+    "lon": 121.94503
+  },
+  {
+    "kind": "school",
+    "name": "Puting Buhangin Elementary School",
+    "lat": 13.44496,
+    "lon": 121.9596
+  },
+  {
+    "kind": "school",
+    "name": "Puting Buhangin Elementary School",
+    "lat": 13.45603,
+    "lon": 121.95204
+  },
+  {
+    "kind": "school",
+    "name": "Puting Buhangin National High School",
+    "lat": 13.45565,
+    "lon": 121.95146
+  },
+  {
+    "kind": "school",
+    "name": "Puyog Elementary School",
+    "lat": 13.4358,
+    "lon": 121.89814
+  },
+  {
+    "kind": "school",
+    "name": "Quezon Roxas High School",
+    "lat": 13.47342,
+    "lon": 121.86483
+  },
+  {
+    "kind": "school",
+    "name": "San Antonio Elementary School",
+    "lat": 13.44771,
+    "lon": 121.98222
+  },
+  {
+    "kind": "school",
+    "name": "San Isidro Elementary School",
+    "lat": 13.51704,
+    "lon": 121.94099
+  },
+  {
+    "kind": "school",
+    "name": "Santa Cruz East Central School",
+    "lat": 13.48194,
+    "lon": 122.03301
+  },
+  {
+    "kind": "school",
+    "name": "Santa Cruz Institute",
+    "lat": 13.47635,
+    "lon": 122.0268
+  },
+  {
+    "kind": "school",
+    "name": "Santa Cruz North Central School",
+    "lat": 13.49017,
+    "lon": 122.00679
+  },
+  {
+    "kind": "school",
+    "name": "Santa Cruz South Central School",
+    "lat": 13.47739,
+    "lon": 122.02419
+  },
+  {
+    "kind": "school",
+    "name": "Sawi Elementary School",
+    "lat": 13.44169,
+    "lon": 121.85761
+  },
+  {
+    "kind": "school",
+    "name": "Sayao Elementary School",
+    "lat": 13.52296,
+    "lon": 121.9176
+  },
+  {
+    "kind": "school",
+    "name": "Sayao National High School",
+    "lat": 13.52282,
+    "lon": 121.91842
+  },
+  {
+    "kind": "school",
+    "name": "Seton Canterbury School",
+    "lat": 13.47501,
+    "lon": 121.85931
+  },
+  {
+    "kind": "school",
+    "name": "Sibuyao Elementary School",
+    "lat": 13.33915,
+    "lon": 122.00755
+  },
+  {
+    "kind": "school",
+    "name": "Sibuyao National High School",
+    "lat": 13.33609,
+    "lon": 122.00986
+  },
+  {
+    "kind": "school",
+    "name": "Sihi Elementary School",
+    "lat": 13.26616,
+    "lon": 121.99656
+  },
+  {
+    "kind": "school",
+    "name": "Silangan Elementary School",
+    "lat": 13.56393,
+    "lon": 121.85598
+  },
+  {
+    "kind": "school",
+    "name": "St. Joseph Academy",
+    "lat": 13.44196,
+    "lon": 122.07335
+  },
+  {
+    "kind": "school",
+    "name": "St. Mary's College Of Marinduque",
+    "lat": 13.44528,
+    "lon": 121.84396
+  },
+  {
+    "kind": "school",
+    "name": "Suha Elementary School",
+    "lat": 13.39836,
+    "lon": 122.11684
+  },
+  {
+    "kind": "school",
+    "name": "Tabionan Elementary School",
+    "lat": 13.32171,
+    "lon": 121.89916
+  },
+  {
+    "kind": "school",
+    "name": "Tagum Elementary School",
+    "lat": 13.44931,
+    "lon": 122.10423
+  },
+  {
+    "kind": "school",
+    "name": "Tagum National High School",
+    "lat": 13.44858,
+    "lon": 122.10274
+  },
+  {
+    "kind": "school",
+    "name": "Talawan Elementary School",
+    "lat": 13.30665,
+    "lon": 122.00372
+  },
+  {
+    "kind": "school",
+    "name": "Tamayo Elementary School",
+    "lat": 13.45294,
+    "lon": 122.09778
+  },
+  {
+    "kind": "school",
+    "name": "Tambangan Elementary School",
+    "lat": 13.38636,
+    "lon": 122.05157
+  },
+  {
+    "kind": "school",
+    "name": "Tambangan National High School",
+    "lat": 13.38461,
+    "lon": 122.05235
+  },
+  {
+    "kind": "school",
+    "name": "Tambunan Elementary School",
+    "lat": 13.30727,
+    "lon": 121.98553
+  },
+  {
+    "kind": "school",
+    "name": "Tanza Elementary School",
+    "lat": 13.45521,
+    "lon": 121.8423
+  },
+  {
+    "kind": "school",
+    "name": "Tapian Elementary School",
+    "lat": 13.43961,
+    "lon": 121.98703
+  },
+  {
+    "kind": "school",
+    "name": "Tapuyan Elementary School",
+    "lat": 13.36694,
+    "lon": 121.85216
+  },
+  {
+    "kind": "school",
+    "name": "Tapuyan National High School",
+    "lat": 13.36661,
+    "lon": 121.85174
+  },
+  {
+    "kind": "school",
+    "name": "Tarug Primary School",
+    "lat": 13.49699,
+    "lon": 121.9297
+  },
+  {
+    "kind": "school",
+    "name": "Tawiran Elementary School",
+    "lat": 13.44916,
+    "lon": 122.07109
+  },
+  {
+    "kind": "school",
+    "name": "Taytay Elementary School",
+    "lat": 13.42076,
+    "lon": 122.08603
+  },
+  {
+    "kind": "school",
+    "name": "Tiguion Elementary School",
+    "lat": 13.33435,
+    "lon": 121.8607
+  },
+  {
+    "kind": "school",
+    "name": "Tiguion National High School",
+    "lat": 13.33432,
+    "lon": 121.86129
+  },
+  {
+    "kind": "school",
+    "name": "Tigwi Elementary School",
+    "lat": 13.2676,
+    "lon": 122.04175
+  },
+  {
+    "kind": "school",
+    "name": "Tigwi National High School",
+    "lat": 13.26818,
+    "lon": 122.04178
+  },
+  {
+    "kind": "school",
+    "name": "Timbo Elementary School",
+    "lat": 13.26678,
+    "lon": 121.97457
+  },
+  {
+    "kind": "school",
+    "name": "Torrijos Central School",
+    "lat": 13.3208,
+    "lon": 122.08946
+  },
+  {
+    "kind": "school",
+    "name": "Torrilos Poblacion School Of Arts And Trades",
+    "lat": 13.33343,
+    "lon": 122.09838
+  },
+  {
+    "kind": "school",
+    "name": "Tugos Elementary School",
+    "lat": 13.3809,
+    "lon": 121.85938
+  },
+  {
+    "kind": "school",
+    "name": "Tumagabok Elementary School",
+    "lat": 13.35845,
+    "lon": 121.99734
+  },
+  {
+    "kind": "school",
+    "name": "Tungib Elementary School",
+    "lat": 13.20346,
+    "lon": 122.01837
+  },
+  {
+    "kind": "school",
+    "name": "Yook Elementary School",
+    "lat": 13.221,
+    "lon": 121.96703
+  },
+  {
+    "kind": "school",
+    "name": "Yook National High School",
+    "lat": 13.22086,
+    "lon": 121.97338
+  },
+  { "kind": "shop", "name": "ADDs", "lat": 13.4485, "lon": 121.83989 },
+  {
+    "kind": "shop",
+    "name": "Aquabest Premium",
+    "lat": 13.44855,
+    "lon": 121.83893
+  },
+  {
+    "kind": "shop",
+    "name": "Arvie Store and Ajie Transport",
+    "lat": 13.47705,
+    "lon": 122.02656
+  },
+  { "kind": "shop", "name": "Bike pa more", "lat": 13.47861, "lon": 121.85446 },
+  { "kind": "shop", "name": "Bike Zone", "lat": 13.44587, "lon": 121.84082 },
+  {
+    "kind": "shop",
+    "name": "Boac Public Market",
+    "lat": 13.44765,
+    "lon": 121.83846
+  },
+  {
+    "kind": "shop",
+    "name": "Bodette's Gift Shop",
+    "lat": 13.44809,
+    "lon": 121.84036
+  },
+  {
+    "kind": "shop",
+    "name": "Buenavista Sunday Market",
+    "lat": 13.25818,
+    "lon": 121.94706
+  },
+  { "kind": "shop", "name": "CarOla", "lat": 13.47362, "lon": 121.85992 },
+  {
+    "kind": "shop",
+    "name": "D' House of Wine and Spirits",
+    "lat": 13.47455,
+    "lon": 121.86027
+  },
+  { "kind": "shop", "name": "DaKeRo", "lat": 13.47451, "lon": 121.86032 },
+  {
+    "kind": "shop",
+    "name": "E & R Store (flowershop. Beauty",
+    "lat": 13.47663,
+    "lon": 122.02707
+  },
+  {
+    "kind": "shop",
+    "name": "Eclipse Dermaesthetique",
+    "lat": 13.47666,
+    "lon": 122.02693
+  },
+  { "kind": "shop", "name": "Footstep boac", "lat": 13.4479, "lon": 121.83922 },
+  { "kind": "shop", "name": "Gasan Market", "lat": 13.32877, "lon": 121.84592 },
+  {
+    "kind": "shop",
+    "name": "GTJ Enterprises",
+    "lat": 13.47555,
+    "lon": 122.02684
+  },
+  {
+    "kind": "shop",
+    "name": "Joriez Hardware",
+    "lat": 13.47576,
+    "lon": 122.02899
+  },
+  {
+    "kind": "shop",
+    "name": "Ka Inzo Copy Center",
+    "lat": 13.32157,
+    "lon": 122.08682
+  },
+  {
+    "kind": "shop",
+    "name": "Marinduque Bookstore",
+    "lat": 13.44858,
+    "lon": 121.83879
+  },
+  {
+    "kind": "shop",
+    "name": "Mechanixs Motor Parts and Accessories",
+    "lat": 13.47729,
+    "lon": 122.02783
+  },
+  {
+    "kind": "shop",
+    "name": "Mogpog Public Market",
+    "lat": 13.47439,
+    "lon": 121.85989
+  },
+  {
+    "kind": "shop",
+    "name": "motor and bike shop",
+    "lat": 13.44935,
+    "lon": 121.8367
+  },
+  {
+    "kind": "shop",
+    "name": "Paglinawan Store",
+    "lat": 13.39138,
+    "lon": 121.8272
+  },
+  {
+    "kind": "shop",
+    "name": "Papel at Iba pa",
+    "lat": 13.47379,
+    "lon": 121.86154
+  },
+  {
+    "kind": "shop",
+    "name": "Paula lim hardware",
+    "lat": 13.44886,
+    "lon": 121.83908
+  },
+  { "kind": "shop", "name": "Puregold", "lat": 13.44818, "lon": 121.83819 },
+  {
+    "kind": "shop",
+    "name": "Puregold Boac",
+    "lat": 13.44846,
+    "lon": 121.83814
+  },
+  {
+    "kind": "shop",
+    "name": "Quindozas Party Balloons",
+    "lat": 13.47636,
+    "lon": 122.02735
+  },
+  {
+    "kind": "shop",
+    "name": "Rexona Cosmetics",
+    "lat": 13.44806,
+    "lon": 121.83952
+  },
+  { "kind": "shop", "name": "Rosing's", "lat": 13.4745, "lon": 121.86187 },
+  { "kind": "shop", "name": "RoTan's Store", "lat": 13.4767, "lon": 121.86061 },
+  {
+    "kind": "shop",
+    "name": "Sheena's Souvenir Shop",
+    "lat": 13.44837,
+    "lon": 121.84079
+  },
+  {
+    "kind": "shop",
+    "name": "Toji's Convenience Store",
+    "lat": 13.39057,
+    "lon": 121.82663
+  },
+  {
+    "kind": "shop",
+    "name": "Torrijos Public Market",
+    "lat": 13.32235,
+    "lon": 122.08642
+  },
+  {
+    "kind": "shop",
+    "name": "Villaherkosa Marketing",
+    "lat": 13.47387,
+    "lon": 121.86412
+  },
+  {
+    "kind": "shop",
+    "name": "Vincent Trading",
+    "lat": 13.4772,
+    "lon": 122.02847
+  },
+  {
+    "kind": "shop",
+    "name": "Zia's Vulcanizing Shop",
+    "lat": 13.33513,
+    "lon": 121.8396
+  },
+  {
+    "kind": "stay",
+    "name": "3Brothers Beach",
+    "lat": 13.5269,
+    "lon": 122.11256
+  },
+  {
+    "kind": "stay",
+    "name": "A&B Coral Resort",
+    "lat": 13.41561,
+    "lon": 121.82231
+  },
+  {
+    "kind": "stay",
+    "name": "Abby's Place Hotel",
+    "lat": 13.44755,
+    "lon": 121.83904
+  },
+  {
+    "kind": "stay",
+    "name": "Adi's Resort & Hotel",
+    "lat": 13.42465,
+    "lon": 121.82177
+  },
+  {
+    "kind": "stay",
+    "name": "Aloa Tree House Village",
+    "lat": 13.52693,
+    "lon": 122.13142
+  },
+  {
+    "kind": "stay",
+    "name": "Alvaran Resort",
+    "lat": 13.60164,
+    "lon": 122.24598
+  },
+  {
+    "kind": "stay",
+    "name": "Blue Sea Beach Resort",
+    "lat": 13.39892,
+    "lon": 121.82602
+  },
+  {
+    "kind": "stay",
+    "name": "Casa Al Mare Marinduque",
+    "lat": 13.41263,
+    "lon": 121.82272
+  },
+  {
+    "kind": "stay",
+    "name": "Cely's Lodging House",
+    "lat": 13.44812,
+    "lon": 121.83995
+  },
+  {
+    "kind": "stay",
+    "name": "Curba Farm Resort",
+    "lat": 13.25779,
+    "lon": 121.9449
+  },
+  {
+    "kind": "stay",
+    "name": "DJ Plaza Hotel",
+    "lat": 13.32465,
+    "lon": 121.84665
+  },
+  {
+    "kind": "stay",
+    "name": "Eastpoint Hotel",
+    "lat": 13.41274,
+    "lon": 121.82357
+  },
+  {
+    "kind": "stay",
+    "name": "Guisian Cove Resort",
+    "lat": 13.5378,
+    "lon": 121.89475
+  },
+  {
+    "kind": "stay",
+    "name": "Happy Bunny's Lodging",
+    "lat": 13.44842,
+    "lon": 121.83768
+  },
+  {
+    "kind": "stay",
+    "name": "Hotel Zenturia",
+    "lat": 13.44602,
+    "lon": 121.8387
+  },
+  {
+    "kind": "stay",
+    "name": "Joey's Crib Beach Hostel",
+    "lat": 13.32507,
+    "lon": 122.09464
+  },
+  {
+    "kind": "stay",
+    "name": "La Crispel Resort",
+    "lat": 13.52762,
+    "lon": 122.1101
+  },
+  {
+    "kind": "stay",
+    "name": "Lucky 7 Pension House",
+    "lat": 13.44802,
+    "lon": 121.83836
+  },
+  {
+    "kind": "stay",
+    "name": "Luxor Resort and Restaurant",
+    "lat": 13.33507,
+    "lon": 121.83852
+  },
+  {
+    "kind": "stay",
+    "name": "Marikit-na Beach Resort",
+    "lat": 13.53426,
+    "lon": 122.12684
+  },
+  {
+    "kind": "stay",
+    "name": "Palomaria Beach Camp Resort",
+    "lat": 13.52632,
+    "lon": 122.11072
+  },
+  {
+    "kind": "stay",
+    "name": "Palomaria Beach Sanctuary",
+    "lat": 13.52658,
+    "lon": 122.10989
+  },
+  {
+    "kind": "stay",
+    "name": "Peter's Beach House",
+    "lat": 13.40114,
+    "lon": 121.82529
+  },
+  {
+    "kind": "stay",
+    "name": "Pielago Beach",
+    "lat": 13.53427,
+    "lon": 122.12888
+  },
+  { "kind": "stay", "name": "Playa Amara", "lat": 13.52658, "lon": 122.11129 },
+  {
+    "kind": "stay",
+    "name": "Poctoy Ehite Beach Resthouse",
+    "lat": 13.32611,
+    "lon": 122.09938
+  },
+  {
+    "kind": "stay",
+    "name": "Punta Tierra Blanca Beach Resort",
+    "lat": 13.59879,
+    "lon": 122.23471
+  },
+  {
+    "kind": "stay",
+    "name": "Residencia De Palo Maria",
+    "lat": 13.52683,
+    "lon": 122.11234
+  },
+  { "kind": "stay", "name": "Rico's Inn", "lat": 13.47602, "lon": 122.02799 },
+  {
+    "kind": "stay",
+    "name": "Roberto's Hideaway Beach Resort",
+    "lat": 13.38275,
+    "lon": 121.82295
+  },
+  {
+    "kind": "stay",
+    "name": "Rosales Guest House",
+    "lat": 13.32343,
+    "lon": 122.08794
+  },
+  {
+    "kind": "stay",
+    "name": "Sea Guy Paradise Pool and Beach Resort",
+    "lat": 13.59925,
+    "lon": 122.23378
+  },
+  {
+    "kind": "stay",
+    "name": "Sikatuna Hotel Resort",
+    "lat": 13.44564,
+    "lon": 122.07442
+  },
+  {
+    "kind": "stay",
+    "name": "Sweetlips Beach and Resort",
+    "lat": 13.20099,
+    "lon": 122.0025
+  },
+  {
+    "kind": "stay",
+    "name": "Tahanan sa Isok",
+    "lat": 13.44596,
+    "lon": 121.83838
+  },
+  {
+    "kind": "stay",
+    "name": "The Boac Hotel",
+    "lat": 13.44864,
+    "lon": 121.84068
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Iyana Beach Resort",
+    "lat": 13.59893,
+    "lon": 122.23465
+  },
+  {
+    "kind": "stay",
+    "name": "Village Sunrise Inn",
+    "lat": 13.31885,
+    "lon": 122.08499
+  },
+  {
+    "kind": "stay",
+    "name": "Wawie's Beach",
+    "lat": 13.52734,
+    "lon": 122.10972
+  },
+  {
+    "kind": "stay",
+    "name": "West coast Resort & Restaurant",
+    "lat": 13.42289,
+    "lon": 121.82185
+  },
+  {
+    "kind": "terminal",
+    "name": "Boac Jeepney Terminal",
+    "lat": 13.44898,
+    "lon": 121.83942
+  },
+  {
+    "kind": "terminal",
+    "name": "Boac-Balanacan Jeepney Terminal",
+    "lat": 13.44686,
+    "lon": 121.8388
+  },
+  {
+    "kind": "terminal",
+    "name": "Mogpog - Boac",
+    "lat": 13.47321,
+    "lon": 121.86039
+  },
+  {
+    "kind": "terminal",
+    "name": "Tricycle Terminal",
+    "lat": 13.27057,
+    "lon": 122.04172
+  },
+  {
+    "kind": "transport",
+    "name": "Balanacan Port",
+    "lat": 13.53401,
+    "lon": 121.86508
+  },
+  { "kind": "transport", "name": "Cawit", "lat": 13.38333, "lon": 121.82054 },
+  {
+    "kind": "transport",
+    "name": "Marinduque Airport",
+    "lat": 13.3614,
+    "lon": 121.82554
+  },
+  {
+    "kind": "visit",
+    "name": "Balanacan View Deck",
+    "lat": 13.51866,
+    "lon": 121.86002
+  },
+  {
+    "kind": "visit",
+    "name": "Battle of Libas",
+    "lat": 13.24387,
+    "lon": 121.95416
+  },
+  {
+    "kind": "visit",
+    "name": "Bulusukan Falls",
+    "lat": 13.29946,
+    "lon": 121.95211
+  },
+  { "kind": "visit", "name": "Duyay Falls", "lat": 13.37357, "lon": 121.89166 },
+  {
+    "kind": "visit",
+    "name": "Gasan Lighthouse",
+    "lat": 13.32472,
+    "lon": 121.84521
+  },
+  { "kind": "visit", "name": "Laylay Port", "lat": 13.4356, "lon": 121.81777 },
+  {
+    "kind": "visit",
+    "name": "Liwasan ng mga Nagtanggol sa Inang Bayan",
+    "lat": 13.44696,
+    "lon": 121.84154
+  },
+  {
+    "kind": "visit",
+    "name": "Lourdes Grotto",
+    "lat": 13.27781,
+    "lon": 121.92516
+  },
+  {
+    "kind": "visit",
+    "name": "Maharlikang Tahanan ni Kapitan Piroko",
+    "lat": 13.44828,
+    "lon": 121.83921
+  },
+  {
+    "kind": "visit",
+    "name": "Marinduque Hot Springs and Resort",
+    "lat": 13.26838,
+    "lon": 121.95583
+  },
+  {
+    "kind": "visit",
+    "name": "Moriones Centurion Statues",
+    "lat": 13.5336,
+    "lon": 121.86584
+  },
+  {
+    "kind": "visit",
+    "name": "Mount Catala",
+    "lat": 13.32139,
+    "lon": 121.89139
+  },
+  { "kind": "visit", "name": "Mount Gasan", "lat": 13.35917, "lon": 121.91778 },
+  {
+    "kind": "visit",
+    "name": "Mount Malindig",
+    "lat": 13.24124,
+    "lon": 122.01327
+  },
+  {
+    "kind": "visit",
+    "name": "Mount San Antonio",
+    "lat": 13.38722,
+    "lon": 121.98806
+  },
+  { "kind": "visit", "name": "Mount Tapian", "lat": 13.46667, "lon": 122 },
+  {
+    "kind": "visit",
+    "name": "National Museum of the Philippines - Marinduque",
+    "lat": 13.44768,
+    "lon": 121.84006
+  },
+  {
+    "kind": "visit",
+    "name": "Our Lady of Good Voyage",
+    "lat": 13.53505,
+    "lon": 121.8651
+  },
+  {
+    "kind": "visit",
+    "name": "Paadjao Falls",
+    "lat": 13.46637,
+    "lon": 121.93697
+  },
+  {
+    "kind": "visit",
+    "name": "Palad sand bar",
+    "lat": 13.54242,
+    "lon": 122.13536
+  },
+  {
+    "kind": "visit",
+    "name": "Poctoy White Beach",
+    "lat": 13.32648,
+    "lon": 122.10039
+  },
+  {
+    "kind": "visit",
+    "name": "Port Balanacan Lighthouse",
+    "lat": 13.53066,
+    "lon": 121.86681
+  },
+  {
+    "kind": "visit",
+    "name": "Roman Soldiers",
+    "lat": 13.5274,
+    "lon": 122.11621
+  },
+  {
+    "kind": "visit",
+    "name": "Santa Cruz Lighthouse",
+    "lat": 13.50046,
+    "lon": 122.05201
+  },
+  {
+    "kind": "visit",
+    "name": "Spanish Watch Tower Ruins",
+    "lat": 13.44244,
+    "lon": 121.81515
+  },
+  {
+    "kind": "visit",
+    "name": "Station Balanacan",
+    "lat": 13.56008,
+    "lon": 121.86884
+  },
+  {
+    "kind": "visit",
+    "name": "Tres Reyes Lighthouse",
+    "lat": 13.2242,
+    "lon": 121.81406
+  },
+  {
+    "kind": "visit",
+    "name": "Tuhian Beach",
+    "lat": 13.60654,
+    "lon": 122.21489
+  },
+  {
+    "kind": "visit",
+    "name": "Ulong Sea Wall",
+    "lat": 13.49734,
+    "lon": 121.84179
+  }
+]

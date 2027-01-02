@@ -180,6 +180,26 @@ them wherever the positions are shown. Not named there yet, so left out: Santa C
 District Hospital, Torrijos Municipal Hall, the Gasan and Buenavista police stations,
 and the fire stations of Buenavista, Gasan, Mogpog and Santa Cruz.
 
+Places to visit (`visit` in the same file) also come from OpenStreetMap. Places that
+`municipalityGuides.ts` describes use the same name there. Not found on OpenStreetMap, so
+without a position: Kawa-Kawa Falls and Pulang Lupa Battlefield.
+
+`src/data/osmPlaces.json` lists the other named public places (schools, churches, shops,
+places to stay and so on) from OpenStreetMap, data of 2027-01-01, ODbL. Refresh it with
+`node scripts/osm-places.mjs` and read the changes before committing. Many private homes
+in Marinduque are mapped as guest houses under a person's name: the script leaves these
+out, and they must never be published.
+
+## Local government money (`src/data/municipalityFinance.ts`, checked 2027-01-01)
+
+- Revenue, expenses and audit opinions of the province and six towns, 2020 to 2025, from
+  the Commission on Audit's Annual Financial Reports on LGUs (Volume I for amounts, Volume
+  II for opinions; pages are in the file). Read through the BetterGov.ph audits site, such
+  as [Boac](https://audits.bettergov.ph/lgu/mun-boac-marinduque), not from the COA files.
+- Earlier years are left out because those reports count transfers as revenue.
+- No opinion was found for Mogpog in 2021 and 2022, and for Torrijos in 2021.
+- An opinion is about the financial reports. Never present a finding as wrongdoing.
+
 ## Provincial offices (exist; contacts not verified unless shown)
 
 At the Capitol Compound, Brgy. Santol, Boac: Office of the Governor; Office of the
@@ -278,3 +298,15 @@ use Poctoy Pier photos from Odiongan, Romblon as photos of Torrijos.
   Buenavista, Gasan, and Santa Cruz in this pass. Link to the DILG MIMAROPA
   directory and provincial municipal profiles as government references instead.
   The `buenavista.gov.ph` result belongs to Buenavista, Agusan del Norte.
+
+## More places on the app map (`src/data/morePlaces.json`)
+
+Added January 1, 2027. Each entry has its own `source`, which the app shows
+with a link. Most positions come from Marinduque Guide, which allows citing with
+a link; only attractions and markets were taken, not its hotel and restaurant
+listings. Positions were checked against the barangay shapes, not on site.
+
+- Kabugsakan Falls: only the barangay (Tugos) is known, so the pin is its middle.
+- Santa Cruz Van Terminal: from a traveler's blog. Confirm with the town.
+- Left out: Pangi Butterfly Farm (reported closed), and Ka Amon Cave, Bintakay
+  Cave and Norada Falls (no reliable position found).

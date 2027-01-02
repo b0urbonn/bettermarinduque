@@ -1,0 +1,350 @@
+[
+  {
+    "kind": "visit",
+    "name": "Boac Plaza",
+    "town": "boac",
+    "lat": 13.44781,
+    "lon": 121.84012,
+    "source": "https://www.marinduqueguide.com/places/boac-plaza"
+  },
+  {
+    "kind": "visit",
+    "name": "Laylay Beach",
+    "town": "boac",
+    "lat": 13.43665,
+    "lon": 121.82067,
+    "source": "https://www.marinduqueguide.com/places/laylay-beach"
+  },
+  {
+    "kind": "visit",
+    "name": "Lorica’s Butterfly Breeding Farm",
+    "town": "boac",
+    "lat": 13.39136,
+    "lon": 121.83733,
+    "source": "https://www.marinduqueguide.com/places/loricas-butterfly-breeding-farm"
+  },
+  {
+    "kind": "visit",
+    "name": "Marinduque Wildlife Sanctuary",
+    "town": "boac",
+    "lat": 13.36219,
+    "lon": 121.97661,
+    "source": "https://www.marinduqueguide.com/places/marinduque-wildlife-sanctuary"
+  },
+  {
+    "kind": "visit",
+    "name": "Marl Insects and Butterfly Culture",
+    "town": "boac",
+    "lat": 13.40262,
+    "lon": 121.82625,
+    "source": "https://www.marinduqueguide.com/places/marl-insects-and-butterfly-culture"
+  },
+  {
+    "kind": "visit",
+    "name": "Mt. Baliis Sea of Clouds",
+    "town": "boac",
+    "lat": 13.41978,
+    "lon": 121.94287,
+    "source": "https://www.marinduqueguide.com/places/baliis-sea-of-clouds"
+  },
+  {
+    "kind": "visit",
+    "name": "Banhigan / Lambingan Pool",
+    "town": "boac",
+    "lat": 13.37343,
+    "lon": 121.89147,
+    "source": "https://www.marinduqueguide.com/places/banhigan-lambingan-pool"
+  },
+  {
+    "kind": "visit",
+    "name": "Freedom Eco Adventure Park",
+    "town": "boac",
+    "lat": 13.38884,
+    "lon": 121.82871,
+    "source": "https://www.marinduqueguide.com/places/freedom-eco-adventure-park"
+  },
+  {
+    "kind": "visit",
+    "name": "Boac Fishing Port",
+    "town": "boac",
+    "lat": 13.43547,
+    "lon": 121.81777,
+    "source": "https://www.marinduqueguide.com/places/boac-fishing-port"
+  },
+  {
+    "kind": "visit",
+    "name": "Buenavista Seaview Park",
+    "town": "buenavista",
+    "lat": 13.25323,
+    "lon": 121.94232,
+    "source": "https://www.marinduqueguide.com/places/buenavista-seaview-park"
+  },
+  {
+    "kind": "visit",
+    "name": "Buenavista View Deck",
+    "town": "buenavista",
+    "lat": 13.26401,
+    "lon": 121.95677,
+    "source": "https://www.marinduqueguide.com/places/buenavista-view-deck"
+  },
+  {
+    "kind": "visit",
+    "name": "Corral Farm",
+    "town": "buenavista",
+    "lat": 13.21751,
+    "lon": 121.97406,
+    "source": "https://www.marinduqueguide.com/places/corral-farm"
+  },
+  {
+    "kind": "visit",
+    "name": "Haynon Hills",
+    "town": "buenavista",
+    "lat": 13.28726,
+    "lon": 121.953,
+    "source": "https://www.marinduqueguide.com/places/haynon-hills"
+  },
+  {
+    "kind": "visit",
+    "name": "TIMBO Integrated Farm",
+    "town": "buenavista",
+    "lat": 13.26893,
+    "lon": 121.97998,
+    "source": "https://www.marinduqueguide.com/places/timbo-integrated-farm"
+  },
+  {
+    "kind": "visit",
+    "name": "Talao Caves",
+    "town": "gasan",
+    "lat": 13.34599,
+    "lon": 121.8961,
+    "source": "https://www.marinduqueguide.com/places/talao-cave"
+  },
+  {
+    "kind": "visit",
+    "name": "Natangco White Beach",
+    "town": "mogpog",
+    "lat": 13.56564,
+    "lon": 121.83963,
+    "source": "https://www.marinduqueguide.com/places/natangco-white-beach"
+  },
+  {
+    "kind": "visit",
+    "name": "Crystal Blue Dive, Gasgas Beach",
+    "town": "mogpog",
+    "lat": 13.54054,
+    "lon": 121.89689,
+    "source": "https://www.marinduqueguide.com/places/crystal-blue-dive"
+  },
+  {
+    "kind": "visit",
+    "name": "Tarug Caves and Rock Formation",
+    "town": "mogpog",
+    "lat": 13.49669,
+    "lon": 121.9275,
+    "source": "https://www.marinduqueguide.com/places/tarug-rock-formation"
+  },
+  {
+    "kind": "stay",
+    "name": "Camping Mirador",
+    "town": "mogpog",
+    "lat": 13.55345,
+    "lon": 121.86361,
+    "source": "https://www.marinduqueguide.com/places/camping-mirador"
+  },
+  {
+    "kind": "stay",
+    "name": "Ulong Bay Beach Resort",
+    "town": "mogpog",
+    "lat": 13.49447,
+    "lon": 121.84293,
+    "source": "https://www.marinduqueguide.com/places/ulong-bay-family-beach"
+  },
+  {
+    "kind": "visit",
+    "name": "Bagumbungan Cave",
+    "town": "santa-cruz",
+    "lat": 13.51726,
+    "lon": 121.95039,
+    "source": "https://www.marinduqueguide.com/places/bagumbungan-cave"
+  },
+  {
+    "kind": "visit",
+    "name": "Bathala Caves",
+    "town": "santa-cruz",
+    "lat": 13.52027,
+    "lon": 121.96545,
+    "source": "https://www.marinduqueguide.com/places/bathala-caves"
+  },
+  {
+    "kind": "visit",
+    "name": "Holy Cross Parish Church",
+    "town": "santa-cruz",
+    "lat": 13.47619,
+    "lon": 122.02756,
+    "source": "https://www.marinduqueguide.com/places/holy-cross-parish"
+  },
+  {
+    "kind": "visit",
+    "name": "Kawa-Kawa Falls",
+    "town": "santa-cruz",
+    "lat": 13.47817,
+    "lon": 122.00142,
+    "source": "https://www.marinduqueguide.com/places/kawa-kawa-falls"
+  },
+  {
+    "kind": "visit",
+    "name": "Marcopper Golf Course",
+    "town": "santa-cruz",
+    "lat": 13.44429,
+    "lon": 121.9812,
+    "source": "https://www.marinduqueguide.com/places/marcopper-golf-course"
+  },
+  {
+    "kind": "visit",
+    "name": "Mt. Matalim and Makulapnit Lake",
+    "town": "boac",
+    "lat": 13.40556,
+    "lon": 121.9825,
+    "source": "https://www.marinduqueguide.com/places/mt-matalim-makulapnit-lake-camping-area"
+  },
+  {
+    "kind": "visit",
+    "name": "Ungab Rock Formation",
+    "town": "santa-cruz",
+    "lat": 13.51532,
+    "lon": 122.18799,
+    "source": "https://www.marinduqueguide.com/places/ungab-rock-formation"
+  },
+  {
+    "kind": "visit",
+    "name": "Bangwayin Farm",
+    "town": "torrijos",
+    "lat": 13.36676,
+    "lon": 122.08071,
+    "source": "https://www.marinduqueguide.com/places/bangwayin-farm"
+  },
+  {
+    "kind": "visit",
+    "name": "Payanas View Deck",
+    "town": "torrijos",
+    "lat": 13.31671,
+    "lon": 122.03275,
+    "source": "https://www.marinduqueguide.com/places/payanas-view-deck"
+  },
+  {
+    "kind": "visit",
+    "name": "Red Datum Camping Site",
+    "town": "torrijos",
+    "lat": 13.35981,
+    "lon": 122.09031,
+    "source": "https://www.marinduqueguide.com/places/red-datum-camping-site"
+  },
+  {
+    "kind": "visit",
+    "name": "Sibuyao Highlands",
+    "town": "torrijos",
+    "lat": 13.34877,
+    "lon": 122.02123,
+    "source": "https://www.marinduqueguide.com/places/sibuyao-highlands"
+  },
+  {
+    "kind": "visit",
+    "name": "Sibuyao Hills Camping Site",
+    "town": "torrijos",
+    "lat": 13.35298,
+    "lon": 122.02836,
+    "source": "https://www.marinduqueguide.com/places/sibuyao-hills-camping-site"
+  },
+  {
+    "kind": "visit",
+    "name": "Tabag’s Place",
+    "town": "torrijos",
+    "lat": 13.2759,
+    "lon": 122.01439,
+    "source": "https://www.marinduqueguide.com/places/tabags-place"
+  },
+  {
+    "kind": "visit",
+    "name": "Kenemeking Spring Resort",
+    "town": "torrijos",
+    "lat": 13.26012,
+    "lon": 122.01902,
+    "source": "https://www.marinduqueguide.com/places/kenemeking-spring-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "Gasan Public Market",
+    "town": "gasan",
+    "lat": 13.32862,
+    "lon": 121.84577,
+    "source": "https://www.marinduqueguide.com/places/gasan-public-market"
+  },
+  {
+    "kind": "shop",
+    "name": "Santa Cruz Public Market",
+    "town": "santa-cruz",
+    "lat": 13.475,
+    "lon": 122.03091,
+    "source": "https://www.marinduqueguide.com/places/santa-cruz-public-market"
+  },
+  {
+    "kind": "shop",
+    "name": "Torrijos Public Market",
+    "town": "torrijos",
+    "lat": 13.32212,
+    "lon": 122.08655,
+    "source": "https://www.marinduqueguide.com/places/torrijos-market"
+  },
+  {
+    "kind": "visit",
+    "name": "Battle of Paye Marker",
+    "town": "boac",
+    "lat": 13.42952,
+    "lon": 121.88406,
+    "source": "https://www.wikidata.org/wiki/Q63107779"
+  },
+  {
+    "kind": "visit",
+    "name": "Casa Narvas",
+    "town": "boac",
+    "lat": 13.44837,
+    "lon": 121.83952,
+    "source": "https://www.wikidata.org/wiki/Q43225767"
+  },
+  {
+    "kind": "visit",
+    "name": "Pulang Lupa Battlefield",
+    "town": "torrijos",
+    "lat": 13.35847,
+    "lon": 122.09186,
+    "source": "https://www.wikidata.org/wiki/Q42931575"
+  },
+  {
+    "kind": "visit",
+    "name": "Kabugsakan Falls",
+    "town": "boac",
+    "barangay": "Tugos",
+    "source": "https://www.localphilippines.com/attractions/kabugsakan-falls"
+  },
+  {
+    "kind": "terminal",
+    "name": "Santa Cruz Van Terminal",
+    "town": "santa-cruz",
+    "lat": 13.47619,
+    "lon": 122.02756,
+    "approximate": true,
+    "source": "https://penfires.com/going-to-marinduque-transportation-route-itinerary-fare/",
+    "note": {
+      "en": "A traveler’s blog says vans to Balanacan leave from the church grounds when full. Ask there before you wait.",
+      "fil": "Ayon sa blog ng isang biyahero, umaalis ang mga van papuntang Balanacan sa bakuran ng simbahan kapag puno na. Magtanong muna roon bago maghintay."
+    }
+  },
+  {
+    "kind": "port",
+    "name": "Gasan Port (to Pinamalayan)",
+    "town": "gasan",
+    "lat": 13.32424,
+    "lon": 121.84526,
+    "source": "https://www.marinduqueguide.com/places/gasan-pinamalayan-ferry"
+  }
+]
