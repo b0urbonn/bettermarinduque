@@ -1,38 +1,37 @@
-# Approved BetterMarinduque logo
+# BetterMarinduque logo
 
-`morion-reference-preview.png` is the current user-approved artwork: the gold
-Philippine sun behind the upper-left of Marinduque, with a white Morion mask
-inspired by the central figure in the user's `images.jpeg` reference. It was
-created with the built-in imagegen tool and approved in conversation.
-`approved-logo.png` preserves the earlier side-view concept.
+One logo, with colours that fit each background. Never put it in a white box.
 
-The production exports preserve the approved artwork on white. Transparent
-imagegen exports introduced edge artifacts and were not used.
+| Background             | File                | Colours                                                     |
+| ---------------------- | ------------------- | ----------------------------------------------------------- |
+| White or light         | `color.svg`         | Blue island, gold sun, white Morion                         |
+| Blue, navy or dark     | `color-on-dark.svg` | White island, gold sun, background shows through the Morion |
+| Light, one colour only | `blue.svg`          | All blue                                                    |
+| Dark, one colour only  | `white.svg`         | All white                                                   |
 
-The website uses the emblem beside its existing accessible brand text, avoiding
-a duplicated or unreadably small raster wordmark. The footer uses a white backing
-to preserve the blue island on its dark background. The existing v1 assets are
-retained as historical assets but are no longer imported by the logo component.
+The `small-*.svg` files are the same four without the face. Use them for tiny
+sizes, such as the favicon, where the face cannot be read.
 
-Regenerate current assets with Pillow installed:
+**Rule:** the island is always blue (`#0a44bd`) or white. Gold is only for the
+sun.
 
-```sh
-python scripts/export-approved-logo.py
-```
+## On the website
 
-Outputs:
+- `src/components/brand/Logo.tsx`: `variant="color"` on light backgrounds,
+  `variant="light"` on dark ones.
+- `src/assets/brand/bettermarinduque-emblem-v3.*`: from `color.svg`.
+- `src/assets/brand/bettermarinduque-emblem-v3-on-dark.*`: from
+  `color-on-dark.svg`.
+- `public/favicon-32.png`, `public/apple-touch-icon.png` and
+  `public/icon-512.png`: the on-dark logo on a blue tile. When these change,
+  raise the `?v=` number in `index.html` and `src/components/SEO.tsx`.
 
-- `src/assets/brand/bettermarinduque-emblem-v2.png`
-- `src/assets/brand/bettermarinduque-emblem-v2.webp`
-- `public/favicon-32.png`
-- `public/apple-touch-icon.png`
-- `public/icon-512.png`
+## Old files, kept as history
 
-Exports fit the full square artwork with a small white margin without cropping
-or redrawing the coastline, Morion, or sun. The approved concept remains a raster
-identity, not a survey-grade geographic map.
+- `morion-reference-preview.png`: the approved drawing before this set (v2).
+- `approved-logo.png`: the earlier side-view idea.
+- `bettermarinduque-emblem-v2.*` and `bettermarinduque-logo.*` in
+  `src/assets/brand/`.
 
-Final approved generation instruction: replace the generic Roman soldier with
-a white Morion mask inspired by the reference's wide eyes, curled moustache,
-rounded beard and ornate helmet; preserve the blue island, offshore islets,
-gold Philippine sun and white background.
+Do not run `scripts/export-approved-logo.py` or `scripts/process-logo.py`. They
+are for the old logos and would overwrite the new icons in `public/`.

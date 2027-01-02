@@ -40,7 +40,7 @@ export default function Footer() {
               aria-label="BetterMarinduque home"
               className="inline-flex items-center gap-3"
             >
-              <Logo variant="light" className="h-12 w-auto" />
+              <Logo variant="light" className="h-14 w-auto" />
               <span className="font-display text-xl leading-none font-extrabold tracking-tight">
                 BetterMarinduque
               </span>

@@ -81,12 +81,12 @@ export default function SEO({
         rel="icon"
         type="image/png"
         sizes="32x32"
-        href="/favicon-32.png?v=2"
+        href="/favicon-32.png?v=3"
       />
       <link
         rel="apple-touch-icon"
         sizes="180x180"
-        href="/apple-touch-icon.png?v=2"
+        href="/apple-touch-icon.png?v=3"
       />
 
       {/* Preconnect to external domains */}
