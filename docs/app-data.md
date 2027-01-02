@@ -51,9 +51,8 @@ More than 20% fewer guides, places or hotlines stops the workflow. If you meant
 it, open [Publish App Data](https://github.com/b0urbonn/bettermarinduque/actions/workflows/publish-app-data.yml),
 press **Run workflow**, tick the box about removing, and run it.
 
-Phones have the same rule and no box to tick: they refuse a file with that many
-guides or places gone, and then also miss every later correction. So avoid it.
-Replace old guides, or plan a big removal together with an app update.
+Phones then keep their old guides or places until the next version of the app. They
+still get every corrected number and fare.
 
 ## When someone reports a mistake
 

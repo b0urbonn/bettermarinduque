@@ -29,13 +29,6 @@ jobs:
       - name: Check sources for changes
         id: watchdog
         run: node scripts/watchdog.mjs
-      - name: Commit updated watchdog state
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/watchdog-state.json
-          git diff --cached --quiet || git commit -m "chore: update watchdog state"
-          git push
       - name: Open or update issue
         if: steps.watchdog.outputs.changed == 'true'
         env:
@@ -56,7 +49,7 @@ jobs:
               --body-file WATCHDOG-REPORT.md
           fi
       - name: Open or update the issue about facts
-        if: steps.watchdog.outputs.facts == 'true'
+        if: ${{ !cancelled() && steps.watchdog.outputs.facts == 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -74,3 +67,11 @@ jobs:
               --label check-facts \
               --body-file FACTS-REPORT.md
           fi
+      # Last, so that a change is found again when its issue could not be opened.
+      - name: Commit updated watchdog state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/watchdog-state.json
+          git diff --cached --quiet || git commit -m "chore: update watchdog state"
+          git push

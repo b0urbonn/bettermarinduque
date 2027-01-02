@@ -47,6 +47,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Also when an old run is started again: never publish old facts.
+          ref: main
           path: site
           persist-credentials: false
       - uses: actions/checkout@v4
