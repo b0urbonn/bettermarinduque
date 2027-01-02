@@ -39,7 +39,7 @@ export const footerNavigation = [
     ],
   },
   {
-    title: 'Official sources & partners',
+    title: 'Sources',
     links: [
       { label: 'Provincial government', href: provincialWebsite },
       {
