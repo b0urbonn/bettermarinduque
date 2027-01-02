@@ -14,7 +14,7 @@ export default function Footer() {
     <footer className="hero-surface relative isolate overflow-hidden">
       <MarinduqueMap className="pointer-events-none absolute -right-24 -bottom-32 -z-10 size-[34rem] text-white/[0.05]" />
       <div className="portal-container py-8 md:py-14">
-        <div className="mb-8 flex flex-wrap items-center md:mb-10 justify-between gap-4 rounded-2xl bg-primary-900 p-5 sm:p-6">
+        <div className="mb-8 flex flex-wrap items-center md:mb-10 justify-between gap-4 border border-white/25 p-5 sm:p-6">
           <div>
             <p className="font-display text-lg font-bold">
               In an emergency, call 911.
@@ -41,8 +41,8 @@ export default function Footer() {
               className="inline-flex items-center gap-3"
             >
               <Logo variant="light" className="h-12 w-auto" />
-              <span className="font-display text-lg leading-none font-extrabold tracking-tight">
-                Better<span className="block text-accent-300">Marinduque</span>
+              <span className="font-display text-xl leading-none font-extrabold tracking-tight">
+                BetterMarinduque
               </span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/75">
@@ -53,7 +53,7 @@ export default function Footer() {
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <a
                 href={contactMailto}
-                className="inline-flex min-h-10 items-center gap-2 rounded-full border border-white/20 px-3.5 text-sm hover:bg-white/10"
+                className="inline-flex min-h-10 items-center gap-2 border border-white/35 px-3.5 text-sm hover:bg-white/10"
               >
                 <Mail size={16} aria-hidden="true" />
                 {contactEmail}
@@ -61,7 +61,7 @@ export default function Footer() {
               <a
                 href={repoUrl}
                 aria-label="BetterMarinduque source code on GitHub"
-                className="inline-flex size-10 items-center justify-center rounded-full border border-white/20 hover:bg-white/10"
+                className="inline-flex size-10 items-center justify-center border border-white/35 hover:bg-white/10"
               >
                 <Github size={18} aria-hidden="true" />
               </a>
@@ -69,9 +69,7 @@ export default function Footer() {
           </div>
           {footerNavigation.map(({ title, links }) => (
             <div key={title}>
-              <h2 className="mb-4 font-display text-lg font-bold text-accent-300">
-                {title}
-              </h2>
+              <h2 className="eyebrow mb-4 text-white">{title}</h2>
               <ul className="space-y-1 text-sm">
                 {links.map(({ label, href }) => (
                   <li key={href}>

@@ -15,6 +15,9 @@ export const mainNavigation = [
 export const contactEmail = 'bettermarinduque@proton.me';
 export const contactMailto = `mailto:${contactEmail}`;
 
+/** Google Form for adding a place to the map. */
+export const placeFormUrl = 'https://forms.gle/dvVRb9EaGGYD1HfD9';
+
 export const repoUrl = 'https://github.com/b0urbonn/bettermarinduque';
 export const contributorsUrl = `${repoUrl}/graphs/contributors`;
 
@@ -26,12 +29,14 @@ export const footerNavigation = [
       { label: 'Getting to Marinduque', href: '/visit' },
       { label: 'History and culture', href: '/history' },
       { label: 'BetterGov.ph tools', href: '/tools' },
+      { label: 'Mobile app', href: '/mobile-app' },
     ],
   },
   {
     title: 'The project',
     links: [
       { label: 'About this project', href: '/about' },
+      { label: 'Submit a place', href: placeFormUrl },
       { label: 'Source code on GitHub', href: repoUrl },
       { label: 'Contributors', href: contributorsUrl },
       { label: 'Emergency hotlines', href: '/#hotlines' },
@@ -39,7 +44,7 @@ export const footerNavigation = [
     ],
   },
   {
-    title: 'Official sources & partners',
+    title: 'Sources',
     links: [
       { label: 'Provincial government', href: provincialWebsite },
       {

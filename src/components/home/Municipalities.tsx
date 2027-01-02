@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { populationSource, provincePSGC } from '../../data/province';
 import MunicipalityPhoto from '../brand/MunicipalityPhoto';
 import IslandMap from './IslandMap';
+import SubmitPlace from './SubmitPlace';
 
 const boundariesSource =
   'https://github.com/faeldon/philippines-json-maps/blob/master/latest/geojson/provdists/lowres/municities-provdist-1704000000.0.001.json';
@@ -42,9 +43,9 @@ export default function Municipalities() {
       id="municipalities"
       lang={i18n.resolvedLanguage}
       aria-labelledby="municipality-heading"
-      className="px-2 py-10 sm:px-4 sm:py-24"
+      className="bg-primary-900 py-10 text-white sm:py-16"
     >
-      <div className="rounded-3xl bg-linear-to-br from-primary-800 to-primary-950 py-10 text-white sm:py-20">
+      <div>
         <div className="portal-container">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-2xl">
@@ -102,9 +103,9 @@ export default function Municipalities() {
                   type="button"
                   aria-pressed={town.slug === slug}
                   onClick={() => selectTown(slug)}
-                  className={`min-h-10 rounded-full border px-4 text-sm font-semibold transition-colors duration-150 ${
+                  className={`min-h-11 border px-4 text-sm font-semibold transition-colors duration-150 ${
                     town.slug === slug
-                      ? 'border-accent-300 bg-accent-300 text-primary-950'
+                      ? 'border-white bg-white text-primary-900'
                       : 'border-white/40 text-white hover:bg-white/10 focus-visible:outline-white'
                   }`}
                 >
@@ -120,7 +121,7 @@ export default function Municipalities() {
             <article
               key={town.slug}
               aria-label="Municipality information"
-              className="card flex flex-col self-center overflow-hidden text-gray-900 motion-safe:animate-in motion-safe:fade-in motion-safe:duration-300"
+              className="flex flex-col self-center overflow-hidden bg-white text-gray-900 motion-safe:animate-in motion-safe:fade-in motion-safe:duration-300"
             >
               <div className="relative aspect-[16/8] bg-primary-900">
                 <div className="absolute inset-0">
@@ -128,14 +129,14 @@ export default function Municipalities() {
                 </div>
                 <div className="absolute inset-0 bg-linear-to-t from-primary-950/85 via-primary-950/10 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-                  <p className="eyebrow text-accent-200">
+                  <p className="eyebrow text-white">
                     {t(
                       town.slug === 'boac'
                         ? 'towns.capital'
                         : 'towns.municipality'
                     )}
                   </p>
-                  <h3 className="mt-1 text-3xl font-extrabold tracking-tight">
+                  <h3 className="mt-1 text-3xl font-bold tracking-tight">
                     {town.name}
                   </h3>
                 </div>
@@ -246,6 +247,7 @@ export default function Municipalities() {
               </div>
             </article>
           </div>
+          <SubmitPlace className="mt-6" />
           <p lang="en" className="mt-6 text-xs text-white/75 [&_a]:text-white">
             Simplified municipal boundaries for general reference. Data from
             NAMRIA and PSA via OCHA COD-AB, prepared by{' '}

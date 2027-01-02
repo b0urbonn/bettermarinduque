@@ -45,7 +45,8 @@
     "eyebrow": "Mga gabay sa serbisyo",
     "openCategory": "Buksan ang mga gabay",
     "cantFind": "Hindi alam kung saan magsisimula?",
-    "cantFindBody": "Hanapin ang lahat ng gabay ayon sa salita, paksa, o antas ng pamahalaan."
+    "cantFindBody": "Hanapin ang lahat ng gabay ayon sa salita, paksa, o antas ng pamahalaan.",
+    "explore": "Tingnan"
   },
   "levels": {
     "barangay": "Barangay",
@@ -77,7 +78,11 @@
     "emergencyHint": "Tumawag sa 911",
     "call911": "Tumawag sa 911",
     "hotlines": "Hotline",
-    "quickNavigation": "Mabilis na nabigasyon"
+    "quickNavigation": "Mabilis na nabigasyon",
+    "notice": "Ang BetterMarinduque ay malayang portal ng komunidad na gawa ng mga boluntaryo.",
+    "noticeShort": "Malayang portal ng komunidad",
+    "aboutUs": "Tungkol sa proyekto",
+    "tagline": "Ang portal ng komunidad ng Marinduque, gawa ng mga boluntaryo"
   },
   "quickTasks": {
     "heading": "Mga madalas hanapin",
@@ -411,5 +416,108 @@
     "services": "Serbisyo",
     "towns": "Bayan",
     "hotlines": "Hotline"
+  },
+  "submitPlace": {
+    "heading": "May alam ka bang lugar na dapat idagdag sa mapa?",
+    "description": "Ibahagi ang lokasyon ng terminal, beach, palengke, o iba pang lugar sa Marinduque. Magbubukas ito ng Google Form; hindi kailangan ng account.",
+    "button": "Magdagdag ng lugar"
+  },
+  "appPromo": {
+    "heading": "Dalhin ang BetterMarinduque sa phone mo",
+    "description": "Libreng Android app. Ingles at Filipino ang mga menu, Ingles ang mga gabay. Gumagana ang mga gabay, hotline, at mapa kahit walang internet, at hindi kailangan ng account.",
+    "points": {
+      "hotlines": "Mga emergency hotline na nasa loob ng app",
+      "guides": "42 gabay sa serbisyo, may sunod-sunod na hakbang",
+      "maps": "Mapa ng 6 na bayan at talaan ng mga proyekto ng gobyerno"
+    },
+    "get": "Kunin ang Android beta",
+    "about": "Tungkol sa app",
+    "note": "Sa ngayon, beta pa lang ito para sa 64-bit na Android at wala pa sa Google Play. Hindi ito opisyal na app ng gobyerno.",
+    "alt": {
+      "home": "Home screen ng app na may search, button na Call 911, at mga shortcut",
+      "map": "Mapa ng Boac sa app na may mga lugar na mapapasyalan"
+    }
+  },
+  "mobileApp": {
+    "eyebrow": "Android beta",
+    "title": "BetterMarinduque mobile app",
+    "breadcrumb": "Mobile app",
+    "description": "Libreng app para sa mga taga-Marinduque at mga bumibisita. Gumagana ang mga gabay, hotline, at mapa kahit walang internet, at hindi kailangan ng account. Ingles at Filipino ang mga menu; Ingles ang mga gabay at detalye ng bayan.",
+    "getBeta": "Kunin ang Android beta",
+    "screens": {
+      "heading": "Silipin ang app",
+      "home": "Home screen ng app para sa Boac, may search box, button na Call 911, at mga shortcut para sa badyet sa barko, mga pasyalan, mga proyekto ng gobyerno, at pag-text ng lokasyon mo.",
+      "map": "Mapa ng mga kalsada sa app, may mga pin ng pasyalan at card ng Boac Cathedral.",
+      "projects": "Mapa ng Marinduque sa app na may mga markang may bilang ng proyekto, at mga filter gaya ng flood control at kalsada.",
+      "hotlines": "Screen ng hotline na may button na Call 911, kasunod ang numero ng pulis, bumbero, at munisipyo ng Boac, at mga numero para sa buong lalawigan."
+    },
+    "features": {
+      "heading": "Ano ang magagawa mo rito",
+      "hotlines": {
+        "title": "Mga hotline",
+        "text": "911, pulis, bumbero, rescue, at ospital. Nauuna ang sa bayan mo."
+      },
+      "guides": {
+        "title": "Gabay sa serbisyo",
+        "text": "42 sunod-sunod na gabay, may mga checklist."
+      },
+      "maps": {
+        "title": "Mga mapa",
+        "text": "6 na bayan, 218 barangay, at mahigit 500 lugar, sa 3D na isla at sa mapa ng mga kalsada."
+      },
+      "projects": {
+        "title": "Mga proyektong pampubliko",
+        "text": "Mahigit 2,900 tala ng proyekto mula sa DPWH at lokal na pamahalaan, ayon sa lugar, uri, at lagay. Mga bid notice at award hanggang Setyembre 2025 ang mga lokal na tala. Hindi patunay ng katiwalian ang pagkakalista."
+      },
+      "camera": {
+        "title": "Tingin sa camera",
+        "text": "Itapat ang camera para makita kung saang direksiyon ang mga proyekto at lugar."
+      },
+      "money": {
+        "title": "Pera ng bayan",
+        "text": "Kita, gastos, at resulta ng audit ng mga bayan, pati ang settlement sa Marcopper."
+      },
+      "travel": {
+        "title": "Barko at panahon",
+        "text": "Calculator ng pamasahe sa barko, mga numero ng pantalan, at lagay ng dagat at panahon."
+      },
+      "urgent": {
+        "title": "Agarang tulong",
+        "text": "Gabay sa biglaang pangyayari, at paraan para i-text ang lokasyon mo sa taong pipiliin mo."
+      }
+    },
+    "offline": {
+      "heading": "May internet man o wala",
+      "saved": {
+        "title": "Naka-save sa phone",
+        "text": "Mga gabay, hotline, mapa, at tala ng proyekto."
+      },
+      "signal": {
+        "title": "Kailangan ng signal",
+        "text": "Tawag at text."
+      },
+      "internet": {
+        "title": "Kailangan ng internet",
+        "text": "Lagay ng panahon at dagat, mga update, at mga link."
+      }
+    },
+    "install": {
+      "heading": "Kunin ang Android beta",
+      "intro": "Para sa 64-bit na phone na Android 7.0 pataas. Wala pa ito sa Google Play. Susunod pa ang para sa iOS.",
+      "download": "I-download ang .apk file (mga 56 MB) sa releases page namin sa GitHub lang.",
+      "open": "Buksan ang file. Kapag nagtanong ang Android, payagan ang pag-install.",
+      "later": "Test key ang pirma ng beta. Bago i-install ang app mula sa Google Play balang araw, i-uninstall muna ang beta.",
+      "button": "Buksan ang download page"
+    },
+    "notice": {
+      "heading": "Bago ka umasa rito",
+      "text": "Hindi ito opisyal na app ng gobyerno. Gawa ito ng mga boluntaryo mula sa mga pampublikong source, na maaaring luma na.",
+      "emergency": "Kung may emergency, tumawag sa 911."
+    },
+    "links": {
+      "privacy": "Patakaran sa privacy",
+      "source": "Source code",
+      "idea": "Magmungkahi ng ideya"
+    }
   }
 }

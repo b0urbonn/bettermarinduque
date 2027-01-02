@@ -1,70 +1,53 @@
-import { FileText, Landmark, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, FileText, Landmark, MapPin, Phone } from 'lucide-react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 
 const tasks = [
-  {
-    key: 'emergency',
-    to: '/#hotlines',
-    Icon: Phone,
-    tile: 'bg-secondary-500 text-white',
-  },
-  {
-    key: 'town',
-    to: '/municipalities',
-    Icon: MapPin,
-    tile: 'bg-land text-primary-950',
-  },
-  {
-    key: 'offices',
-    to: '/government',
-    Icon: Landmark,
-    tile: 'bg-primary-600 text-white',
-  },
-  {
-    key: 'funds',
-    to: '/transparency',
-    Icon: FileText,
-    tile: 'bg-accent-300 text-primary-950',
-  },
+  { key: 'emergency', to: '/#hotlines', Icon: Phone },
+  { key: 'town', to: '/municipalities', Icon: MapPin },
+  { key: 'offices', to: '/government', Icon: Landmark },
+  { key: 'funds', to: '/transparency', Icon: FileText },
 ];
 
+const tile =
+  'bg-white/12 text-white transition-colors duration-150 hover:bg-white/20 focus-visible:outline-white';
+
+/** Panel of quick links beside the home page search. */
 export default function QuickTasks() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
 
   return (
-    <section
+    <nav
       aria-labelledby="quick-tasks-heading"
-      lang={i18n.resolvedLanguage}
-      className="portal-container relative z-10 -mt-16"
+      className="bg-white/12 p-4 sm:p-6"
     >
-      <h2 id="quick-tasks-heading" className="sr-only">
+      <h2 id="quick-tasks-heading" className="text-xl font-bold sm:text-2xl">
         {t('quickTasks.heading')}
       </h2>
-      <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        {tasks.map(({ key, to, Icon, tile }) => (
+      <ul className="mt-4 grid grid-cols-2 gap-3 sm:gap-4">
+        {tasks.map(({ key, to, Icon }) => (
           <li key={key}>
             <Link
               to={to}
-              className="card card-hover group flex h-full flex-col gap-4 p-4 sm:p-6"
+              className={`${tile} flex h-full min-h-30 flex-col items-center justify-center gap-3 p-3 text-center font-medium`}
             >
               <span
-                className={`inline-flex size-12 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6 ${tile}`}
+                className={`inline-flex size-12 items-center justify-center rounded-full text-white ${key === 'emergency' ? 'bg-secondary-500' : 'bg-primary-500'}`}
               >
-                <Icon size={24} aria-hidden="true" />
+                <Icon size={22} aria-hidden="true" />
               </span>
-              <span>
-                <span className="block text-lg leading-tight font-bold text-primary-950 sm:text-xl">
-                  {t(`quickTasks.${key}.title`)}
-                </span>
-                <span className="mt-1 block text-sm text-gray-600 max-sm:hidden">
-                  {t(`quickTasks.${key}.description`)}
-                </span>
-              </span>
+              {t(`quickTasks.${key}.title`)}
             </Link>
           </li>
         ))}
       </ul>
-    </section>
+      <Link
+        to="/services"
+        className={`${tile} mt-3 flex min-h-13 items-center justify-center gap-2 px-4 text-center font-medium sm:mt-4`}
+      >
+        {t('services.viewAll')}
+        <ArrowRight size={18} aria-hidden="true" />
+      </Link>
+    </nav>
   );
 }

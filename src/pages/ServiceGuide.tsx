@@ -207,18 +207,18 @@ function ServiceGuidePage({
       </Link>
       {result ? (
         <>
-          <header className="mt-2 mb-8 rounded-3xl bg-primary-800 p-6 text-white motion-safe:animate-fade-in md:mb-12 md:p-10">
+          <header className="mt-2 mb-8 bg-primary-700 p-6 text-white motion-safe:animate-fade-in md:mb-12 md:p-10">
             <Link
               to={{
                 pathname: '/services',
                 search: new URLSearchParams({ category }).toString(),
               }}
-              className="inline-flex min-h-11 items-center gap-3 rounded-md font-semibold text-accent-300 hover:underline focus-visible:outline-white"
+              className="inline-flex min-h-11 items-center gap-3 rounded-md font-semibold text-white hover:underline focus-visible:outline-white"
             >
               <CategoryIcon size={22} className="shrink-0" aria-hidden="true" />
               {categoryName}
             </Link>
-            <h1 className="mt-2 max-w-4xl text-4xl leading-[1.08] font-extrabold tracking-tight text-balance md:text-5xl">
+            <h1 className="mt-2 max-w-4xl text-3xl leading-[1.1] font-bold tracking-tight text-balance md:text-4xl">
               {title}
             </h1>
           </header>

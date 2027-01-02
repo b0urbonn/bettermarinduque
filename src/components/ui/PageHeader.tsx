@@ -21,8 +21,8 @@ export default function PageHeader({
   photo = aerial,
 }: PageHeaderProps) {
   return (
-    <header className="px-2 sm:px-4">
-      <div className="relative isolate overflow-hidden rounded-3xl bg-primary-800 text-white">
+    <header>
+      <div className="relative isolate overflow-hidden bg-primary-700 text-white">
         {/* Lazy, so phones that hide the photo never download it. */}
         <img
           src={photo}
@@ -30,7 +30,7 @@ export default function PageHeader({
           loading="lazy"
           className="header-photo absolute inset-y-0 right-0 -z-10 hidden h-full w-[56%] mask-[linear-gradient(to_right,transparent,black_55%)] object-cover md:block"
         />
-        <div className="portal-container py-9 md:py-16">
+        <div className="portal-container py-9 md:py-14">
           <div className="hero-rise md:max-w-[56%]">
             {breadcrumbItems && (
               <Breadcrumbs
@@ -40,13 +40,13 @@ export default function PageHeader({
               />
             )}
             {eyebrow && (
-              <div className="eyebrow mb-2 text-accent-300">{eyebrow}</div>
+              <div className="eyebrow mb-2 text-white/85">{eyebrow}</div>
             )}
-            <h1 className="text-[clamp(2.25rem,4.6vw,3.75rem)] leading-[1.04] font-extrabold tracking-[-0.03em]">
+            <h1 className="text-[clamp(2rem,4vw,3rem)] leading-[1.08] font-bold tracking-tight">
               {title}
             </h1>
             {description && (
-              <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/90">
+              <p className="mt-4 max-w-xl leading-relaxed text-white/90">
                 {description}
               </p>
             )}

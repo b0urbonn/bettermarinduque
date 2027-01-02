@@ -1,11 +1,11 @@
 import Hero from '../components/sections/Hero';
-import QuickTasks from '../components/home/QuickTasks';
 import ServiceCategories from '../components/home/ServiceCategories';
 import ExploreIsland from '../components/home/ExploreIsland';
 import Municipalities from '../components/home/Municipalities';
 import Hotlines from '../components/home/Hotlines';
 import TodayOnIsland from '../components/home/TodayOnIsland';
 import ToolsPreview from '../components/home/ToolsPreview';
+import MobileAppPromo from '../components/home/MobileAppPromo';
 import SEO from '../components/SEO';
 
 export default function Home() {
@@ -17,11 +17,11 @@ export default function Home() {
         keywords="Marinduque, province, government services, MIMAROPA, Boac, Moryonan, Moriones Lenten Rites, Balanacan Port"
       />
       <Hero />
-      <QuickTasks />
-      <TodayOnIsland />
       <ServiceCategories />
-      <Hotlines />
       <Municipalities />
+      <TodayOnIsland />
+      <Hotlines />
+      <MobileAppPromo />
       <ExploreIsland />
       <ToolsPreview />
     </>

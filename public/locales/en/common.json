@@ -52,7 +52,8 @@
     "eyebrow": "Service guides",
     "openCategory": "Open guides",
     "cantFind": "Not sure where to start?",
-    "cantFindBody": "Search every guide by keyword, topic, or level of government."
+    "cantFindBody": "Search every guide by keyword, topic, or level of government.",
+    "explore": "Explore"
   },
   "levels": {
     "barangay": "Barangay",
@@ -101,7 +102,11 @@
     "mainNavigation": "Main navigation",
     "emergencyHint": "Dial 911",
     "call911": "Call 911",
-    "quickNavigation": "Quick navigation"
+    "quickNavigation": "Quick navigation",
+    "notice": "BetterMarinduque is an independent community portal built by volunteers.",
+    "noticeShort": "Independent community portal",
+    "aboutUs": "About the project",
+    "tagline": "The volunteer-run community portal of Marinduque"
   },
   "joinUs": {
     "stripTitle": "🚀 Join the #CivicTech Revolution",
@@ -448,5 +453,108 @@
     "services": "Services",
     "towns": "Towns",
     "hotlines": "Hotlines"
+  },
+  "submitPlace": {
+    "heading": "Know a place we should add to the map?",
+    "description": "Share the location of a terminal, beach, market, or other place in Marinduque. Opens a Google Form; no account needed.",
+    "button": "Submit a place"
+  },
+  "appPromo": {
+    "heading": "Take BetterMarinduque with you",
+    "description": "A free Android app with menus in English and Filipino; guides are in English. Guides, hotlines and maps work offline, and you do not need an account.",
+    "points": {
+      "hotlines": "Emergency hotlines saved in the app",
+      "guides": "42 step-by-step service guides",
+      "maps": "Maps of the 6 towns and government project records"
+    },
+    "get": "Get the Android beta",
+    "about": "About the app",
+    "note": "Beta for 64-bit Android only for now, and not yet on Google Play. This is not an official government app.",
+    "alt": {
+      "home": "App home screen with search, a Call 911 button, and shortcuts",
+      "map": "App map of Boac showing places to visit"
+    }
+  },
+  "mobileApp": {
+    "eyebrow": "Android beta",
+    "title": "BetterMarinduque mobile app",
+    "breadcrumb": "Mobile app",
+    "description": "A free app for residents and visitors of Marinduque. Guides, hotlines, and maps work with no internet, and you need no account. Menus are in English and Filipino; guides and town details are in English.",
+    "getBeta": "Get the Android beta",
+    "screens": {
+      "heading": "Take a look",
+      "home": "App home screen for Boac, with a search box, a Call 911 button, and shortcuts for ferry budget, places to visit, government projects, and texting your location.",
+      "map": "Street map in the app with pins for places to visit and a card for Boac Cathedral.",
+      "projects": "Map of Marinduque in the app with numbered markers that count public projects, and filters such as flood control and roads.",
+      "hotlines": "Hotlines screen with a Call 911 button, then the police, fire station, and municipal hall numbers of Boac, and province-wide numbers."
+    },
+    "features": {
+      "heading": "What you can do with it",
+      "hotlines": {
+        "title": "Hotlines",
+        "text": "911, police, fire, rescue, and hospitals, with your town first."
+      },
+      "guides": {
+        "title": "Service guides",
+        "text": "42 step-by-step guides, with checklists."
+      },
+      "maps": {
+        "title": "Maps",
+        "text": "6 towns, 218 barangays, and 500+ places, on a 3D island and a street map."
+      },
+      "projects": {
+        "title": "Public projects",
+        "text": "2,900+ project records by place, kind, and status, from DPWH and local governments. Local records are bid notices and awards up to September 2025. Being listed is not proof of wrongdoing."
+      },
+      "camera": {
+        "title": "Camera view",
+        "text": "Look through your camera to see which way projects and places are."
+      },
+      "money": {
+        "title": "Town money",
+        "text": "Town income, spending, and audit results, plus the Marcopper settlement."
+      },
+      "travel": {
+        "title": "Ferry and weather",
+        "text": "A ferry fare calculator, port numbers, and the sea and weather forecast."
+      },
+      "urgent": {
+        "title": "Urgent help",
+        "text": "Guidance for urgent situations, and a way to text your location to someone you choose."
+      }
+    },
+    "offline": {
+      "heading": "With or without internet",
+      "saved": {
+        "title": "Saved on your phone",
+        "text": "Guides, hotlines, maps, and project records."
+      },
+      "signal": {
+        "title": "Needs cell signal",
+        "text": "Calls and texts."
+      },
+      "internet": {
+        "title": "Needs internet",
+        "text": "The weather and sea forecast, updates, and links."
+      }
+    },
+    "install": {
+      "heading": "Get the Android beta",
+      "intro": "For 64-bit phones with Android 7.0 or newer. It is not on Google Play yet. An iOS version comes later.",
+      "download": "Download the .apk file (about 56 MB) only from our releases page on GitHub.",
+      "open": "Open the file. If Android asks, allow the installation.",
+      "later": "The beta is signed with a test key. Before you install the app from Google Play later, uninstall the beta.",
+      "button": "Open the download page"
+    },
+    "notice": {
+      "heading": "Before you rely on it",
+      "text": "This is not an official government app. Volunteers make it from public sources, which can be out of date.",
+      "emergency": "In an emergency, call 911."
+    },
+    "links": {
+      "privacy": "Privacy policy",
+      "source": "Source code",
+      "idea": "Suggest an idea"
+    }
   }
 }

@@ -5,11 +5,18 @@ import {
   CloudLightning,
   CloudRain,
   Moon,
+  Pause,
+  Play,
   Sun,
   Wind,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useIslandWeather, type Sky } from '../../lib/islandWeather';
+import {
+  setMotionPaused,
+  useMotionAllowed,
+  useMotionPaused,
+} from '../../lib/useMotion';
 import FerryFares from './FerryFares';
 import SeaNow from './SeaNow';
 
@@ -24,6 +31,8 @@ const skyIcons: Record<Sky, typeof Sun> = {
 export default function TodayOnIsland() {
   const { t, i18n } = useTranslation();
   const weather = useIslandWeather();
+  const motionAllowed = useMotionAllowed();
+  const paused = useMotionPaused();
   const locale = i18n.resolvedLanguage === 'fil' ? 'fil-PH' : 'en-PH';
   const SkyIcon =
     weather?.sky === 'clear' && !weather.isDay
@@ -35,15 +44,32 @@ export default function TodayOnIsland() {
     <section
       aria-labelledby="today-heading"
       lang={i18n.resolvedLanguage}
-      className="portal-container py-10 sm:py-24"
+      className="portal-container py-10 sm:py-16"
     >
-      <h2 id="today-heading" className="section-title">
-        {t('today.heading')}
-      </h2>
-      <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-3 sm:mt-8 sm:gap-5 lg:grid-cols-[1.15fr_1fr_1fr]">
+      <div className="flex min-h-11 items-center justify-between gap-4">
+        <h2 id="today-heading" className="section-title">
+          {t('today.heading')}
+        </h2>
+        {motionAllowed && (
+          <button
+            type="button"
+            onClick={() => setMotionPaused(!paused)}
+            aria-label={t(paused ? 'hero.playMotion' : 'hero.pauseMotion')}
+            title={t(paused ? 'hero.playMotion' : 'hero.pauseMotion')}
+            className="inline-flex size-11 shrink-0 items-center justify-center border border-gray-300 text-gray-700 hover:border-primary-600 hover:text-primary-600"
+          >
+            {paused ? (
+              <Play size={17} aria-hidden="true" />
+            ) : (
+              <Pause size={17} aria-hidden="true" />
+            )}
+          </button>
+        )}
+      </div>
+      <div className="mt-5 grid grid-cols-[minmax(0,1fr)] border border-gray-200 sm:mt-6 lg:grid-cols-[1.15fr_1fr_1fr]">
         <div
           aria-busy={pending}
-          className="reveal relative flex flex-col overflow-hidden rounded-3xl bg-linear-to-br from-primary-600 to-primary-800 p-5 sm:min-h-96 text-white sm:p-8"
+          className="relative flex flex-col overflow-hidden bg-primary-600 p-5 sm:min-h-96 text-white sm:p-8"
         >
           <SkyIcon
             aria-hidden="true"
@@ -55,7 +81,7 @@ export default function TodayOnIsland() {
           <h3 className="text-xl font-bold">{t('today.weatherTitle')}</h3>
           {weather ? (
             <>
-              <p className="mt-2 text-7xl sm:mt-4 sm:text-8xl leading-none font-extrabold tracking-tighter tabular-nums">
+              <p className="mt-2 text-7xl sm:mt-4 sm:text-8xl leading-none font-bold tracking-tighter tabular-nums">
                 {weather.temperature}°
               </p>
               <p className="mt-2 text-xl font-semibold">
@@ -69,7 +95,7 @@ export default function TodayOnIsland() {
                 {weather.days.map(({ date, sky, high, rain }) => {
                   const Icon = skyIcons[sky];
                   return (
-                    <li key={date} className="rounded-2xl bg-white/12 p-3">
+                    <li key={date} className="bg-white/12 p-3">
                       <p className="text-sm font-semibold capitalize">
                         {new Intl.DateTimeFormat(locale, {
                           weekday: 'short',
@@ -94,11 +120,11 @@ export default function TodayOnIsland() {
           )}
         </div>
 
-        <div className="reveal">
+        <div>
           <SeaNow />
         </div>
 
-        <div className="reveal card p-5 sm:p-8">
+        <div className="bg-white p-5 sm:p-8">
           <FerryFares />
         </div>
       </div>

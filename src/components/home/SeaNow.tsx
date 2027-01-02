@@ -48,7 +48,7 @@ export default function SeaNow() {
       className="relative h-full min-h-80 overflow-hidden rounded-3xl bg-primary-100 p-5 sm:min-h-96 text-primary-950 sm:p-8"
     >
       <h3 className="text-xl font-bold">{t('today.seaTitle')}</h3>
-      <p className="mt-2 text-5xl sm:mt-4 sm:text-6xl leading-none font-extrabold tracking-tight tabular-nums">
+      <p className="mt-2 text-5xl sm:mt-4 sm:text-6xl leading-none font-bold tracking-tight tabular-nums">
         {weather?.waves == null ? '–' : metres(weather.waves)}
       </p>
       <p className="mt-2 font-semibold">{t('today.waves')}</p>

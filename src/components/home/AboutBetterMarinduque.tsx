@@ -3,6 +3,7 @@ import { Link } from 'react-router';
 import {
   contactEmail,
   contactMailto,
+  placeFormUrl,
   contributorsUrl,
   repoUrl,
 } from '../../data/navigation';
@@ -167,6 +168,13 @@ export default function AboutBetterMarinduque() {
               or contribute directly on GitHub.
             </p>
             <div className="mt-5 flex flex-wrap gap-x-7 gap-y-1">
+              <a
+                href={placeFormUrl}
+                className="portal-link inline-flex min-h-11 items-center gap-1"
+              >
+                Submit a place for the map{' '}
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </a>
               <a
                 href={contactMailto}
                 className="portal-link inline-flex min-h-11 items-center gap-1"

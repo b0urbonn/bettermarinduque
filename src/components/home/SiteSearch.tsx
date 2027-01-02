@@ -89,7 +89,7 @@ export default function SiteSearch() {
       <label htmlFor="site-search" className="sr-only">
         {t('search.label')}
       </label>
-      <div className="flex items-center gap-2 rounded-2xl bg-white p-2 pl-5 shadow-xl shadow-primary-950/25 focus-within:ring-4 focus-within:ring-accent-300">
+      <div className="flex items-center gap-2 border border-white bg-white pl-3 sm:pl-4 focus-within:outline-2 focus-within:outline-offset-3 focus-within:outline-white">
         <Search
           size={22}
           aria-hidden="true"
@@ -107,12 +107,12 @@ export default function SiteSearch() {
             setOpen(true);
           }}
           placeholder={t('search.placeholder')}
-          className="min-h-12 min-w-0 flex-1 bg-transparent text-lg text-gray-900 placeholder:text-gray-600 focus:outline-none"
+          className="min-h-12 min-w-0 flex-1 bg-transparent text-sm sm:text-lg text-gray-900 placeholder:text-gray-600 focus:outline-none"
         />
         <button
           type="submit"
           aria-label={t('hero.searchButton')}
-          className="btn btn-primary min-h-12 px-4 sm:px-7"
+          className="btn min-h-13 self-stretch bg-primary-900 px-4 text-white hover:bg-primary-950 focus-visible:-outline-offset-4 focus-visible:outline-white sm:px-7"
         >
           <ArrowRight size={20} aria-hidden="true" className="sm:hidden" />
           <span className="max-sm:hidden">{t('hero.searchButton')}</span>
@@ -124,7 +124,7 @@ export default function SiteSearch() {
           : ''}
       </p>
       {showing && (
-        <div className="absolute inset-x-0 top-full z-30 mt-2 overflow-hidden rounded-2xl bg-white p-2 text-gray-900 shadow-2xl shadow-primary-950/30 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-top-1 motion-safe:duration-150">
+        <div className="absolute inset-x-0 top-full z-30 mt-2 overflow-hidden border border-gray-300 bg-white p-2 text-gray-900 shadow-lg motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-top-1 motion-safe:duration-150">
           {found.items.length === 0 && (
             <p className="px-3 py-3">{t('search.empty', { query: term })}</p>
           )}

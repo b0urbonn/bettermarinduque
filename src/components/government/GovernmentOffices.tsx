@@ -209,7 +209,7 @@ export default function GovernmentOffices() {
 
         <section
           aria-labelledby="government-service-help"
-          className="rounded-3xl bg-primary-800 p-6 text-white sm:p-10"
+          className="bg-primary-900 p-6 text-white sm:p-10"
         >
           <h2
             id="government-service-help"

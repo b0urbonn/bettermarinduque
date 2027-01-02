@@ -6,6 +6,7 @@ import { provinceFacts } from '../data/province';
 import PageHeader from '../components/ui/PageHeader';
 import SEO from '../components/SEO';
 import TownMap from '../components/brand/TownMap';
+import SubmitPlace from '../components/home/SubmitPlace';
 import MunicipalityPhoto, {
   MunicipalityPhotoCredit,
 } from '../components/brand/MunicipalityPhoto';
@@ -140,6 +141,9 @@ export default function MunicipalitiesPage() {
           </li>
         ))}
       </ul>
+      <div className="portal-container pb-8">
+        <SubmitPlace />
+      </div>
       <p
         lang="en"
         className="portal-container pb-12 text-xs leading-relaxed text-gray-600"

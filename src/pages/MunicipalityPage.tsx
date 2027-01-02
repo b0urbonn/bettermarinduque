@@ -173,8 +173,8 @@ function TownContent({ town }: { town: (typeof municipalities)[number] }) {
           ]}
         />
       </header>
-      <div className="mt-4 px-2 sm:px-4">
-        <div className="relative isolate h-[clamp(24rem,64vh,38rem)] overflow-hidden rounded-3xl bg-primary-900 text-white">
+      <div className="mt-4">
+        <div className="relative isolate h-[clamp(24rem,64vh,38rem)] overflow-hidden bg-primary-900 text-white">
           <MunicipalityPhoto
             key={town.slug}
             slug={town.slug}
@@ -184,11 +184,11 @@ function TownContent({ town }: { town: (typeof municipalities)[number] }) {
           <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-primary-950/90 via-primary-950/50 to-transparent" />
           <div className="pointer-events-none absolute inset-x-0 bottom-0">
             <div className="portal-container hero-rise pb-16 md:pb-20">
-              <p className="text-lg font-semibold text-accent-300">
+              <p className="eyebrow text-white">
                 {town.slug === 'boac' ? 'Provincial capital' : 'Municipality'} ·
                 Marinduque
               </p>
-              <h1 className="text-[clamp(3.25rem,10vw,7rem)] leading-[0.95] font-extrabold tracking-[-0.035em]">
+              <h1 className="mt-2 text-[clamp(2.75rem,7vw,4.5rem)] leading-none font-bold tracking-tight">
                 {town.name}
               </h1>
               {town.slug !== 'boac' && (
@@ -246,7 +246,7 @@ function TownContent({ town }: { town: (typeof municipalities)[number] }) {
       </div>
 
       <div>
-        <div className="sticky top-16 z-20 mt-8 bg-white/95 py-2 shadow-xs">
+        <div className="sticky top-16 z-20 mt-8 border-b border-gray-200 bg-white py-2 lg:top-12">
           <nav
             ref={nav}
             lang="en"
@@ -299,7 +299,7 @@ function TownContent({ town }: { town: (typeof municipalities)[number] }) {
                     ))}
                   </ul>
                 </div>
-                <figure className="rounded-3xl bg-linear-to-br from-primary-800 to-primary-950 p-5 text-white sm:p-8">
+                <figure className="bg-primary-900 p-5 text-white sm:p-8">
                   <IslandMap
                     selected={town.slug}
                     onSelect={slug => void navigate(`/municipalities/${slug}`)}

@@ -22,6 +22,7 @@ const Transparency = lazy(() => import('./pages/Transparency'));
 const Visit = lazy(() => import('./pages/Visit'));
 const History = lazy(() => import('./pages/History'));
 const Tools = lazy(() => import('./pages/Tools'));
+const MobileApp = lazy(() => import('./pages/MobileApp'));
 const Stories = lazy(() => import('./pages/Stories'));
 const MunicipalitiesPage = lazy(() => import('./pages/MunicipalitiesPage'));
 const MunicipalityPage = lazy(() => import('./pages/MunicipalityPage'));
@@ -77,6 +78,7 @@ function App() {
                     <Route path="/stories" element={<Stories />} />
                     <Route path="/visit" element={<Visit />} />
                     <Route path="/tools" element={<Tools />} />
+                    <Route path="/mobile-app" element={<MobileApp />} />
                     <Route path="/history" element={<History />} />
                     <Route
                       path="/transparency/:slug"

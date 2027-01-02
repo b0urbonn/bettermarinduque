@@ -196,9 +196,9 @@ function TransparencyHub() {
       </Section>
       <section
         aria-labelledby="official-sources-heading"
-        className="px-2 sm:px-4"
+        className="bg-primary-900 py-12 text-white sm:py-16"
       >
-        <div className="rounded-3xl bg-primary-800 py-12 text-white sm:py-16">
+        <div>
           <div className="portal-container">
             <h2
               id="official-sources-heading"
@@ -213,7 +213,7 @@ function TransparencyHub() {
                     href={s.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group block h-full rounded-2xl bg-white/10 p-5 transition-colors duration-200 hover:bg-white/20 focus-visible:outline-white"
+                    className="group block h-full border border-white/25 p-5 transition-colors duration-200 hover:bg-white/10 focus-visible:outline-white"
                   >
                     <span className="flex items-start justify-between gap-4 text-lg leading-snug font-bold group-hover:underline">
                       {s.name}

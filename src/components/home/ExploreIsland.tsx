@@ -28,17 +28,17 @@ export default function ExploreIsland() {
     <section
       aria-labelledby="explore-heading"
       lang={i18n.resolvedLanguage}
-      className="portal-container pb-10 sm:pb-24"
+      className="portal-container py-10 sm:py-16"
     >
       <h2 id="explore-heading" className="section-title">
         {t('explore.heading')}
       </h2>
-      <ul className="mt-5 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-5 md:grid-cols-[1.5fr_1fr]">
+      <ul className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-5 md:grid-cols-[1.5fr_1fr]">
         {pages.map(({ key, to, src, srcSet, alt }) => (
           <li key={key}>
             <Link
               to={to}
-              className="group relative isolate flex h-60 flex-col justify-end overflow-hidden rounded-3xl p-4 text-white sm:h-[30rem] sm:p-9"
+              className="group relative isolate flex h-60 flex-col justify-end overflow-hidden p-4 text-white sm:h-[24rem] sm:p-8"
             >
               <img
                 src={src}
@@ -49,7 +49,7 @@ export default function ExploreIsland() {
                 className="photo-drift absolute inset-0 -z-20 size-full object-cover"
               />
               <span className="absolute inset-0 -z-10 bg-linear-to-t from-primary-950/90 via-primary-950/35 to-transparent" />
-              <span className="flex items-end justify-between gap-2 text-xl leading-tight sm:justify-start sm:gap-3 font-extrabold tracking-tight sm:text-4xl">
+              <span className="flex items-end justify-between gap-2 text-xl leading-tight sm:justify-start sm:gap-3 font-bold tracking-tight sm:text-3xl">
                 {t(`explore.${key}.title`)}
                 <ArrowRight
                   size={24}

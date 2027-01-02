@@ -92,25 +92,23 @@ export default function Hotlines() {
       id="hotlines"
       aria-labelledby="hotlines-heading"
       lang={i18n.resolvedLanguage}
-      className="px-2 sm:px-4"
+      className="border-y border-gray-200 bg-gray-50 py-10 text-gray-900 sm:py-16"
     >
-      <div className="rounded-3xl bg-secondary-600 py-10 text-white sm:py-20">
+      <div>
         <div className="portal-container">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-2xl">
-              <h2 id="hotlines-heading" className="section-title text-white">
+              <h2 id="hotlines-heading" className="section-title">
                 {t('hotlines.heading')}
               </h2>
-              <p className="mt-3 text-lg text-white/90">
-                {t('hotlines.description')}
-              </p>
+              <p className="mt-3 text-gray-700">{t('hotlines.description')}</p>
             </div>
             <a
               href="tel:911"
-              className="group inline-flex min-h-16 items-center gap-4 rounded-2xl bg-white px-7 sm:min-h-20 text-secondary-600 transition-transform duration-200 hover:scale-103 focus-visible:outline-white max-sm:w-full max-sm:justify-center"
+              className="inline-flex min-h-16 items-center gap-4 bg-secondary-500 px-7 text-white transition-colors duration-150 hover:bg-secondary-700 max-sm:w-full max-sm:justify-center"
             >
-              <Phone size={32} aria-hidden="true" className="ring-phone" />
-              <span className="text-3xl font-extrabold tracking-tight whitespace-nowrap sm:text-4xl">
+              <Phone size={26} aria-hidden="true" className="ring-phone" />
+              <span className="font-display text-xl font-bold whitespace-nowrap sm:text-3xl">
                 {t('navbar.call911')}
               </span>
             </a>
@@ -127,10 +125,10 @@ export default function Hotlines() {
                 type="button"
                 aria-pressed={item.slug === slug}
                 onClick={() => chooseTown(item.slug)}
-                className={`min-h-12 rounded-xl px-1 text-sm font-semibold sm:px-5 sm:text-base transition-colors duration-150 focus-visible:outline-white ${
+                className={`min-h-12 border px-1 text-sm font-medium transition-colors duration-150 sm:px-5 ${
                   item.slug === slug
-                    ? 'bg-white text-secondary-700'
-                    : 'bg-secondary-800/60 text-white hover:bg-secondary-800'
+                    ? 'border-primary-600 bg-primary-600 text-white'
+                    : 'border-gray-300 bg-white text-gray-900 hover:border-primary-600 hover:text-primary-600'
                 }`}
               >
                 {item.name}
@@ -147,16 +145,16 @@ export default function Hotlines() {
                 <a
                   href={telHref(number)}
                   aria-label={`${town.name} ${label}: ${number}`}
-                  className="group flex h-full items-center gap-4 rounded-2xl bg-white p-3 text-gray-900 sm:p-5 transition-transform duration-200 hover:-translate-y-1 focus-visible:outline-white"
+                  className="card card-hover flex h-full items-center gap-4 p-3 sm:p-5"
                 >
-                  <span className="inline-flex size-14 shrink-0 items-center justify-center rounded-xl bg-secondary-50 text-secondary-600">
-                    <Icon size={28} aria-hidden="true" />
+                  <span className="inline-flex size-12 shrink-0 items-center justify-center bg-primary-100 text-primary-700">
+                    <Icon size={24} aria-hidden="true" />
                   </span>
                   <span className="min-w-0">
                     <span className="block text-sm text-gray-600">
                       {town.name} · {label}
                     </span>
-                    <span className="block text-2xl font-extrabold tracking-tight whitespace-nowrap tabular-nums">
+                    <span className="block font-mono text-xl font-semibold tracking-tight whitespace-nowrap tabular-nums">
                       {number}
                     </span>
                   </span>
@@ -168,18 +166,18 @@ export default function Hotlines() {
           <div className="mt-6 grid gap-x-10 gap-y-2 sm:mt-12 md:gap-y-10 lg:grid-cols-2 lg:gap-16">
             <PhoneDisclosure
               title={
-                <h3 className="text-2xl font-bold">{t('hotlines.province')}</h3>
+                <h3 className="text-xl font-bold">{t('hotlines.province')}</h3>
               }
             >
-              <ul className="mt-3 divide-y divide-white/20">
+              <ul className="mt-3 divide-y divide-gray-200 border-y border-gray-200">
                 {provincialHotlines.slice(1).map(({ name, number }) => (
                   <li key={name}>
                     <a
                       href={telHref(number)}
-                      className="flex min-h-14 flex-wrap items-center justify-between gap-x-4 py-2 hover:underline focus-visible:outline-white"
+                      className="flex min-h-14 flex-wrap items-center justify-between gap-x-4 py-2 hover:underline"
                     >
                       <span lang="en">{name}</span>
-                      <span className="text-xl font-bold tabular-nums">
+                      <span className="font-mono text-base font-semibold tabular-nums">
                         {number}
                       </span>
                     </a>
@@ -189,13 +187,13 @@ export default function Hotlines() {
             </PhoneDisclosure>
             <PhoneDisclosure
               title={
-                <h3 className="flex items-center gap-2 text-2xl font-bold">
+                <h3 className="flex items-center gap-2 text-xl font-bold">
                   <Hospital size={24} aria-hidden="true" />
                   {t('hotlines.hospitals')}
                 </h3>
               }
             >
-              <ul className="mt-3 divide-y divide-white/20">
+              <ul className="mt-3 divide-y divide-gray-200 border-y border-gray-200">
                 {publicHospitals.map(({ name, location, number }) => (
                   <li
                     key={name}
@@ -203,7 +201,7 @@ export default function Hotlines() {
                   >
                     <span lang="en">
                       {name}
-                      <span className="block text-sm text-white/85">
+                      <span className="block text-sm text-gray-600">
                         {location}
                       </span>
                     </span>
@@ -211,12 +209,12 @@ export default function Hotlines() {
                       <a
                         href={telHref(number)}
                         aria-label={`${name}: ${number}`}
-                        className="inline-flex min-h-11 items-center text-xl font-bold tabular-nums hover:underline focus-visible:outline-white"
+                        className="inline-flex min-h-11 items-center font-mono text-base font-semibold tabular-nums hover:underline"
                       >
                         {number}
                       </a>
                     ) : (
-                      <span className="text-sm text-white/90">
+                      <span className="text-sm text-gray-600">
                         {t('hotlines.goToEmergencyRoom')}
                       </span>
                     )}
@@ -230,24 +228,24 @@ export default function Hotlines() {
             <button
               type="button"
               onClick={saveContacts}
-              className="btn btn-light min-h-13 px-6 whitespace-normal max-sm:w-full"
+              className="btn btn-primary min-h-13 px-6 whitespace-normal max-sm:w-full"
             >
               <Download size={19} aria-hidden="true" />
               {t('hotlines.save')}
             </button>
             <Link
               to="/services/health-services/go-to-the-local-hospital-for-treatment-or-confinement"
-              className="btn btn-on-dark min-h-13 px-6 whitespace-normal max-sm:w-full"
+              className="btn btn-secondary min-h-13 px-6 whitespace-normal max-sm:w-full"
             >
               {t('hotlines.whatToBring')}
               <ArrowRight size={18} aria-hidden="true" />
             </Link>
           </div>
-          <p className="mt-6 max-w-3xl text-sm text-white/90">
+          <p className="mt-6 max-w-3xl text-sm text-gray-600">
             {t('hotlines.note')}{' '}
             <a
               href={emergencyDirectory}
-              className="inline-flex items-center gap-1 font-semibold underline underline-offset-4 focus-visible:outline-white"
+              className="inline-flex items-center gap-1 font-semibold underline underline-offset-4"
             >
               {t('hotlines.verify')}
               <ArrowUpRight size={14} aria-hidden="true" />

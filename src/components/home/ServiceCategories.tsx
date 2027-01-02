@@ -1,13 +1,11 @@
 import { useEffect, useState } from 'react';
-import { FileText, Search } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import {
   getCategorySubcategories,
   serviceCategories,
 } from '../../data/yamlLoader';
-import { contentIcons } from '../../lib/contentIcons';
-import { toneFor } from '../../lib/tones';
 
 const categories = serviceCategories.categories;
 
@@ -39,53 +37,48 @@ export default function ServiceCategories() {
     <section
       aria-labelledby="service-categories-heading"
       lang={i18n.resolvedLanguage}
-      className="portal-container pb-10 sm:pb-24"
+      className="portal-container py-10 sm:py-16"
     >
-      <div className="flex flex-wrap items-end justify-between gap-5">
-        <div className="max-w-2xl">
-          <h2 id="service-categories-heading" className="section-title">
-            {t('services.browse')}
-          </h2>
-          <p className="mt-3 text-lg text-gray-700 max-sm:hidden">
-            {t('services.browseDescription')}
-          </p>
-        </div>
-        <Link to="/services" className="btn btn-primary">
-          <Search size={18} aria-hidden="true" />
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+        <h2 id="service-categories-heading" className="section-title">
+          {t('services.browse')}
+        </h2>
+        <Link
+          to="/services"
+          className="portal-link inline-flex min-h-11 items-center gap-1.5 text-sm font-medium"
+        >
           {t('services.viewAll')}
+          <ArrowRight size={16} aria-hidden="true" />
         </Link>
       </div>
       <ul
         lang="en"
-        className="mt-6 grid grid-cols-2 sm:mt-8 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5"
+        className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-5 md:grid-cols-3 lg:grid-cols-5"
       >
-        {categories.map(({ category, slug, icon }, index) => {
-          const Icon = contentIcons[icon] ?? FileText;
+        {categories.map(({ category, slug, description }) => {
           const count = guideCounts[slug];
           return (
-            <li key={slug} className="reveal">
+            <li key={slug}>
               <Link
                 to={`/services?category=${slug}`}
-                className="card card-hover group flex h-full flex-col justify-between gap-3 p-4 max-[359px]:p-3 sm:min-h-52 sm:gap-5 sm:p-6"
+                className="card card-hover group flex h-full flex-col p-4 sm:p-5"
               >
-                <span
-                  className={`inline-flex size-11 items-center justify-center rounded-xl sm:size-14 sm:rounded-2xl transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6 ${toneFor(index)}`}
+                <h3 className="text-base leading-tight font-bold wrap-anywhere text-primary-950 max-[359px]:text-sm sm:text-xl">
+                  {category}
+                </h3>
+                <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-gray-700 max-sm:hidden">
+                  {description}
+                </p>
+                <p
+                  lang={i18n.resolvedLanguage}
+                  className="mt-auto flex flex-wrap items-center justify-between gap-x-3 pt-4 text-xs text-gray-600"
                 >
-                  <Icon size={28} strokeWidth={1.9} aria-hidden="true" />
-                </span>
-                <span>
-                  <h3 className="text-base leading-tight font-bold wrap-anywhere text-primary-950 max-[359px]:text-sm max-[359px]:tracking-tight sm:text-xl">
-                    {category}
-                  </h3>
-                  <p
-                    lang={i18n.resolvedLanguage}
-                    className="mt-1 text-sm text-gray-600 max-sm:hidden"
-                  >
-                    {count === undefined
-                      ? t('directory.guides')
-                      : t('services.guideCount', { count })}
-                  </p>
-                </span>
+                  <span className="inline-flex items-center gap-1.5 font-medium text-primary-600 group-hover:underline">
+                    {t('services.explore')}
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </span>
+                  {count !== undefined && t('services.guideCount', { count })}
+                </p>
               </Link>
             </li>
           );
