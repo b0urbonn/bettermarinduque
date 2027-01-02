@@ -31,6 +31,12 @@ export const townNumberSources = [
     covers: 'municipal halls',
     url: localGovernmentDirectory,
   },
+  {
+    name: 'Municipality of Torrijos',
+    covers: 'disaster response in Torrijos',
+    town: 'torrijos',
+    url: 'https://hamossatorrijos.gov.ph/contact-us/',
+  },
 ];
 
 interface MunicipalityGuide {
@@ -188,7 +194,7 @@ export const municipalityGuides = {
     fireStation: '0948-633-1549',
     localResponse: {
       label: 'Municipal disaster response',
-      number: '0919-523-7119',
+      number: '0917-570-7825',
     },
     police: '0998-598-5805',
   },

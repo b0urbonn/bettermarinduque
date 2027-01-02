@@ -171,8 +171,10 @@ prove that someone answers: call the offices before a public release.
 - 911: [eGov hotlines](https://ehotlines.e.gov.ph/). 143:
   [Philippine Red Cross](https://redcross.org.ph/contact-us/).
 - PDRRMO, Red Cross Marinduque Chapter, all six fire stations, and the disaster offices
-  of Buenavista, Gasan, Mogpog, Santa Cruz and Torrijos:
+  of Buenavista, Gasan, Mogpog and Santa Cruz:
   [provincial emergency directory](https://marinduque.gov.ph/emergency-contacts/) (no date).
+- Torrijos MDRRMO: [the town's own contact page](https://hamossatorrijos.gov.ph/contact-us/)
+  (no date).
 - Mobile numbers of the six police stations and the landline in Boac:
   [PNP directory, June 2026](https://pnp.gov.ph/wp-content/uploads/2026/07/PNP-TELEPHONE-DIRECTORY-As-of-JUNE-2026.pdf),
   printed page 74.
@@ -186,16 +188,17 @@ prove that someone answers: call the offices before a public release.
 Changed on 2027-01-02:
 
 - Santa Cruz MDRRMO: 0920-455-4034 to 0949-996-7911 (province).
+- Torrijos MDRRMO: 0919-523-7119 to 0917-570-7825 (the town, which runs that office). The
+  province still lists the old one. The town's second number is 0938-252-5227.
 - Boac police landline: (042) 332-0166 to (042) 311-1547 (PNP). The province still lists
   the old one.
 
 Still to settle by calling:
 
-- Torrijos MDRRMO and fire: ours are as in the provincial directory. In search results,
-  the [town's own site](https://hamossatorrijos.gov.ph/contact-us/) lists 0917-570-7825
-  and 0938-252-5227 for MDRRMO, and 0999-102-8059 and 0915-603-1549 for fire. The page
-  asks visitors to prove that they are human, so a person must open it.
-- Torrijos police: ours is the PNP's. The province lists 0948-473-8803.
+- Torrijos fire: ours is the province's. The town's page lists 0999-102-8059 and
+  0915-603-1549. The Bureau of Fire Protection runs the station, so neither list is its own.
+- Torrijos police: ours is the PNP's. The province lists 0948-473-8803. The
+  town lists the PNP's and 0908-201-2460.
 - Mogpog, Buenavista and Gasan MDRRMO: [Marinduque Guide](https://www.marinduqueguide.com/places/amara-sands)
   lists 0917-164-3068, 0947-761-3187 and 0909-109-9922. It also gives the last one to the
   Coast Guard, so be careful with that list.
