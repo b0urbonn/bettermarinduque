@@ -18,6 +18,7 @@ import {
 } from '../../data/hotlines';
 import { municipalities } from '../../data/municipalities';
 import { municipalityGuides } from '../../data/municipalityGuides';
+import { repoUrl } from '../../data/navigation';
 import { emergencyDirectory } from '../../data/province';
 import PhoneDisclosure from '../ui/PhoneDisclosure';
 
@@ -248,6 +249,14 @@ export default function Hotlines() {
               className="inline-flex items-center gap-1 font-semibold underline underline-offset-4"
             >
               {t('hotlines.verify')}
+              <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+            {' · '}
+            <a
+              href={`${repoUrl}/issues/new?template=wrong-info.yml&where=Hotlines`}
+              className="inline-flex items-center gap-1 font-semibold underline underline-offset-4"
+            >
+              {t('hotlines.report')}
               <ArrowUpRight size={14} aria-hidden="true" />
             </a>
           </p>

@@ -440,7 +440,8 @@
     "goToEmergencyRoom": "Go straight to the emergency room",
     "save": "Save these numbers to your phone",
     "whatToBring": "What to bring to the hospital",
-    "note": "Numbers come from public directories and the offices’ own posts, checked November 2026. Lines can change.",
+    "note": "Numbers come from public directories and the offices’ own pages, checked January 2027. Lines can change.",
+    "report": "Is a number wrong? Report it",
     "verify": "Check the provincial emergency directory"
   },
   "tools": {
