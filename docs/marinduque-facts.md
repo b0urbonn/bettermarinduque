@@ -383,6 +383,16 @@ listings. Positions were checked against the barangay shapes, not on site.
   provinces, were left out. Never import that list as a whole.
 - The police of Gasan and Buenavista, the fire station of Buenavista and the town hall of
   Torrijos are among these. Confirm their pins first.
+- Added 2 January 2027: about 520 more places.
+  - About 310 churches, places to stay, places to eat, shops and attractions from
+    [Marinduque Guide](https://www.marinduqueguide.com/). Names and pins are as that
+    directory publishes them, each `source` is its page, and its pins seem to come from
+    Google Maps. The owner decided to use them. A place whose pin is in another town than
+    its address is at the middle of its barangay instead, or left out.
+  - About 35 from OpenStreetMap, with exact pins.
+  - About 180 from Overture Maps, chosen as described above. All are `approximate`, and
+    those whose pin is not in the barangay of their address are at its middle.
+  - Left out: Asuncion A. Perez Hospital in Gasan (could not confirm that it is open).
 - Bagumbungan Cave:
   [a travel guide](https://www.taraletsanywhere.com/best-marinduque-tourist-spots/) says that
   it was closed in October 2025. Confirm with the town.

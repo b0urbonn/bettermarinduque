@@ -1822,5 +1822,4274 @@
     "pin": "13.32082, 122.08595",
     "approximate": true,
     "source": "https://www.facebook.com/1501727253200498"
+  },
+  {
+    "kind": "office",
+    "name": "Laylay Barangay Hall",
+    "town": "boac",
+    "lat": 13.43765,
+    "lon": 121.81735,
+    "source": "https://www.openstreetmap.org/way/1598874221"
+  },
+  {
+    "kind": "office",
+    "name": "Malusak Barangay Hall",
+    "town": "boac",
+    "lat": 13.44715,
+    "lon": 121.84033,
+    "source": "https://www.openstreetmap.org/way/1161279685"
+  },
+  {
+    "kind": "office",
+    "name": "Mogpog Municipal Trial Court",
+    "town": "mogpog",
+    "lat": 13.4737,
+    "lon": 121.86015,
+    "source": "https://www.openstreetmap.org/way/165405482"
+  },
+  {
+    "kind": "office",
+    "name": "Marinduque Provincial Jail",
+    "town": "boac",
+    "lat": 13.45835,
+    "lon": 121.84545,
+    "source": "https://www.openstreetmap.org/node/5159981923"
+  },
+  {
+    "kind": "office",
+    "name": "Philippine Red Cross, Marinduque Chapter",
+    "town": "boac",
+    "lat": 13.44705,
+    "lon": 121.84129,
+    "source": "https://www.openstreetmap.org/way/936352238"
+  },
+  {
+    "kind": "office",
+    "name": "PCSO Marinduque",
+    "town": "boac",
+    "lat": 13.44166,
+    "lon": 121.82792,
+    "source": "https://www.openstreetmap.org/node/4905907126"
+  },
+  {
+    "kind": "office",
+    "name": "Girl Scouts of the Philippines, Marinduque",
+    "town": "boac",
+    "lat": 13.44527,
+    "lon": 121.84019,
+    "source": "https://www.openstreetmap.org/node/4905907132"
+  },
+  {
+    "kind": "office",
+    "name": "DepEd Santa Cruz District Office",
+    "town": "santa-cruz",
+    "lat": 13.47652,
+    "lon": 122.0276,
+    "source": "https://www.openstreetmap.org/node/4813159722"
+  },
+  {
+    "kind": "office",
+    "name": "DepEd Buenavista District Office",
+    "town": "buenavista",
+    "lat": 13.25501,
+    "lon": 121.9425,
+    "source": "https://www.openstreetmap.org/way/1563399516"
+  },
+  {
+    "kind": "office",
+    "name": "Santa Cruz Post Office",
+    "town": "santa-cruz",
+    "lat": 13.47535,
+    "lon": 122.0293,
+    "source": "https://www.openstreetmap.org/node/4813160521"
+  },
+  {
+    "kind": "shop",
+    "name": "J&T Express Boac",
+    "town": "boac",
+    "lat": 13.45437,
+    "lon": 121.83598,
+    "source": "https://www.openstreetmap.org/node/10168817317"
+  },
+  {
+    "kind": "health",
+    "name": "Doctor Labay Medical Clinic",
+    "town": "boac",
+    "lat": 13.44851,
+    "lon": 121.84038,
+    "source": "https://www.openstreetmap.org/node/11214993455"
+  },
+  {
+    "kind": "health",
+    "name": "Torrijos Public Health and Diagnostic Center",
+    "town": "torrijos",
+    "lat": 13.3195,
+    "lon": 122.08396,
+    "source": "https://www.openstreetmap.org/way/1424341373"
+  },
+  {
+    "kind": "visit",
+    "name": "Balar Events Hall",
+    "town": "boac",
+    "lat": 13.41944,
+    "lon": 121.82232,
+    "source": "https://www.openstreetmap.org/node/5434950622"
+  },
+  {
+    "kind": "office",
+    "name": "Buenavista Gym",
+    "town": "buenavista",
+    "lat": 13.2549,
+    "lon": 121.94272,
+    "source": "https://www.openstreetmap.org/way/48984194"
+  },
+  {
+    "kind": "office",
+    "name": "Torrijos Covered Court",
+    "town": "torrijos",
+    "lat": 13.32056,
+    "lon": 122.08625,
+    "source": "https://www.openstreetmap.org/way/420152680"
+  },
+  {
+    "kind": "office",
+    "name": "Hupi Sports Court",
+    "town": "santa-cruz",
+    "lat": 13.50126,
+    "lon": 122.028,
+    "source": "https://www.openstreetmap.org/way/813063381"
+  },
+  {
+    "kind": "office",
+    "name": "Malbog Gym",
+    "town": "buenavista",
+    "lat": 13.26751,
+    "lon": 121.95078,
+    "source": "https://www.openstreetmap.org/way/1537046530"
+  },
+  {
+    "kind": "office",
+    "name": "Caigangan Gym",
+    "town": "buenavista",
+    "lat": 13.25876,
+    "lon": 121.9321,
+    "source": "https://www.openstreetmap.org/way/1537054650"
+  },
+  {
+    "kind": "office",
+    "name": "Bantay Covered Court",
+    "town": "boac",
+    "lat": 13.42906,
+    "lon": 121.89577,
+    "source": "https://www.openstreetmap.org/way/1590895028"
+  },
+  {
+    "kind": "office",
+    "name": "Mogpog Covered Basketball Court",
+    "town": "mogpog",
+    "lat": 13.47385,
+    "lon": 121.86098,
+    "source": "https://www.openstreetmap.org/way/534745293"
+  },
+  {
+    "kind": "office",
+    "name": "Mogpog Tennis Court",
+    "town": "mogpog",
+    "lat": 13.47446,
+    "lon": 121.85938,
+    "source": "https://www.openstreetmap.org/node/1769531706"
+  },
+  {
+    "kind": "office",
+    "name": "Bulwagan ni San Jose",
+    "town": "gasan",
+    "lat": 13.32294,
+    "lon": 121.84801,
+    "source": "https://www.openstreetmap.org/way/637740945"
+  },
+  {
+    "kind": "office",
+    "name": "Bunganay Multipurpose Building",
+    "town": "boac",
+    "lat": 13.39125,
+    "lon": 121.82738,
+    "source": "https://www.openstreetmap.org/node/5431397429"
+  },
+  {
+    "kind": "visit",
+    "name": "Rizal Monument, Mogpog",
+    "town": "mogpog",
+    "lat": 13.47375,
+    "lon": 121.86057,
+    "source": "https://www.openstreetmap.org/node/1769531696"
+  },
+  {
+    "kind": "visit",
+    "name": "Century Old Tree",
+    "town": "mogpog",
+    "lat": 13.5246,
+    "lon": 121.86727,
+    "source": "https://www.openstreetmap.org/node/14079668136"
+  },
+  {
+    "kind": "visit",
+    "name": "Madumug Island",
+    "town": "mogpog",
+    "lat": 13.5345,
+    "lon": 121.8521,
+    "source": "https://www.openstreetmap.org/node/302033659"
+  },
+  {
+    "kind": "visit",
+    "name": "Atta Island",
+    "town": "mogpog",
+    "lat": 13.53253,
+    "lon": 121.85113,
+    "source": "https://www.openstreetmap.org/way/579045438"
+  },
+  {
+    "kind": "visit",
+    "name": "Gaspar Island",
+    "town": "gasan",
+    "lat": 13.24924,
+    "lon": 121.85869,
+    "source": "https://www.openstreetmap.org/way/5179614"
+  },
+  {
+    "kind": "visit",
+    "name": "Banot Island",
+    "town": "santa-cruz",
+    "lat": 13.54342,
+    "lon": 121.95637,
+    "source": "https://www.openstreetmap.org/way/62182250"
+  },
+  {
+    "kind": "visit",
+    "name": "Hakupan Island",
+    "town": "santa-cruz",
+    "lat": 13.55416,
+    "lon": 121.94388,
+    "source": "https://www.openstreetmap.org/way/263449444"
+  },
+  {
+    "kind": "stay",
+    "name": "3 E’s Love Bay",
+    "town": "boac",
+    "lat": 13.40558,
+    "lon": 121.82496,
+    "source": "https://www.openstreetmap.org/node/5431384932"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa sa Aplaya’a",
+    "town": "boac",
+    "lat": 13.42442,
+    "lon": 121.82177,
+    "source": "https://www.openstreetmap.org/node/5434961523"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Atilana",
+    "town": "santa-cruz",
+    "lat": 13.52852,
+    "lon": 122.1099,
+    "source": "https://www.openstreetmap.org/node/5449830822"
+  },
+  {
+    "kind": "church",
+    "name": "Amoingon Chapel",
+    "town": "boac",
+    "lat": 13.39411,
+    "lon": 121.82717,
+    "source": "https://www.marinduqueguide.com/churches/amoingon-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Balagasan Chapel",
+    "town": "boac",
+    "lat": 13.41425,
+    "lon": 121.88845,
+    "source": "https://www.marinduqueguide.com/churches/balagasan-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Bangbangalon Chapel",
+    "town": "boac",
+    "lat": 13.43712,
+    "lon": 121.83262,
+    "source": "https://www.marinduqueguide.com/churches/bangbangalon-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Birhen Ng Carmelo (Chapel)",
+    "town": "boac",
+    "lat": 13.38521,
+    "lon": 121.82418,
+    "source": "https://www.marinduqueguide.com/churches/birhen-ng-carmelo-chapel-maligaya-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Boac Seventh Day Adventist Church",
+    "town": "boac",
+    "lat": 13.44481,
+    "lon": 121.82822,
+    "source": "https://www.marinduqueguide.com/churches/boac-seventh-day-adventist-church-cawit"
+  },
+  {
+    "kind": "church",
+    "name": "Christ Bible Baptist Church, Boac",
+    "town": "boac",
+    "lat": 13.45624,
+    "lon": 121.83921,
+    "source": "https://www.marinduqueguide.com/churches/christ-bible-baptist-church-boac-tabi"
+  },
+  {
+    "kind": "church",
+    "name": "Duyay Chapel",
+    "town": "boac",
+    "lat": 13.3736,
+    "lon": 121.87523,
+    "source": "https://www.marinduqueguide.com/churches/duyay-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Gospel Center Catubugan",
+    "town": "boac",
+    "lat": 13.42337,
+    "lon": 121.87729,
+    "source": "https://www.marinduqueguide.com/churches/gospel-center-catubugan-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Holy Family Chapel",
+    "town": "boac",
+    "lat": 13.30826,
+    "lon": 121.98531,
+    "source": "https://www.marinduqueguide.com/churches/holy-family-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia De Deus Cristo Jesus",
+    "town": "boac",
+    "lat": 13.42592,
+    "lon": 121.82183,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-de-deus-cristo-jesus-ihatub-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Balagasan",
+    "town": "boac",
+    "lat": 13.41849,
+    "lon": 121.88742,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-balagasan-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Caganhao",
+    "town": "boac",
+    "lat": 13.40893,
+    "lon": 121.82458,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-caganhao-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Ihatub Chapel Church",
+    "town": "boac",
+    "lat": 13.42478,
+    "lon": 121.82198,
+    "source": "https://www.marinduqueguide.com/churches/ihatub-chapel-church-boac"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Balogo",
+    "town": "boac",
+    "lat": 13.46619,
+    "lon": 121.82948,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-balogo-boac"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Boac, Cawit",
+    "town": "boac",
+    "lat": 13.45356,
+    "lon": 121.83803,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-boac-cawit"
+  },
+  {
+    "kind": "church",
+    "name": "Jesus The Lord of Lords Victorious Church International Marinduque Central Church",
+    "town": "boac",
+    "lat": 13.37768,
+    "lon": 121.82894,
+    "source": "https://www.marinduqueguide.com/churches/jesus-the-lord-of-lords-victorious-church-international-marinduque-central-church-amoingon-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Kapilya Ng Sagrada Familia",
+    "town": "boac",
+    "lat": 13.45464,
+    "lon": 121.83638,
+    "source": "https://www.marinduqueguide.com/churches/kapilya-ng-sagrada-familia-poras-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehovah’s Witnesses - Boac Cong. - Marinduque Sign Language Cong., Laylay",
+    "town": "boac",
+    "lat": 13.44119,
+    "lon": 121.8237,
+    "source": "https://www.marinduqueguide.com/churches/new-kingdom-hall-of-jehovahs-witnesses-boac-cong-marinduque-sign-language-cong-laylay"
+  },
+  {
+    "kind": "church",
+    "name": "Mabuhay Christian Assembly",
+    "town": "boac",
+    "lat": 13.44631,
+    "lon": 121.82842,
+    "source": "https://www.marinduqueguide.com/churches/mabuhay-christian-assembly-cawit-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Malbog Chapel",
+    "town": "boac",
+    "lat": 13.42597,
+    "lon": 121.85558,
+    "source": "https://www.marinduqueguide.com/churches/malbog-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Maligaya Chapel",
+    "town": "boac",
+    "barangay": "Maligaya",
+    "source": "https://www.marinduqueguide.com/churches/maligaya-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Mansiwat Chapel",
+    "town": "boac",
+    "lat": 13.43074,
+    "lon": 121.8457,
+    "source": "https://www.marinduqueguide.com/churches/mansiwat-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Masjid Darussalam Marinduque",
+    "town": "boac",
+    "lat": 13.45099,
+    "lon": 121.84045,
+    "source": "https://www.marinduqueguide.com/churches/masjid-darussalam-marinduque-tanza-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Maybo Chapel",
+    "town": "boac",
+    "lat": 13.41995,
+    "lon": 121.85449,
+    "source": "https://www.marinduqueguide.com/churches/maybo-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "MCGI Boac",
+    "town": "boac",
+    "lat": 13.3904,
+    "lon": 121.82664,
+    "source": "https://www.marinduqueguide.com/churches/mcgi-boac-amoingon"
+  },
+  {
+    "kind": "church",
+    "name": "Members Church of God International, Balogo",
+    "town": "boac",
+    "lat": 13.46472,
+    "lon": 121.82778,
+    "source": "https://www.marinduqueguide.com/churches/members-church-of-god-international-balogo-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Mt. Carmel Chapel, Tanza",
+    "town": "boac",
+    "lat": 13.45461,
+    "lon": 121.84065,
+    "source": "https://www.marinduqueguide.com/churches/mt-carmel-chapel-tanza-boac-marinduque"
+  },
+  {
+    "kind": "church",
+    "name": "Our Lady Of Assumption Church, Malusak",
+    "town": "boac",
+    "lat": 13.44559,
+    "lon": 121.83875,
+    "source": "https://www.marinduqueguide.com/churches/our-lady-of-assumption-church-malusak-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Pili-Balogo Chapel",
+    "town": "boac",
+    "lat": 13.46441,
+    "lon": 121.82235,
+    "source": "https://www.marinduqueguide.com/churches/pili-balogo-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Poctoy Barangay Chapel",
+    "town": "boac",
+    "lat": 13.43239,
+    "lon": 121.85902,
+    "source": "https://www.marinduqueguide.com/churches/poctoy-barangay-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Sawi Chapel",
+    "town": "boac",
+    "lat": 13.44278,
+    "lon": 121.85676,
+    "source": "https://www.marinduqueguide.com/churches/sawi-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Sitio Dangan Chapel, Catubugan",
+    "town": "boac",
+    "lat": 13.4289,
+    "lon": 121.87236,
+    "source": "https://www.marinduqueguide.com/churches/sitio-dangan-chapel-catubugan-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Solid Rock Baptist Church",
+    "town": "boac",
+    "lat": 13.44834,
+    "lon": 121.82828,
+    "source": "https://www.marinduqueguide.com/churches/solid-rock-baptist-church-lupac-boac"
+  },
+  {
+    "kind": "church",
+    "name": "St. Anthony Chapel, Buliasnin",
+    "town": "boac",
+    "lat": 13.45842,
+    "lon": 121.83788,
+    "source": "https://www.marinduqueguide.com/churches/st-anthony-chapel-buliasnin-boac"
+  },
+  {
+    "kind": "church",
+    "name": "St. Isidore Labrador Chapel, Maligaya",
+    "town": "boac",
+    "barangay": "Maligaya",
+    "source": "https://www.marinduqueguide.com/churches/st-isidore-labrador-chapel-maligaya-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Tagwak Chapel",
+    "town": "boac",
+    "lat": 13.44449,
+    "lon": 121.87579,
+    "source": "https://www.marinduqueguide.com/churches/tagwak-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "The Church of Jesus Christ of Latter-day Saints, Tampus",
+    "town": "boac",
+    "lat": 13.44743,
+    "lon": 121.84808,
+    "source": "https://www.marinduqueguide.com/churches/the-church-of-jesus-christ-of-latter-day-saints-tampus-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Tumapon Chapel",
+    "town": "boac",
+    "lat": 13.43251,
+    "lon": 121.85364,
+    "source": "https://www.marinduqueguide.com/churches/tumapon-chapel-boac"
+  },
+  {
+    "kind": "church",
+    "name": "United Pentecostal Church - Boac",
+    "town": "boac",
+    "lat": 13.44916,
+    "lon": 121.83232,
+    "source": "https://www.marinduqueguide.com/churches/united-pentecostal-church-boac-santol"
+  },
+  {
+    "kind": "church",
+    "name": "Victory in Christ Church A/G, Tampus",
+    "town": "boac",
+    "lat": 13.44869,
+    "lon": 121.83803,
+    "source": "https://www.marinduqueguide.com/churches/victory-in-christ-church-a-g-tampus-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Victory in Jesus Church A/G (The VIJ), Malusak",
+    "town": "boac",
+    "lat": 13.44707,
+    "lon": 121.84345,
+    "source": "https://www.marinduqueguide.com/churches/victory-in-jesus-church-a-g-the-vij-malusak-boac"
+  },
+  {
+    "kind": "church",
+    "name": "WORD International Ministries Marinduque",
+    "town": "boac",
+    "lat": 13.44095,
+    "lon": 121.82277,
+    "source": "https://www.marinduqueguide.com/churches/word-international-ministries-marinduque-laylay-boac"
+  },
+  {
+    "kind": "church",
+    "name": "World Mission Society Church of God - IUBA MarSU",
+    "town": "boac",
+    "lat": 13.44856,
+    "lon": 121.83987,
+    "source": "https://www.marinduqueguide.com/churches/world-mission-society-church-of-god-iuba-marsu-malusak-boac"
+  },
+  {
+    "kind": "church",
+    "name": "Antipolo Catholic Chapel",
+    "town": "buenavista",
+    "barangay": "Daykitin",
+    "source": "https://www.marinduqueguide.com/churches/antipolo-catholic-chapel-daykitin-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Bagtingon Chapel",
+    "town": "buenavista",
+    "lat": 13.2897,
+    "lon": 121.93832,
+    "source": "https://www.marinduqueguide.com/churches/bagtingon-chapel-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Bancoro Mission Outreach",
+    "town": "buenavista",
+    "lat": 13.26725,
+    "lon": 121.91663,
+    "source": "https://www.marinduqueguide.com/churches/bancoro-mission-outreach-daykitin-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Buenavista Seventh-day Adventist Church",
+    "town": "buenavista",
+    "lat": 13.25597,
+    "lon": 121.93925,
+    "source": "https://www.marinduqueguide.com/churches/buenavista-seventh-day-adventist-church-caigangan"
+  },
+  {
+    "kind": "church",
+    "name": "Come To Jesus Fellowship International - Marinduque",
+    "town": "buenavista",
+    "lat": 13.26075,
+    "lon": 121.92779,
+    "source": "https://www.marinduqueguide.com/churches/come-to-jesus-fellowship-international-marinduque-caigangan-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Daykitin Chapel",
+    "town": "buenavista",
+    "lat": 13.26471,
+    "lon": 121.91946,
+    "source": "https://www.marinduqueguide.com/churches/daykitin-chapel-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Door of Faith Church Caigangan",
+    "town": "buenavista",
+    "lat": 13.2587,
+    "lon": 121.92999,
+    "source": "https://www.marinduqueguide.com/churches/door-of-faith-church-caigangan-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Door of Faith Church Sihi",
+    "town": "buenavista",
+    "lat": 13.2641,
+    "lon": 121.99512,
+    "source": "https://www.marinduqueguide.com/churches/door-of-faith-church-sihi-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "GGCC Marinduque - Buenavista",
+    "town": "buenavista",
+    "lat": 13.27871,
+    "lon": 121.9393,
+    "source": "https://www.marinduqueguide.com/churches/ggcc-marinduque-buenavista-bagtingon"
+  },
+  {
+    "kind": "church",
+    "name": "Green Valley Christian Fellowship",
+    "town": "buenavista",
+    "lat": 13.24022,
+    "lon": 121.97839,
+    "source": "https://www.marinduqueguide.com/churches/green-valley-christian-fellowship-bicas-bicas-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Holy Child Jesus Parish Church",
+    "town": "buenavista",
+    "lat": 13.25507,
+    "lon": 121.94217,
+    "source": "https://www.marinduqueguide.com/churches/holy-child-jesus-parish-church-caigangan-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "IFI Escolta",
+    "town": "buenavista",
+    "lat": 13.25164,
+    "lon": 121.94931,
+    "source": "https://www.marinduqueguide.com/churches/ifi-escolta-libas-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "IFI Timbo Chapel",
+    "town": "buenavista",
+    "lat": 13.26219,
+    "lon": 121.97636,
+    "source": "https://www.marinduqueguide.com/churches/ifi-timbo-chapel-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "IFI Yook",
+    "town": "buenavista",
+    "lat": 13.22115,
+    "lon": 121.97261,
+    "source": "https://www.marinduqueguide.com/churches/ifi-yook-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Bicas Bicas GWS",
+    "town": "buenavista",
+    "lat": 13.24006,
+    "lon": 121.97536,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-bicas-bicas-gws-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Binunga, Tungib-Lipata",
+    "town": "buenavista",
+    "lat": 13.2081,
+    "lon": 121.98484,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-binunga-tungib-lipata-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Buenavista, Libas",
+    "town": "buenavista",
+    "lat": 13.25277,
+    "lon": 121.94661,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-buenavista-libas"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Buenavista, Caigangan",
+    "town": "buenavista",
+    "lat": 13.258,
+    "lon": 121.93523,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-buenavista-caigangan"
+  },
+  {
+    "kind": "church",
+    "name": "JCKC More Than Conquerors Ministries, Bagacay",
+    "town": "buenavista",
+    "lat": 13.25089,
+    "lon": 121.97346,
+    "source": "https://www.marinduqueguide.com/churches/jckc-more-than-conquerors-ministries-bagacay-marindoque-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Jesus Christ Gospel Church In Buenavista, Inc.",
+    "town": "buenavista",
+    "lat": 13.24778,
+    "lon": 121.98144,
+    "source": "https://www.marinduqueguide.com/churches/jesus-christ-gospel-church-in-buenavista-inc-bagacay"
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehovah’s Witnesses - Buenavista Congregation, Caigangan",
+    "town": "buenavista",
+    "lat": 13.25856,
+    "lon": 121.93669,
+    "source": "https://www.marinduqueguide.com/churches/kingdom-hall-of-jehovahs-witnesses-buenavista-congregation-caigangan"
+  },
+  {
+    "kind": "church",
+    "name": "Krus na Bato Chapel",
+    "town": "buenavista",
+    "lat": 13.25942,
+    "lon": 121.94539,
+    "source": "https://www.marinduqueguide.com/churches/krus-na-bato-chapel-malbog-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Members Church of God International - MCGI Buenavista, Caigangan",
+    "town": "buenavista",
+    "lat": 13.25821,
+    "lon": 121.93569,
+    "source": "https://www.marinduqueguide.com/churches/members-church-of-god-international-mcgi-buenavista-caigangan"
+  },
+  {
+    "kind": "church",
+    "name": "Philippine Independent Church - Parish of Sto. Niño De Buenavista",
+    "town": "buenavista",
+    "lat": 13.25432,
+    "lon": 121.94295,
+    "source": "https://www.marinduqueguide.com/churches/philippine-independent-church-parish-of-sto-nino-de-buenavista-caigangan"
+  },
+  {
+    "kind": "church",
+    "name": "Sihi Gospel Church",
+    "town": "buenavista",
+    "lat": 13.26148,
+    "lon": 121.9911,
+    "source": "https://www.marinduqueguide.com/churches/sihi-gospel-church-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "The Church of Jesus Christ of Latter Day Saints, Buenavista, Caigangan",
+    "town": "buenavista",
+    "lat": 13.2556,
+    "lon": 121.94162,
+    "source": "https://www.marinduqueguide.com/churches/the-church-of-jesus-christ-of-latter-day-saints-buenavista-caigangan"
+  },
+  {
+    "kind": "church",
+    "name": "Yook Christ the Capstone Christian Church PMF",
+    "town": "buenavista",
+    "lat": 13.21678,
+    "lon": 121.97224,
+    "source": "https://www.marinduqueguide.com/churches/yook-christ-the-capstone-christian-church-pmf-buenavista"
+  },
+  {
+    "kind": "church",
+    "name": "Barangay Banot Chapel",
+    "town": "gasan",
+    "lat": 13.30821,
+    "lon": 121.8544,
+    "source": "https://www.marinduqueguide.com/churches/barangay-banot-chapel-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Bognuyan JLLVCI",
+    "town": "gasan",
+    "lat": 13.29379,
+    "lon": 121.86302,
+    "source": "https://www.marinduqueguide.com/churches/bognuyan-jllvci-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Bukal SDA Church",
+    "town": "gasan",
+    "lat": 13.34275,
+    "lon": 121.88209,
+    "source": "https://www.marinduqueguide.com/churches/bukal-sda-church-tiguion-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Christian Gospel Church in Gasan",
+    "town": "gasan",
+    "barangay": "Bachao Ilaya",
+    "source": "https://www.marinduqueguide.com/churches/christian-gospel-church-in-gasan-bachao-ilaya"
+  },
+  {
+    "kind": "church",
+    "name": "Gasan Seventh-Day Adventist Church",
+    "town": "gasan",
+    "lat": 13.31988,
+    "lon": 121.84837,
+    "source": "https://www.marinduqueguide.com/churches/gasan-seventh-day-adventist-church-barangay-ii"
+  },
+  {
+    "kind": "church",
+    "name": "God with us Unida Church Gasan",
+    "town": "gasan",
+    "lat": 13.31412,
+    "lon": 121.85279,
+    "source": "https://www.marinduqueguide.com/churches/god-with-us-unida-church-gasan-matandang-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia Filipina Independiente (IFI) Parish of San Antonio de Padua, Dawis",
+    "town": "gasan",
+    "lat": 13.28519,
+    "lon": 121.8893,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-filipina-independiente-ifi-parish-of-san-antonio-de-padua-dawis-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Bognuyan",
+    "town": "gasan",
+    "lat": 13.29286,
+    "lon": 121.86246,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-bognuyan-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Gasan, Barangay II",
+    "town": "gasan",
+    "lat": 13.32649,
+    "lon": 121.84723,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-gasan-barangay-ii"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Mat. Gasan GWS, Tiguion",
+    "town": "gasan",
+    "lat": 13.32591,
+    "lon": 121.87618,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-mat-gasan-gws-tiguion"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Pinggan",
+    "town": "gasan",
+    "lat": 13.27799,
+    "lon": 121.8884,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-pinggan-pingan-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Tiguion Ext",
+    "town": "gasan",
+    "lat": 13.33487,
+    "lon": 121.85986,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-tiguion-ext-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Gasan, Barangay II",
+    "town": "gasan",
+    "lat": 13.32777,
+    "lon": 121.84679,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-gasan-barangay-ii"
+  },
+  {
+    "kind": "church",
+    "name": "JMCIM (Jesus Miracle Crusade International Ministry)",
+    "town": "gasan",
+    "lat": 13.35033,
+    "lon": 121.82994,
+    "source": "https://www.marinduqueguide.com/churches/jmcim-jesus-miracle-crusade-international-ministry-gasan-marinduque-libtangin"
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehova’s Witnesses - Gasan Congregation, Pangi",
+    "town": "gasan",
+    "lat": 13.33221,
+    "lon": 121.84191,
+    "source": "https://www.marinduqueguide.com/churches/kingdom-hall-of-jehovas-witnesses-gasan-congregation-pangi"
+  },
+  {
+    "kind": "church",
+    "name": "Marinduque Alliance Christian Church",
+    "town": "gasan",
+    "lat": 13.32556,
+    "lon": 121.84823,
+    "source": "https://www.marinduqueguide.com/churches/marinduque-alliance-christian-church-barangay-i-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Mary Mediatrix of All Graces Chapel",
+    "town": "gasan",
+    "lat": 13.36298,
+    "lon": 121.82696,
+    "source": "https://www.marinduqueguide.com/churches/mary-mediatrix-of-all-graces-chapel-masiga-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Members Church of God International, Bangbang",
+    "town": "gasan",
+    "lat": 13.34527,
+    "lon": 121.8328,
+    "source": "https://www.marinduqueguide.com/churches/members-church-of-god-international-bangbang-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Mother of Perpetual Help Chapel",
+    "town": "gasan",
+    "lat": 13.28042,
+    "lon": 121.88233,
+    "source": "https://www.marinduqueguide.com/churches/mother-of-perpetual-help-chapel-pingan-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Nuestra Senora Dela Paz Y Buen Viaje Chapel",
+    "town": "gasan",
+    "lat": 13.2933,
+    "lon": 121.8619,
+    "source": "https://www.marinduqueguide.com/churches/nuestra-senora-dela-paz-y-buen-viaje-chapel-antipolo-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Sovereign Grace Christian Community",
+    "town": "gasan",
+    "lat": 13.33001,
+    "lon": 121.84464,
+    "source": "https://www.marinduqueguide.com/churches/sovereign-grace-christian-community-dili-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Tapuyan Brgy Chapel",
+    "town": "gasan",
+    "lat": 13.36526,
+    "lon": 121.85162,
+    "source": "https://www.marinduqueguide.com/churches/tapuyan-brgy-chapel-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "UPC Gasan",
+    "town": "gasan",
+    "lat": 13.31442,
+    "lon": 121.85287,
+    "source": "https://www.marinduqueguide.com/churches/upc-gasan-matandang-gasan"
+  },
+  {
+    "kind": "church",
+    "name": "Banto Chapel",
+    "town": "mogpog",
+    "lat": 13.47567,
+    "lon": 121.90599,
+    "source": "https://www.marinduqueguide.com/churches/banto-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Barangay Capayang Chapel",
+    "town": "mogpog",
+    "lat": 13.50079,
+    "lon": 121.86072,
+    "source": "https://www.marinduqueguide.com/churches/barangay-capayang-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Barangay Pili Chapel",
+    "town": "mogpog",
+    "lat": 13.48825,
+    "lon": 121.90324,
+    "source": "https://www.marinduqueguide.com/churches/barangay-pili-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Bintakay Chapel Church",
+    "town": "mogpog",
+    "lat": 13.49771,
+    "lon": 121.8761,
+    "source": "https://www.marinduqueguide.com/churches/bintakay-chapel-church-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Balanacan",
+    "town": "mogpog",
+    "lat": 13.53026,
+    "lon": 121.86791,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-balanacan-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Duongan GWS, Capayang",
+    "town": "mogpog",
+    "lat": 13.49466,
+    "lon": 121.85425,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-duongan-gws-capayang-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Marketsite GWS, Market Site",
+    "town": "mogpog",
+    "lat": 13.47377,
+    "lon": 121.8596,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-marketsite-gws-market-site-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Mogpog, Balanacan",
+    "town": "mogpog",
+    "lat": 13.47779,
+    "lon": 121.85632,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-mogpog-balanacan"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Balanacan",
+    "town": "mogpog",
+    "lat": 13.53806,
+    "lon": 121.87494,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-balanacan-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Mogpog, Gitnang Bayan",
+    "town": "mogpog",
+    "lat": 13.4734,
+    "lon": 121.85928,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-mogpog-gitnang-bayan"
+  },
+  {
+    "kind": "church",
+    "name": "JLLVCI Mogpog",
+    "town": "mogpog",
+    "lat": 13.47019,
+    "lon": 121.85476,
+    "source": "https://www.marinduqueguide.com/churches/jllvci-mogpog-janagdong"
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehovah’s Witnesses - Balanacan Mogpog Congregation",
+    "town": "mogpog",
+    "lat": 13.52899,
+    "lon": 121.87212,
+    "source": "https://www.marinduqueguide.com/churches/kingdom-hall-of-jehovahs-witnesses-balanacan-mogpog-congregation"
+  },
+  {
+    "kind": "church",
+    "name": "Lamesa SDA Church",
+    "town": "mogpog",
+    "lat": 13.48716,
+    "lon": 121.94219,
+    "source": "https://www.marinduqueguide.com/churches/lamesa-sda-church-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Magapua Chapel",
+    "town": "mogpog",
+    "lat": 13.47161,
+    "lon": 121.88602,
+    "source": "https://www.marinduqueguide.com/churches/magapua-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "MCGI Guisan",
+    "town": "mogpog",
+    "lat": 13.54104,
+    "lon": 121.89567,
+    "source": "https://www.marinduqueguide.com/churches/mcgi-guisan-paye-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "MCGI Mogpog",
+    "town": "mogpog",
+    "lat": 13.50761,
+    "lon": 121.8537,
+    "source": "https://www.marinduqueguide.com/churches/mcgi-mogpog-ino"
+  },
+  {
+    "kind": "church",
+    "name": "Mogpog Bible Christian Fellowship",
+    "town": "mogpog",
+    "lat": 13.47432,
+    "lon": 121.86449,
+    "source": "https://www.marinduqueguide.com/churches/mogpog-bible-christian-fellowship-gitnang-bayan"
+  },
+  {
+    "kind": "church",
+    "name": "Mogpog Chapel, Argao",
+    "town": "mogpog",
+    "lat": 13.55164,
+    "lon": 121.86658,
+    "source": "https://www.marinduqueguide.com/churches/mogpog-chapel-argao"
+  },
+  {
+    "kind": "church",
+    "name": "Mogpog Gospel Church",
+    "town": "mogpog",
+    "lat": 13.5236,
+    "lon": 121.89026,
+    "source": "https://www.marinduqueguide.com/churches/mogpog-gospel-church-paye"
+  },
+  {
+    "kind": "church",
+    "name": "Paye Chapel",
+    "town": "mogpog",
+    "lat": 13.53123,
+    "lon": 121.90043,
+    "source": "https://www.marinduqueguide.com/churches/paye-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Puting Buhangin Chapel",
+    "town": "mogpog",
+    "lat": 13.45383,
+    "lon": 121.95241,
+    "source": "https://www.marinduqueguide.com/churches/puting-buhangin-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Redeemed People Baptist Church",
+    "town": "mogpog",
+    "lat": 13.48182,
+    "lon": 121.84983,
+    "source": "https://www.marinduqueguide.com/churches/redeemed-people-baptist-church-laon-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Sagrada Corazon III Personas - Gampanan Chappel",
+    "town": "mogpog",
+    "lat": 13.47966,
+    "lon": 121.8556,
+    "source": "https://www.marinduqueguide.com/churches/sagrada-corazon-iii-personas-gampanan-chappel-nangka-ii-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Silangan Chapel",
+    "town": "mogpog",
+    "lat": 13.56439,
+    "lon": 121.86054,
+    "source": "https://www.marinduqueguide.com/churches/silangan-chapel-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Sitio Buaya Chapel",
+    "town": "mogpog",
+    "lat": 13.49367,
+    "lon": 121.87166,
+    "source": "https://www.marinduqueguide.com/churches/sitio-buaya-chapel-bintakay-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Sitio Sihulan Chapel",
+    "town": "mogpog",
+    "lat": 13.49255,
+    "lon": 121.86209,
+    "source": "https://www.marinduqueguide.com/churches/sitio-sihulan-chapel-laon-mogpog"
+  },
+  {
+    "kind": "church",
+    "name": "Victory Church VCICM Mogpog, Nangka II",
+    "town": "mogpog",
+    "lat": 13.48405,
+    "lon": 121.84445,
+    "source": "https://www.marinduqueguide.com/churches/victory-church-vcicm-mogpog-nangka-ii"
+  },
+  {
+    "kind": "church",
+    "name": "Angas Chapel",
+    "town": "santa-cruz",
+    "lat": 13.4379,
+    "lon": 122.10805,
+    "source": "https://www.marinduqueguide.com/churches/angas-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Balogo Chapel",
+    "town": "santa-cruz",
+    "lat": 13.50064,
+    "lon": 122.04568,
+    "source": "https://www.marinduqueguide.com/churches/balogo-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Buyabod Chapel",
+    "town": "santa-cruz",
+    "lat": 13.46769,
+    "lon": 122.05193,
+    "source": "https://www.marinduqueguide.com/churches/buyabod-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Christian Baptist Church",
+    "town": "santa-cruz",
+    "lat": 13.4827,
+    "lon": 122.03274,
+    "source": "https://www.marinduqueguide.com/churches/christian-baptist-church-lapu-lapu-pob-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Hupi Bible Christian Church",
+    "town": "santa-cruz",
+    "lat": 13.5019,
+    "lon": 122.03544,
+    "source": "https://www.marinduqueguide.com/churches/hupi-bible-christian-church-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ng Dios kay Cristo Jesus, Haligi at Suhay ng Katotohanan: Local ng Santa Cruz",
+    "town": "santa-cruz",
+    "lat": 13.47878,
+    "lon": 122.02848,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ng-dios-kay-cristo-jesus-haligi-at-suhay-ng-katotohanan-local-ng-santa-cruz-banahaw-pob"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Baliis",
+    "town": "santa-cruz",
+    "lat": 13.49918,
+    "lon": 122.00862,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-baliis-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Buyabod",
+    "town": "santa-cruz",
+    "lat": 13.47272,
+    "lon": 122.05307,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-buyabod-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Haguimit",
+    "town": "santa-cruz",
+    "lat": 13.39977,
+    "lon": 122.06778,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-haguimit-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Ipil",
+    "town": "santa-cruz",
+    "lat": 13.50521,
+    "lon": 121.99221,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-ipil-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Kasily",
+    "town": "santa-cruz",
+    "lat": 13.51465,
+    "lon": 122.01731,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-kasily-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Maniwaya EXT",
+    "town": "santa-cruz",
+    "lat": 13.53352,
+    "lon": 122.12209,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-maniwaya-ext-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Pantayin GWS",
+    "town": "santa-cruz",
+    "lat": 13.45725,
+    "lon": 122.06263,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-pantayin-gws-matalaba-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - San Antonio",
+    "town": "santa-cruz",
+    "lat": 13.4487,
+    "lon": 121.98192,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-san-antonio-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Sta. Cruz, Banahaw Pob.",
+    "town": "santa-cruz",
+    "lat": 13.47764,
+    "lon": 122.0248,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-sta-cruz-banahaw-pob-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Tamayo",
+    "town": "santa-cruz",
+    "lat": 13.4501,
+    "lon": 122.07618,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-tamayo-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Townsite, Kilo-kilo",
+    "town": "santa-cruz",
+    "lat": 13.43769,
+    "lon": 121.99073,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-townsite-kilo-kilo-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Ipil Chapel",
+    "town": "santa-cruz",
+    "lat": 13.51911,
+    "lon": 121.99498,
+    "source": "https://www.marinduqueguide.com/churches/ipil-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Botilao",
+    "town": "santa-cruz",
+    "lat": 13.53032,
+    "lon": 121.94054,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-botilao-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Dolores",
+    "town": "santa-cruz",
+    "lat": 13.49165,
+    "lon": 121.97106,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-dolores-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Ipil",
+    "town": "santa-cruz",
+    "lat": 13.50899,
+    "lon": 121.98893,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-ipil-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Kalangkang",
+    "town": "santa-cruz",
+    "lat": 13.53272,
+    "lon": 122.02093,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-kalangkang-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Lipa, Landy",
+    "town": "santa-cruz",
+    "lat": 13.48882,
+    "lon": 122.01139,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-lipa-landy-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "IRM Ministries - Sta. Cruz Bayan, Banahaw Pob.",
+    "town": "santa-cruz",
+    "lat": 13.47736,
+    "lon": 122.02863,
+    "source": "https://www.marinduqueguide.com/churches/irm-ministries-sta-cruz-bayan-banahaw-pob-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehovah’s Witnesses - Santa Cruz Marinduque Cong. - Tagalog, Banahaw Pob.",
+    "town": "santa-cruz",
+    "lat": 13.47961,
+    "lon": 122.02525,
+    "source": "https://www.marinduqueguide.com/churches/new-kingdom-hall-of-jehovahs-witnesses-santa-cruz-marinduque-cong-tagalog-banahaw-poblacion"
+  },
+  {
+    "kind": "church",
+    "name": "Kinyaman Chapel",
+    "town": "santa-cruz",
+    "lat": 13.46011,
+    "lon": 122.02705,
+    "source": "https://www.marinduqueguide.com/churches/kinyaman-chapel-kinaman-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Maniwaya Chapel",
+    "town": "santa-cruz",
+    "lat": 13.52745,
+    "lon": 122.11937,
+    "source": "https://www.marinduqueguide.com/churches/maniwaya-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Manlibunan Chapel",
+    "town": "santa-cruz",
+    "lat": 13.46483,
+    "lon": 122.04059,
+    "source": "https://www.marinduqueguide.com/churches/manlibunan-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "MCGI Maniwaya",
+    "town": "santa-cruz",
+    "lat": 13.52556,
+    "lon": 122.1249,
+    "source": "https://www.marinduqueguide.com/churches/mcgi-maniwaya-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Members Church of God International, Taytay",
+    "town": "santa-cruz",
+    "lat": 13.42919,
+    "lon": 122.08584,
+    "source": "https://www.marinduqueguide.com/churches/members-church-of-god-international-taytay-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Members Church of God International - MCGI Santa Cruz, Banahaw Pob.",
+    "town": "santa-cruz",
+    "lat": 13.47826,
+    "lon": 122.02411,
+    "source": "https://www.marinduqueguide.com/churches/members-church-of-god-international-mcgi-santa-cruz-banahaw-poblacion"
+  },
+  {
+    "kind": "church",
+    "name": "Morales Chapel",
+    "town": "santa-cruz",
+    "lat": 13.46472,
+    "lon": 122.10198,
+    "source": "https://www.marinduqueguide.com/churches/morales-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "New and Living Way Baptist Church, Punong",
+    "town": "santa-cruz",
+    "lat": 13.5036,
+    "lon": 121.94687,
+    "source": "https://www.marinduqueguide.com/churches/new-and-living-way-baptist-church-punong-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Our Lady of the Most Holy Rosary Parish, Kilo-kilo",
+    "town": "santa-cruz",
+    "lat": 13.43642,
+    "lon": 121.98773,
+    "source": "https://www.marinduqueguide.com/churches/our-lady-of-the-most-holy-rosary-parish-kilo-kilo-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Pantayin Chapel",
+    "town": "santa-cruz",
+    "lat": 13.44346,
+    "lon": 122.05683,
+    "source": "https://www.marinduqueguide.com/churches/pantayin-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "San Antonio de Padua Chapel",
+    "town": "santa-cruz",
+    "lat": 13.4483,
+    "lon": 121.98129,
+    "source": "https://www.marinduqueguide.com/churches/san-antonio-de-padua-chapel-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "San Isidro Labrador",
+    "town": "santa-cruz",
+    "lat": 13.41029,
+    "lon": 122.09575,
+    "source": "https://www.marinduqueguide.com/churches/san-isidro-labrador-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "SCGC Dapdap",
+    "town": "santa-cruz",
+    "lat": 13.45038,
+    "lon": 122.12162,
+    "source": "https://www.marinduqueguide.com/churches/scgc-dapdap-tagum-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Seventh Day, Lamesa",
+    "town": "santa-cruz",
+    "lat": 13.48167,
+    "lon": 121.96153,
+    "source": "https://www.marinduqueguide.com/churches/seventh-day-lamesa-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "St. Joseph the Worker Parish Church, Napo",
+    "town": "santa-cruz",
+    "lat": 13.43695,
+    "lon": 122.07501,
+    "source": "https://www.marinduqueguide.com/churches/st-joseph-the-worker-parish-church-napo-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Sta. Cruz Gospel Church",
+    "town": "santa-cruz",
+    "lat": 13.47784,
+    "lon": 122.02593,
+    "source": "https://www.marinduqueguide.com/churches/sta-cruz-gospel-church-banahaw-pob-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Sta. Cruz Seventh-day Adventist Church",
+    "town": "santa-cruz",
+    "lat": 13.47433,
+    "lon": 122.02649,
+    "source": "https://www.marinduqueguide.com/churches/sta-cruz-seventh-day-adventist-church-banahaw-pob-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Tarug Christian Church",
+    "town": "santa-cruz",
+    "lat": 13.47742,
+    "lon": 122.02667,
+    "source": "https://www.marinduqueguide.com/churches/tarug-christian-church-banahaw-poblacion-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "The Church in Sta. Cruz - Meeting Place",
+    "town": "santa-cruz",
+    "lat": 13.50212,
+    "lon": 122.02816,
+    "source": "https://www.marinduqueguide.com/churches/the-church-in-sta-cruz-meeting-place-hupi-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "The Church of God in Marinduque",
+    "town": "santa-cruz",
+    "lat": 13.44041,
+    "lon": 122.10931,
+    "source": "https://www.marinduqueguide.com/churches/the-church-of-god-in-marinduque-angas-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "The Church of Jesus Christ of Latter-day Saints, Lapu-lapu Pob.",
+    "town": "santa-cruz",
+    "lat": 13.48257,
+    "lon": 122.03251,
+    "source": "https://www.marinduqueguide.com/churches/the-church-of-jesus-christ-of-latter-day-saints-lapu-lapu-pob-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "The Potter’s House Christian Center",
+    "town": "santa-cruz",
+    "lat": 13.42371,
+    "lon": 122.09714,
+    "source": "https://www.marinduqueguide.com/churches/the-potters-house-christian-center-taytay-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Unida Christian Church, Santa Cruz",
+    "town": "santa-cruz",
+    "lat": 13.53236,
+    "lon": 121.939,
+    "source": "https://www.marinduqueguide.com/churches/unida-christian-church-santa-cruz-botilao"
+  },
+  {
+    "kind": "church",
+    "name": "Victory Baptist Church, Buyabod",
+    "town": "santa-cruz",
+    "lat": 13.47046,
+    "lon": 122.05319,
+    "source": "https://www.marinduqueguide.com/churches/victory-baptist-church-buyabod-santa-cruz"
+  },
+  {
+    "kind": "church",
+    "name": "Bayakbakin DFC",
+    "town": "torrijos",
+    "lat": 13.3309,
+    "lon": 122.05818,
+    "source": "https://www.marinduqueguide.com/churches/bayakbakin-dfc-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Biglang Awa Chapel",
+    "town": "torrijos",
+    "lat": 13.30356,
+    "lon": 121.99258,
+    "source": "https://www.marinduqueguide.com/churches/biglang-awa-chapel-malibago-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Cagpo Chapel",
+    "town": "torrijos",
+    "lat": 13.34015,
+    "lon": 122.11415,
+    "source": "https://www.marinduqueguide.com/churches/cagpo-chapel-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Chapel of San Isidro Labrador, Tigwi",
+    "town": "torrijos",
+    "lat": 13.26165,
+    "lon": 122.02458,
+    "source": "https://www.marinduqueguide.com/churches/chapel-of-san-isidro-labrador-tigwi-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Door of Faith Church Mabuhay",
+    "town": "torrijos",
+    "lat": 13.4039,
+    "lon": 122.09916,
+    "source": "https://www.marinduqueguide.com/churches/door-of-faith-church-mabuhay-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Bonliw",
+    "town": "torrijos",
+    "lat": 13.37657,
+    "lon": 122.11406,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-bonliw-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Lokal ng Dampulan",
+    "town": "torrijos",
+    "lat": 13.24436,
+    "lon": 122.05191,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-lokal-ng-dampulan-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Macawayan, Makawayan",
+    "town": "torrijos",
+    "lat": 13.25946,
+    "lon": 122.04629,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-macawayan-makawayan-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Iglesia ni Cristo - Malibago",
+    "town": "torrijos",
+    "lat": 13.27638,
+    "lon": 122.01109,
+    "source": "https://www.marinduqueguide.com/churches/iglesia-ni-cristo-malibago-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "JOSGM (Jesus Our Shining Glory Ministry)",
+    "town": "torrijos",
+    "lat": 13.396,
+    "lon": 122.10138,
+    "source": "https://www.marinduqueguide.com/churches/josgm-jesus-our-shining-glory-ministry-matuyatuya-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Kingdom Hall of Jehovah’s Witnesses - Torrijos Congregation, Poctoy",
+    "town": "torrijos",
+    "lat": 13.32523,
+    "lon": 122.08729,
+    "source": "https://www.marinduqueguide.com/churches/new-kingdom-hall-of-jehovahs-witnesses-torrijos-marinduque-congregation-poctoy"
+  },
+  {
+    "kind": "church",
+    "name": "Maranlig Chapel",
+    "town": "torrijos",
+    "lat": 13.34394,
+    "lon": 122.06279,
+    "source": "https://www.marinduqueguide.com/churches/maranlig-chapel-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Maranlig SDA Church",
+    "town": "torrijos",
+    "lat": 13.34754,
+    "lon": 122.05966,
+    "source": "https://www.marinduqueguide.com/churches/maranlig-sda-church-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Nangka Chapel",
+    "town": "torrijos",
+    "lat": 13.36684,
+    "lon": 122.0493,
+    "source": "https://www.marinduqueguide.com/churches/nangka-chapel-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Our Lady of Guadalupe Parish (Matuyatuya Church)",
+    "town": "torrijos",
+    "lat": 13.39249,
+    "lon": 122.09933,
+    "source": "https://www.marinduqueguide.com/churches/our-lady-of-guadalupe-parish-matuyatuya-church-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Roman Catholic Church Chapel, Talawan",
+    "town": "torrijos",
+    "lat": 13.30723,
+    "lon": 122.00584,
+    "source": "https://www.marinduqueguide.com/churches/roman-catholic-church-chapel-talawan-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "St. George Chapel, Sibuyao",
+    "town": "torrijos",
+    "lat": 13.34108,
+    "lon": 122.01217,
+    "source": "https://www.marinduqueguide.com/churches/st-george-chapel-sibuyao-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "The Church of Jesus Christ of Latter-day Saints",
+    "town": "torrijos",
+    "lat": 13.32078,
+    "lon": 122.08498,
+    "source": "https://www.marinduqueguide.com/churches/the-church-of-jesus-christ-of-latter-day-saints-poblacion-torrijos"
+  },
+  {
+    "kind": "church",
+    "name": "Torrijos Chapel",
+    "town": "torrijos",
+    "lat": 13.39691,
+    "lon": 122.11701,
+    "source": "https://www.marinduqueguide.com/churches/torrijos-chapel-suha"
+  },
+  {
+    "kind": "church",
+    "name": "Torrijos Seventh-Day Adventist Church",
+    "town": "torrijos",
+    "lat": 13.31756,
+    "lon": 122.0809,
+    "source": "https://www.marinduqueguide.com/churches/torrijos-seventh-day-adventist-church-poblacion"
+  },
+  {
+    "kind": "stay",
+    "name": "A & A Beach Resort",
+    "town": "boac",
+    "lat": 13.43756,
+    "lon": 121.81738,
+    "source": "https://www.marinduqueguide.com/places/a-and-a-beach-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "ALH Enterprise Butterfly Farm",
+    "town": "boac",
+    "lat": 13.38183,
+    "lon": 121.83561,
+    "source": "https://www.marinduqueguide.com/places/alh-enterprise-butterfly-farm"
+  },
+  {
+    "kind": "stay",
+    "name": "AML’s Resort",
+    "town": "boac",
+    "lat": 13.45955,
+    "lon": 121.82798,
+    "source": "https://www.marinduqueguide.com/places/amls-resort"
+  },
+  {
+    "kind": "stay",
+    "name": "Amsterdam Palace Marinduque",
+    "town": "boac",
+    "lat": 13.40797,
+    "lon": 121.82499,
+    "source": "https://www.marinduqueguide.com/places/amsterdam-palace-marinduque"
+  },
+  {
+    "kind": "stay",
+    "name": "Balai LaHi (Porto)",
+    "town": "boac",
+    "lat": 13.38314,
+    "lon": 121.8228,
+    "source": "https://www.marinduqueguide.com/places/balai-lahi-porto"
+  },
+  {
+    "kind": "stay",
+    "name": "Bleau Z",
+    "town": "boac",
+    "lat": 13.39884,
+    "lon": 121.82642,
+    "source": "https://www.marinduqueguide.com/places/blue-sea-beach-resort"
+  },
+  {
+    "kind": "stay",
+    "name": "Boac Beach Guesthouse",
+    "town": "boac",
+    "lat": 13.43444,
+    "lon": 121.81928,
+    "source": "https://www.marinduqueguide.com/places/boac-beach-guesthouse"
+  },
+  {
+    "kind": "visit",
+    "name": "Boac Pier",
+    "town": "boac",
+    "lat": 13.38215,
+    "lon": 121.82182,
+    "source": "https://www.marinduqueguide.com/places/boac-pier"
+  },
+  {
+    "kind": "food",
+    "name": "Bricks & Coals",
+    "town": "boac",
+    "lat": 13.41889,
+    "lon": 121.82238,
+    "source": "https://www.marinduqueguide.com/places/bricks-and-coals"
+  },
+  {
+    "kind": "shop",
+    "name": "Buhayisla",
+    "town": "boac",
+    "lat": 13.44814,
+    "lon": 121.84716,
+    "source": "https://www.marinduqueguide.com/places/buhayisla"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Benevolo",
+    "town": "boac",
+    "lat": 13.44887,
+    "lon": 121.83855,
+    "source": "https://www.marinduqueguide.com/places/cafe-benevolo"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Ma’mita",
+    "town": "boac",
+    "lat": 13.4485,
+    "lon": 121.84063,
+    "source": "https://www.marinduqueguide.com/places/cafe-mamita"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Mauro",
+    "town": "boac",
+    "lat": 13.448,
+    "lon": 121.84014,
+    "source": "https://www.marinduqueguide.com/places/cafe-mauro"
+  },
+  {
+    "kind": "stay",
+    "name": "Casita Agnes Private Resort",
+    "town": "boac",
+    "lat": 13.43442,
+    "lon": 121.81928,
+    "source": "https://www.marinduqueguide.com/places/casita-agnes-private-resort"
+  },
+  {
+    "kind": "food",
+    "name": "Coffeesentials",
+    "town": "boac",
+    "lat": 13.45308,
+    "lon": 121.84469,
+    "source": "https://www.marinduqueguide.com/places/coffeesentials"
+  },
+  {
+    "kind": "shop",
+    "name": "Coring’s Special Bagoong Marinduque",
+    "town": "boac",
+    "barangay": "Lupac",
+    "source": "https://www.marinduqueguide.com/places/corings-special-bagoong"
+  },
+  {
+    "kind": "food",
+    "name": "Curba Grill",
+    "town": "boac",
+    "lat": 13.44885,
+    "lon": 121.83962,
+    "source": "https://www.marinduqueguide.com/places/curba-grill"
+  },
+  {
+    "kind": "food",
+    "name": "Dine Mandin",
+    "town": "boac",
+    "lat": 13.39057,
+    "lon": 121.8268,
+    "source": "https://www.marinduqueguide.com/places/dine-mandin"
+  },
+  {
+    "kind": "food",
+    "name": "Dyke Foodpark",
+    "town": "boac",
+    "lat": 13.45195,
+    "lon": 121.83611,
+    "source": "https://www.marinduqueguide.com/places/dyke-foodpark"
+  },
+  {
+    "kind": "stay",
+    "name": "El Kim Suites",
+    "town": "boac",
+    "lat": 13.44733,
+    "lon": 121.83921,
+    "source": "https://www.marinduqueguide.com/places/el-kim-suites"
+  },
+  {
+    "kind": "food",
+    "name": "Eomma’s K-Grill",
+    "town": "boac",
+    "lat": 13.4189,
+    "lon": 121.82235,
+    "source": "https://www.marinduqueguide.com/places/eommas-k-grill"
+  },
+  {
+    "kind": "food",
+    "name": "Golden Island Chinese Restaurant",
+    "town": "boac",
+    "lat": 13.44782,
+    "lon": 121.84075,
+    "source": "https://www.marinduqueguide.com/places/golden-island-chinese-restaurant"
+  },
+  {
+    "kind": "stay",
+    "name": "Gracia’s Private Beach Resort",
+    "town": "boac",
+    "lat": 13.42221,
+    "lon": 121.82168,
+    "source": "https://www.marinduqueguide.com/places/gracias-private-beach-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "Ka Ilang’s Atsara and Pastries",
+    "town": "boac",
+    "lat": 13.38977,
+    "lon": 121.837,
+    "source": "https://www.marinduqueguide.com/places/ka-ilangs-atsara-and-pastries"
+  },
+  {
+    "kind": "shop",
+    "name": "Kakanin Central",
+    "town": "boac",
+    "lat": 13.44691,
+    "lon": 121.83891,
+    "source": "https://www.marinduqueguide.com/places/kakanin-central"
+  },
+  {
+    "kind": "food",
+    "name": "Kangaroo Bar and Beach Club",
+    "town": "boac",
+    "lat": 13.473,
+    "lon": 121.82905,
+    "source": "https://www.marinduqueguide.com/places/kangaroo-bar-and-beach-club"
+  },
+  {
+    "kind": "food",
+    "name": "KANTO Restaurant, Lupac",
+    "town": "boac",
+    "barangay": "Lupac",
+    "source": "https://www.marinduqueguide.com/places/kanto-restaurant"
+  },
+  {
+    "kind": "stay",
+    "name": "Kennedy Paige Transient Inn",
+    "town": "boac",
+    "lat": 13.44482,
+    "lon": 121.82829,
+    "source": "https://www.marinduqueguide.com/places/kennedy-page-transient-inn"
+  },
+  {
+    "kind": "shop",
+    "name": "Knot Just Craft",
+    "town": "boac",
+    "lat": 13.43358,
+    "lon": 121.88131,
+    "source": "https://www.marinduqueguide.com/places/knot-just-craft"
+  },
+  {
+    "kind": "stay",
+    "name": "La Mer Beachfront Resort",
+    "town": "boac",
+    "lat": 13.41625,
+    "lon": 121.82209,
+    "source": "https://www.marinduqueguide.com/places/la-mer-beachfront-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "Marbello Enterprises",
+    "town": "boac",
+    "lat": 13.4462,
+    "lon": 121.82992,
+    "source": "https://www.marinduqueguide.com/places/marbello-enterprises"
+  },
+  {
+    "kind": "food",
+    "name": "Marin Brew Cafe",
+    "town": "boac",
+    "lat": 13.45318,
+    "lon": 121.8396,
+    "source": "https://www.marinduqueguide.com/places/marin-brew-cafe"
+  },
+  {
+    "kind": "food",
+    "name": "Music Ground",
+    "town": "boac",
+    "lat": 13.45156,
+    "lon": 121.83658,
+    "source": "https://www.marinduqueguide.com/places/music-ground"
+  },
+  {
+    "kind": "food",
+    "name": "People’s Café Brew & Bites",
+    "town": "boac",
+    "lat": 13.42301,
+    "lon": 121.82177,
+    "source": "https://www.marinduqueguide.com/places/peoples-cafe-brew-and-bites"
+  },
+  {
+    "kind": "food",
+    "name": "Rejano’s Bakery",
+    "town": "boac",
+    "lat": 13.4485,
+    "lon": 121.84066,
+    "source": "https://www.marinduqueguide.com/places/rejanos-bakery"
+  },
+  {
+    "kind": "food",
+    "name": "Sa Bundok Cafe",
+    "town": "boac",
+    "lat": 13.44144,
+    "lon": 121.8293,
+    "source": "https://www.marinduqueguide.com/places/sa-bundok-cafe"
+  },
+  {
+    "kind": "stay",
+    "name": "Tanya’s Guesthouse (Peanut/Winnie)",
+    "town": "boac",
+    "lat": 13.45469,
+    "lon": 121.82615,
+    "source": "https://www.marinduqueguide.com/places/tanyas-guesthouse-peanutwinnie"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Worth",
+    "town": "boac",
+    "lat": 13.46059,
+    "lon": 121.81637,
+    "source": "https://www.marinduqueguide.com/places/villa-worth"
+  },
+  {
+    "kind": "food",
+    "name": "Baegopa Food Hub",
+    "town": "buenavista",
+    "lat": 13.25418,
+    "lon": 121.94365,
+    "source": "https://www.marinduqueguide.com/places/baegopa-food-hub"
+  },
+  {
+    "kind": "shop",
+    "name": "Buenavista Bagoong Producers MPC",
+    "town": "buenavista",
+    "lat": 13.25195,
+    "lon": 121.94704,
+    "source": "https://www.marinduqueguide.com/places/buenavista-bagoong-producers-mpc"
+  },
+  {
+    "kind": "food",
+    "name": "Cafe Aurora",
+    "town": "buenavista",
+    "lat": 13.25343,
+    "lon": 121.94221,
+    "source": "https://www.marinduqueguide.com/places/cafe-aurora"
+  },
+  {
+    "kind": "food",
+    "name": "Green Crib",
+    "town": "buenavista",
+    "lat": 13.25344,
+    "lon": 121.94741,
+    "source": "https://www.marinduqueguide.com/places/green-crib"
+  },
+  {
+    "kind": "shop",
+    "name": "Heart of Islands Guyabano Tea",
+    "town": "buenavista",
+    "lat": 13.26731,
+    "lon": 121.9148,
+    "source": "https://www.marinduqueguide.com/places/heart-of-islands-guyabano-tea"
+  },
+  {
+    "kind": "shop",
+    "name": "Hideout Prints and Souvenirs",
+    "town": "buenavista",
+    "lat": 13.25401,
+    "lon": 121.94296,
+    "source": "https://www.marinduqueguide.com/places/hideout-prints-and-souvenirs"
+  },
+  {
+    "kind": "food",
+    "name": "La Veranda Cafe",
+    "town": "buenavista",
+    "lat": 13.25903,
+    "lon": 121.99315,
+    "source": "https://www.marinduqueguide.com/places/la-veranda-cafe"
+  },
+  {
+    "kind": "stay",
+    "name": "Zariyah Resort",
+    "town": "buenavista",
+    "barangay": "Tungib-Lipata",
+    "source": "https://www.marinduqueguide.com/places/zariyah-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "5M Arts and Crafts",
+    "town": "gasan",
+    "lat": 13.34291,
+    "lon": 121.83461,
+    "source": "https://www.marinduqueguide.com/places/5m-arts-and-crafts"
+  },
+  {
+    "kind": "food",
+    "name": "Balthazar’s Tavern",
+    "town": "gasan",
+    "lat": 13.32465,
+    "lon": 121.84665,
+    "source": "https://www.marinduqueguide.com/places/balthazars-tavern"
+  },
+  {
+    "kind": "stay",
+    "name": "Casa de Aplaya",
+    "town": "gasan",
+    "lat": 13.35668,
+    "lon": 121.82103,
+    "source": "https://www.marinduqueguide.com/places/casa-de-aplaya"
+  },
+  {
+    "kind": "shop",
+    "name": "HUGG’s Variety Shop",
+    "town": "gasan",
+    "lat": 13.32382,
+    "lon": 121.84717,
+    "source": "https://www.marinduqueguide.com/places/huggs-variety-shop"
+  },
+  {
+    "kind": "stay",
+    "name": "Island Breeze Beach Resort",
+    "town": "gasan",
+    "barangay": "Pinggan",
+    "source": "https://www.marinduqueguide.com/places/island-breeze-beach-resort"
+  },
+  {
+    "kind": "food",
+    "name": "Mamihan sa Kubo",
+    "town": "gasan",
+    "lat": 13.28491,
+    "lon": 121.90606,
+    "source": "https://www.marinduqueguide.com/places/mamihan-sa-kubo"
+  },
+  {
+    "kind": "food",
+    "name": "Mindoro’s Best Fried Chicken and Litson Manok",
+    "town": "gasan",
+    "lat": 13.32518,
+    "lon": 121.84711,
+    "source": "https://www.marinduqueguide.com/places/mindoros-best-fried-chicken"
+  },
+  {
+    "kind": "food",
+    "name": "Mommy G Cuisine",
+    "town": "gasan",
+    "lat": 13.27534,
+    "lon": 121.90192,
+    "source": "https://www.marinduqueguide.com/places/mommy-g-cuisine"
+  },
+  {
+    "kind": "food",
+    "name": "Monsan Brew",
+    "town": "gasan",
+    "lat": 13.32374,
+    "lon": 121.84581,
+    "source": "https://www.marinduqueguide.com/places/monsan-brew"
+  },
+  {
+    "kind": "stay",
+    "name": "Panoramic Beach Front House",
+    "town": "gasan",
+    "lat": 13.32158,
+    "lon": 121.84626,
+    "source": "https://www.marinduqueguide.com/places/panoramic-beach-front-house"
+  },
+  {
+    "kind": "food",
+    "name": "Pinggan Karinderya",
+    "town": "gasan",
+    "lat": 13.281,
+    "lon": 121.8784,
+    "source": "https://www.marinduqueguide.com/places/pinggan-karinderya"
+  },
+  {
+    "kind": "stay",
+    "name": "Relax & Fresh Nature House",
+    "town": "gasan",
+    "lat": 13.35418,
+    "lon": 121.82997,
+    "source": "https://www.marinduqueguide.com/places/relax-and-fresh-nature-house"
+  },
+  {
+    "kind": "stay",
+    "name": "Rezidencia Faeldo",
+    "town": "gasan",
+    "lat": 13.34045,
+    "lon": 121.847,
+    "source": "https://www.marinduqueguide.com/places/glamping-on-a-hill"
+  },
+  {
+    "kind": "food",
+    "name": "Roger’s Cafe and Grill",
+    "town": "gasan",
+    "lat": 13.32093,
+    "lon": 121.84745,
+    "source": "https://www.marinduqueguide.com/places/rogers-cafe-and-grill"
+  },
+  {
+    "kind": "stay",
+    "name": "Tabing Dagat Events Place",
+    "town": "gasan",
+    "lat": 13.31222,
+    "lon": 121.85301,
+    "source": "https://www.marinduqueguide.com/places/tabing-dagat-events-place"
+  },
+  {
+    "kind": "stay",
+    "name": "Treasure’s Place (Narvas Beach Resort)",
+    "town": "gasan",
+    "lat": 13.36271,
+    "lon": 121.82262,
+    "source": "https://www.marinduqueguide.com/places/treasures-place-narvas-beach-resort"
+  },
+  {
+    "kind": "food",
+    "name": "TwenTeaOne21",
+    "town": "gasan",
+    "lat": 13.32217,
+    "lon": 121.84673,
+    "source": "https://www.marinduqueguide.com/places/twenteaone21"
+  },
+  {
+    "kind": "visit",
+    "name": "Vitto Beach Resort",
+    "town": "gasan",
+    "lat": 13.33915,
+    "lon": 121.83074,
+    "source": "https://www.marinduqueguide.com/places/vitto-beach-resort"
+  },
+  {
+    "kind": "food",
+    "name": "Aloha Gardens Bar & Restaurant",
+    "town": "mogpog",
+    "lat": 13.47481,
+    "lon": 121.8568,
+    "source": "https://www.marinduqueguide.com/places/aloha-gardens-bar-and-restaurant"
+  },
+  {
+    "kind": "visit",
+    "name": "Balanacan Shrine",
+    "town": "mogpog",
+    "lat": 13.53916,
+    "lon": 121.86633,
+    "source": "https://www.marinduqueguide.com/places/balanacan-shrine",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Calle Labao Diner",
+    "town": "mogpog",
+    "lat": 13.47411,
+    "lon": 121.86358,
+    "source": "https://www.marinduqueguide.com/places/calle-labao-diner"
+  },
+  {
+    "kind": "stay",
+    "name": "Casa Potenciana",
+    "town": "mogpog",
+    "lat": 13.55097,
+    "lon": 121.87163,
+    "source": "https://www.marinduqueguide.com/places/casa-potenciana"
+  },
+  {
+    "kind": "food",
+    "name": "Casa Silmara",
+    "town": "mogpog",
+    "lat": 13.47856,
+    "lon": 121.85458,
+    "source": "https://www.marinduqueguide.com/places/casa-silmara"
+  },
+  {
+    "kind": "shop",
+    "name": "Crafted & Scented by Ysabelle",
+    "town": "mogpog",
+    "lat": 13.50444,
+    "lon": 121.89041,
+    "source": "https://www.marinduqueguide.com/places/crafted-and-scented-by-ysabelle"
+  },
+  {
+    "kind": "food",
+    "name": "Doughboys",
+    "town": "mogpog",
+    "lat": 13.47503,
+    "lon": 121.8601,
+    "source": "https://www.marinduqueguide.com/places/doughboys"
+  },
+  {
+    "kind": "stay",
+    "name": "Family Beach Resort",
+    "town": "mogpog",
+    "lat": 13.49387,
+    "lon": 121.84296,
+    "source": "https://www.marinduqueguide.com/places/family-beach-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "Igan’s Special Buko Pie",
+    "town": "mogpog",
+    "lat": 13.48121,
+    "lon": 121.86674,
+    "source": "https://www.marinduqueguide.com/places/igans-special-buko-pie"
+  },
+  {
+    "kind": "food",
+    "name": "Junta Bar and Cafe",
+    "town": "mogpog",
+    "lat": 13.47474,
+    "lon": 121.86032,
+    "source": "https://www.marinduqueguide.com/places/junta-bar-and-cafe"
+  },
+  {
+    "kind": "stay",
+    "name": "Kubukiran",
+    "town": "mogpog",
+    "lat": 13.47008,
+    "lon": 121.85424,
+    "source": "https://www.marinduqueguide.com/places/kubukiran"
+  },
+  {
+    "kind": "shop",
+    "name": "Morion Carving - Buddy Liwanagan",
+    "town": "mogpog",
+    "lat": 13.47053,
+    "lon": 121.86269,
+    "source": "https://www.marinduqueguide.com/places/morion-carving-buddy-liwanagan"
+  },
+  {
+    "kind": "stay",
+    "name": "Palm by the Beach Resort",
+    "town": "mogpog",
+    "lat": 13.53386,
+    "lon": 121.8653,
+    "source": "https://www.marinduqueguide.com/places/palm-by-the-beach-resort"
+  },
+  {
+    "kind": "shop",
+    "name": "Sheena’s Handicraft",
+    "town": "mogpog",
+    "lat": 13.47472,
+    "lon": 121.86192,
+    "source": "https://www.marinduqueguide.com/places/sheenas-handicraft"
+  },
+  {
+    "kind": "stay",
+    "name": "Shirley’s Eatery & Lodging",
+    "town": "mogpog",
+    "lat": 13.47413,
+    "lon": 121.86341,
+    "source": "https://www.marinduqueguide.com/places/shirleys-eatery-and-lodging"
+  },
+  {
+    "kind": "shop",
+    "name": "Tatlong Maria Arts and Crafts",
+    "town": "mogpog",
+    "lat": 13.47685,
+    "lon": 121.86439,
+    "source": "https://www.marinduqueguide.com/places/tatlong-maria-arts-and-crafts"
+  },
+  {
+    "kind": "shop",
+    "name": "Tin’s Nito Products",
+    "town": "mogpog",
+    "lat": 13.5031,
+    "lon": 121.88188,
+    "source": "https://www.marinduqueguide.com/places/tins-nito-products"
+  },
+  {
+    "kind": "shop",
+    "name": "3 Sisters Home Made Banana Chips",
+    "town": "santa-cruz",
+    "lat": 13.47683,
+    "lon": 122.01171,
+    "source": "https://www.marinduqueguide.com/places/3-sisters-home-made-banana-chips"
+  },
+  {
+    "kind": "stay",
+    "name": "Amara Sands",
+    "town": "santa-cruz",
+    "lat": 13.52866,
+    "lon": 122.1098,
+    "source": "https://www.marinduqueguide.com/places/amara-sands"
+  },
+  {
+    "kind": "stay",
+    "name": "Beachfront Resort",
+    "town": "santa-cruz",
+    "lat": 13.49755,
+    "lon": 122.09884,
+    "source": "https://www.marinduqueguide.com/places/beachfront-resort"
+  },
+  {
+    "kind": "stay",
+    "name": "Cavesera Residencia",
+    "town": "santa-cruz",
+    "lat": 13.51775,
+    "lon": 121.99307,
+    "source": "https://www.marinduqueguide.com/places/cavesera-residencia"
+  },
+  {
+    "kind": "shop",
+    "name": "Collens Homemade Peanut Butter",
+    "town": "santa-cruz",
+    "lat": 13.48782,
+    "lon": 122.00623,
+    "source": "https://www.marinduqueguide.com/places/collens-homemade-peanut-butter"
+  },
+  {
+    "kind": "stay",
+    "name": "Cozea Beach Lodge",
+    "town": "santa-cruz",
+    "lat": 13.52674,
+    "lon": 122.11182,
+    "source": "https://www.marinduqueguide.com/places/cozea-beach-lodge"
+  },
+  {
+    "kind": "shop",
+    "name": "H&A Souvenir and Custom Gifts",
+    "town": "santa-cruz",
+    "lat": 13.47697,
+    "lon": 122.02789,
+    "source": "https://www.marinduqueguide.com/places/h-and-a-souvenir-and-custom-gifts"
+  },
+  {
+    "kind": "shop",
+    "name": "Island Harvest Farm PH",
+    "town": "santa-cruz",
+    "lat": 13.40262,
+    "lon": 122.03642,
+    "source": "https://www.marinduqueguide.com/places/island-harvest-farm-ph"
+  },
+  {
+    "kind": "shop",
+    "name": "Jasmin’s Homemade Peanut Butter",
+    "town": "santa-cruz",
+    "lat": 13.49046,
+    "lon": 122.0338,
+    "source": "https://www.marinduqueguide.com/places/jasmins-homemade-peanut-butter"
+  },
+  {
+    "kind": "stay",
+    "name": "JCPM Apartment Suite",
+    "town": "santa-cruz",
+    "lat": 13.46693,
+    "lon": 122.0518,
+    "source": "https://www.marinduqueguide.com/places/jcpm-apartment-suite"
+  },
+  {
+    "kind": "stay",
+    "name": "Jenn’s Transient House",
+    "town": "santa-cruz",
+    "lat": 13.47708,
+    "lon": 122.0203,
+    "source": "https://www.marinduqueguide.com/places/jenns-transient-house"
+  },
+  {
+    "kind": "stay",
+    "name": "Jethro Hotel and Resto",
+    "town": "santa-cruz",
+    "lat": 13.47465,
+    "lon": 122.02907,
+    "source": "https://www.marinduqueguide.com/places/jethro-hotel-and-resto"
+  },
+  {
+    "kind": "food",
+    "name": "Kamayan sa Hardin",
+    "town": "santa-cruz",
+    "lat": 13.47743,
+    "lon": 122.02599,
+    "source": "https://www.marinduqueguide.com/places/kamayan-sa-hardin"
+  },
+  {
+    "kind": "shop",
+    "name": "Lea’s Special Uraro Cookies",
+    "town": "santa-cruz",
+    "lat": 13.47612,
+    "lon": 122.02639,
+    "source": "https://www.marinduqueguide.com/places/leas-special-uraro-cookies"
+  },
+  {
+    "kind": "stay",
+    "name": "Lihim na Paraiso",
+    "town": "santa-cruz",
+    "lat": 13.51862,
+    "lon": 122.02911,
+    "source": "https://www.marinduqueguide.com/places/lihim-na-paraiso"
+  },
+  {
+    "kind": "visit",
+    "name": "Mt. Matalim & Makulapnit Lake Camping Area",
+    "town": "santa-cruz",
+    "barangay": "Makulapnit",
+    "source": "https://www.marinduqueguide.com/places/mt-matalim-makulapnit-lake-camping-area"
+  },
+  {
+    "kind": "shop",
+    "name": "Rejano’s Bakery (Santa Cruz)",
+    "town": "santa-cruz",
+    "lat": 13.47546,
+    "lon": 122.02652,
+    "source": "https://www.marinduqueguide.com/places/rejanos-bakery-santa-cruz"
+  },
+  {
+    "kind": "stay",
+    "name": "Three Bro’s Cottage Rental",
+    "town": "santa-cruz",
+    "lat": 13.52705,
+    "lon": 122.11263,
+    "source": "https://www.marinduqueguide.com/places/three-bros-cottage-rental"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Anita",
+    "town": "santa-cruz",
+    "lat": 13.5294,
+    "lon": 122.12634,
+    "source": "https://www.marinduqueguide.com/places/villa-anita"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa d’ Arco Resort",
+    "town": "santa-cruz",
+    "lat": 13.47887,
+    "lon": 122.02571,
+    "source": "https://www.marinduqueguide.com/places/villa-d-arco-resort"
+  },
+  {
+    "kind": "stay",
+    "name": "Briones Apartelle",
+    "town": "torrijos",
+    "lat": 13.32617,
+    "lon": 122.09889,
+    "source": "https://www.marinduqueguide.com/places/briones-apartelle",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Cusiana",
+    "town": "torrijos",
+    "lat": 13.32101,
+    "lon": 122.08637,
+    "source": "https://www.marinduqueguide.com/places/cusiana"
+  },
+  {
+    "kind": "shop",
+    "name": "Donfin Wine and Fruit Preserves",
+    "town": "torrijos",
+    "lat": 13.31431,
+    "lon": 122.07654,
+    "source": "https://www.marinduqueguide.com/places/donfin-wine-and-fruit-preserves"
+  },
+  {
+    "kind": "shop",
+    "name": "Gabisan Pottery",
+    "town": "torrijos",
+    "lat": 13.32554,
+    "lon": 122.09467,
+    "source": "https://www.marinduqueguide.com/places/gabisan-pottery"
+  },
+  {
+    "kind": "shop",
+    "name": "Julie Anne’s Handicrafts",
+    "town": "torrijos",
+    "lat": 13.37219,
+    "lon": 122.11579,
+    "source": "https://www.marinduqueguide.com/places/julie-annes-handicrafts"
+  },
+  {
+    "kind": "food",
+    "name": "Luz Garden",
+    "town": "torrijos",
+    "lat": 13.34827,
+    "lon": 122.11499,
+    "source": "https://www.marinduqueguide.com/places/luz-garden"
+  },
+  {
+    "kind": "stay",
+    "name": "Marahuyo Casitas",
+    "town": "torrijos",
+    "lat": 13.32552,
+    "lon": 122.09697,
+    "source": "https://www.marinduqueguide.com/places/marahuyo-casitas"
+  },
+  {
+    "kind": "stay",
+    "name": "Marilou & Hanspeter",
+    "town": "torrijos",
+    "lat": 13.32648,
+    "lon": 122.10052,
+    "source": "https://www.marinduqueguide.com/places/marilou-and-hanspeter"
+  },
+  {
+    "kind": "stay",
+    "name": "Mixt Apartelle and Restobar",
+    "town": "torrijos",
+    "lat": 13.32061,
+    "lon": 122.08516,
+    "source": "https://www.marinduqueguide.com/places/mixt-apartelle"
+  },
+  {
+    "kind": "shop",
+    "name": "Renato’s Bukayo Delicacy",
+    "town": "torrijos",
+    "lat": 13.31354,
+    "lon": 122.05533,
+    "source": "https://www.marinduqueguide.com/places/renatos-bukayo-delicacy"
+  },
+  {
+    "kind": "stay",
+    "name": "Rendezvous Beach Resort",
+    "town": "torrijos",
+    "lat": 13.32622,
+    "lon": 122.09948,
+    "source": "https://www.marinduqueguide.com/places/rendezvous-beach-resort"
+  },
+  {
+    "kind": "stay",
+    "name": "SARA Resort & Cabanas",
+    "town": "torrijos",
+    "lat": 13.32583,
+    "lon": 122.09801,
+    "source": "https://www.marinduqueguide.com/places/sara-resort-and-cabanas"
+  },
+  {
+    "kind": "stay",
+    "name": "Tanawin Cafe and Glamping",
+    "town": "torrijos",
+    "lat": 13.36708,
+    "lon": 122.0807,
+    "source": "https://www.marinduqueguide.com/places/cafe-tanawin-glamping"
+  },
+  {
+    "kind": "visit",
+    "name": "Torrijos Tunnel of Lights",
+    "town": "torrijos",
+    "lat": 13.32087,
+    "lon": 122.08577,
+    "source": "https://www.marinduqueguide.com/places/torrijos-tunnel-of-lights"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Briones Homestay",
+    "town": "torrijos",
+    "lat": 13.32617,
+    "lon": 122.09889,
+    "source": "https://www.marinduqueguide.com/places/villa-briones-homestay",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Sunrise Inn",
+    "town": "torrijos",
+    "lat": 13.31882,
+    "lon": 122.08497,
+    "source": "https://www.marinduqueguide.com/places/villa-sunrise-inn"
+  },
+  {
+    "kind": "church",
+    "name": "Boac Unida Church",
+    "town": "boac",
+    "barangay": "Isok II Pob.",
+    "source": "https://www.facebook.com/113681070770606"
+  },
+  {
+    "kind": "church",
+    "name": "Dambana ng Mahal na Birhen ng Biglang Awa",
+    "town": "boac",
+    "lat": 13.44829,
+    "lon": 121.84335,
+    "source": "https://www.facebook.com/101098601594065",
+    "approximate": true
+  },
+  {
+    "kind": "church",
+    "name": "COG TM Centerpoint",
+    "town": "buenavista",
+    "lat": 13.23995,
+    "lon": 121.99219,
+    "source": "https://www.facebook.com/100774241627613",
+    "approximate": true
+  },
+  {
+    "kind": "church",
+    "name": "Dawis Catholic Church",
+    "town": "gasan",
+    "barangay": "Dawis",
+    "source": "https://www.facebook.com/1749887295037725"
+  },
+  {
+    "kind": "church",
+    "name": "Philippine Independent Church, Gasan",
+    "town": "gasan",
+    "lat": 13.32373,
+    "lon": 121.8465,
+    "source": "https://www.facebook.com/148008665919028",
+    "approximate": true
+  },
+  {
+    "kind": "church",
+    "name": "Pinggan Catholic Church",
+    "town": "gasan",
+    "lat": 13.28043,
+    "lon": 121.88232,
+    "source": "https://www.facebook.com/436071370070781",
+    "approximate": true
+  },
+  {
+    "kind": "church",
+    "name": "Chapel of St. Paul the Apostle",
+    "town": "torrijos",
+    "barangay": "Malinao",
+    "source": "https://www.facebook.com/111007475405724"
+  },
+  {
+    "kind": "church",
+    "name": "Makawayan Catholic Chapel",
+    "town": "torrijos",
+    "lat": 13.26539,
+    "lon": 122.04236,
+    "source": "https://www.facebook.com/1667344236908822",
+    "approximate": true
+  },
+  {
+    "kind": "church",
+    "name": "Torrijos Gospel Church",
+    "town": "torrijos",
+    "lat": 13.32256,
+    "lon": 122.08897,
+    "source": "https://www.facebook.com/412338745298486",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "D’Treehouse Food Park",
+    "town": "boac",
+    "barangay": "Tanza",
+    "source": "https://www.facebook.com/118976364518637"
+  },
+  {
+    "kind": "food",
+    "name": "Darckylocks Café",
+    "town": "boac",
+    "lat": 13.44912,
+    "lon": 121.83695,
+    "source": "https://www.facebook.com/282203929365501",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Dayo",
+    "town": "boac",
+    "lat": 13.46611,
+    "lon": 121.82669,
+    "source": "https://www.facebook.com/100601008572109",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "HOA Tahiti Shore Tiki Bar",
+    "town": "boac",
+    "lat": 13.47319,
+    "lon": 121.82917,
+    "source": "https://www.facebook.com/107905082067810",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Hale ‘ai Island Café",
+    "town": "boac",
+    "barangay": "Santol",
+    "source": "https://www.facebook.com/176889050547663"
+  },
+  {
+    "kind": "food",
+    "name": "KANTO MEZA",
+    "town": "boac",
+    "lat": 13.45538,
+    "lon": 121.82435,
+    "source": "https://www.facebook.com/114637307921276",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Kkopi Tea",
+    "town": "boac",
+    "lat": 13.44888,
+    "lon": 121.83918,
+    "source": "https://www.facebook.com/106508425357695",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "La Concha Too Restaurant",
+    "town": "boac",
+    "lat": 13.44779,
+    "lon": 121.83946,
+    "source": "https://www.facebook.com/511387728970268",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Mango 8 Sesh",
+    "town": "boac",
+    "lat": 13.44888,
+    "lon": 121.83919,
+    "source": "https://www.facebook.com/102555799099746",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Maria’s Cafe Boac",
+    "town": "boac",
+    "barangay": "Mercado",
+    "source": "https://www.facebook.com/101216305702720"
+  },
+  {
+    "kind": "food",
+    "name": "MielTea Milktea Corner",
+    "town": "boac",
+    "barangay": "Santol",
+    "source": "https://www.facebook.com/104335754393493"
+  },
+  {
+    "kind": "food",
+    "name": "Nipa Hut Grill and Restaurant",
+    "town": "boac",
+    "barangay": "Tanza",
+    "source": "https://www.facebook.com/598845449988827"
+  },
+  {
+    "kind": "food",
+    "name": "Slaughter’s Sizzling House",
+    "town": "boac",
+    "barangay": "Tanza",
+    "source": "https://www.facebook.com/107631188400847"
+  },
+  {
+    "kind": "food",
+    "name": "Takoshima Boac Marinduque",
+    "town": "boac",
+    "barangay": "San Miguel",
+    "source": "https://www.facebook.com/106845518734323"
+  },
+  {
+    "kind": "food",
+    "name": "Tambayan sa Curba Cafe",
+    "town": "boac",
+    "lat": 13.44868,
+    "lon": 121.83949,
+    "source": "https://www.facebook.com/1269362173184925",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Uncle Bhougs",
+    "town": "boac",
+    "lat": 13.44854,
+    "lon": 121.83828,
+    "source": "https://www.facebook.com/557313834650700",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Uncle Reymel 24-Hours Eat Out Restaurant",
+    "town": "boac",
+    "lat": 13.44687,
+    "lon": 121.83853,
+    "source": "https://www.facebook.com/202248990357052",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Café Señorita",
+    "town": "buenavista",
+    "lat": 13.25424,
+    "lon": 121.94264,
+    "source": "https://www.facebook.com/105071128416643",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Goods Food Hub - Buenavista Branch",
+    "town": "buenavista",
+    "lat": 13.2544,
+    "lon": 121.94186,
+    "source": "https://www.facebook.com/108499572159793",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "King Owen’s Grill and Restaurant",
+    "town": "buenavista",
+    "lat": 13.25625,
+    "lon": 121.94373,
+    "source": "https://www.facebook.com/145009368703175",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Krisha’s Tapsilogan",
+    "town": "buenavista",
+    "lat": 13.25871,
+    "lon": 121.92993,
+    "source": "https://www.facebook.com/2851995501693312",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Daungan Restaurant",
+    "town": "gasan",
+    "barangay": "Bacongbacong",
+    "source": "https://www.facebook.com/101425229321448"
+  },
+  {
+    "kind": "food",
+    "name": "El Capitan Restaurant and Catering Services",
+    "town": "gasan",
+    "lat": 13.33435,
+    "lon": 121.8401,
+    "source": "https://www.facebook.com/103580258182119",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "F&C Chillin Spot Bistro",
+    "town": "gasan",
+    "barangay": "Dili",
+    "source": "https://www.facebook.com/101987671642423"
+  },
+  {
+    "kind": "food",
+    "name": "Footragi’z Garden Foodhub",
+    "town": "gasan",
+    "lat": 13.32689,
+    "lon": 121.84672,
+    "source": "https://www.facebook.com/107499625590394",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Ziah’s Cafe",
+    "town": "gasan",
+    "lat": 13.33359,
+    "lon": 121.84081,
+    "source": "https://www.facebook.com/104899065504275",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Crozz Pares",
+    "town": "mogpog",
+    "lat": 13.47797,
+    "lon": 121.85684,
+    "source": "https://www.facebook.com/148181755045567",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Ka-Beach Resto Bar",
+    "town": "mogpog",
+    "barangay": "Capayang",
+    "source": "https://www.facebook.com/102891201553068"
+  },
+  {
+    "kind": "food",
+    "name": "Kanto Ramen",
+    "town": "mogpog",
+    "barangay": "Ino",
+    "source": "https://www.facebook.com/100903182974880"
+  },
+  {
+    "kind": "food",
+    "name": "Kapenara",
+    "town": "mogpog",
+    "lat": 13.52913,
+    "lon": 121.86842,
+    "source": "https://www.facebook.com/119349254392819",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Las Hermanas",
+    "town": "mogpog",
+    "barangay": "Dulong Bayan",
+    "source": "https://www.facebook.com/109169097912845"
+  },
+  {
+    "kind": "food",
+    "name": "Marinduque Delicacies",
+    "town": "mogpog",
+    "barangay": "Gitnang Bayan",
+    "source": "https://www.facebook.com/1606684496102784"
+  },
+  {
+    "kind": "food",
+    "name": "Panaderia De Mogpog",
+    "town": "mogpog",
+    "barangay": "Gitnang Bayan",
+    "source": "https://www.facebook.com/107571657247792"
+  },
+  {
+    "kind": "food",
+    "name": "Pares Queen",
+    "town": "mogpog",
+    "lat": 13.47301,
+    "lon": 121.87388,
+    "source": "https://www.facebook.com/105136405591933",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Sitio Cafe",
+    "town": "mogpog",
+    "barangay": "Gitnang Bayan",
+    "source": "https://www.facebook.com/103909278250146"
+  },
+  {
+    "kind": "food",
+    "name": "Tambayan Home Resto",
+    "town": "mogpog",
+    "lat": 13.5275,
+    "lon": 121.86873,
+    "source": "https://www.facebook.com/105215948654033",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Brewista Coffee PH",
+    "town": "santa-cruz",
+    "lat": 13.47628,
+    "lon": 122.02756,
+    "source": "https://www.facebook.com/102247038190492",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Cocotime Milktea Shop",
+    "town": "santa-cruz",
+    "lat": 13.47735,
+    "lon": 122.02754,
+    "source": "https://www.instagram.com/cocotime_milktea/",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Hot Chick Boy",
+    "town": "santa-cruz",
+    "lat": 13.47505,
+    "lon": 122.02895,
+    "source": "https://www.facebook.com/105746037562118",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Kuya Mike’s",
+    "town": "santa-cruz",
+    "barangay": "Napo",
+    "source": "https://www.facebook.com/1819576331420795"
+  },
+  {
+    "kind": "food",
+    "name": "Pethju’s FoodHouse",
+    "town": "santa-cruz",
+    "barangay": "Lapu-lapu Pob.",
+    "source": "https://www.facebook.com/349307511593270"
+  },
+  {
+    "kind": "food",
+    "name": "Restau D’ Rusti",
+    "town": "santa-cruz",
+    "lat": 13.47483,
+    "lon": 122.02758,
+    "source": "https://www.facebook.com/586212894722264",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Ridian’s Food House",
+    "town": "santa-cruz",
+    "lat": 13.49047,
+    "lon": 122.00877,
+    "source": "https://www.facebook.com/103181954921833",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Roby’s Bakeshoppe",
+    "town": "santa-cruz",
+    "lat": 13.47686,
+    "lon": 122.02789,
+    "source": "https://www.facebook.com/560139251142079",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Stoked",
+    "town": "santa-cruz",
+    "barangay": "Maharlika Pob.",
+    "source": "https://www.facebook.com/112200870568401"
+  },
+  {
+    "kind": "food",
+    "name": "BakeBoss Cafe",
+    "town": "torrijos",
+    "lat": 13.2679,
+    "lon": 122.04254,
+    "source": "https://www.facebook.com/108133618002118",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Juan Cafe, Cabuyo",
+    "town": "torrijos",
+    "barangay": "Cabuyo",
+    "source": "https://www.facebook.com/106241774144974"
+  },
+  {
+    "kind": "food",
+    "name": "LugawJuan",
+    "town": "torrijos",
+    "lat": 13.27709,
+    "lon": 122.01183,
+    "source": "https://www.facebook.com/1651868331610859",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Maria’s Cafe Torrijos",
+    "town": "torrijos",
+    "lat": 13.31916,
+    "lon": 122.08418,
+    "source": "https://www.facebook.com/110738967957836",
+    "approximate": true
+  },
+  {
+    "kind": "food",
+    "name": "Maria’s Cafe, Malibago",
+    "town": "torrijos",
+    "barangay": "Malibago",
+    "source": "https://www.facebook.com/107945444816488"
+  },
+  {
+    "kind": "food",
+    "name": "Shientea Milk Tea",
+    "town": "torrijos",
+    "lat": 13.3946,
+    "lon": 122.10601,
+    "source": "https://www.facebook.com/103783754876368",
+    "approximate": true
+  },
+  {
+    "kind": "fuel",
+    "name": "D’ Blessed Gasoline Station",
+    "town": "boac",
+    "lat": 13.44891,
+    "lon": 121.83206,
+    "source": "https://www.facebook.com/103204839000801",
+    "approximate": true
+  },
+  {
+    "kind": "fuel",
+    "name": "Riverside Gasoline Station",
+    "town": "boac",
+    "barangay": "Santol",
+    "source": "https://www.facebook.com/941680595700325"
+  },
+  {
+    "kind": "fuel",
+    "name": "Fuel-Point Gas Station",
+    "town": "buenavista",
+    "barangay": "Tungib-Lipata",
+    "source": "https://www.facebook.com/215733251622251"
+  },
+  {
+    "kind": "fuel",
+    "name": "DJ Gasoline Station",
+    "town": "mogpog",
+    "lat": 13.49399,
+    "lon": 121.85521,
+    "source": "https://www.facebook.com/104872391614041",
+    "approximate": true
+  },
+  {
+    "kind": "fuel",
+    "name": "TotalEnergies",
+    "town": "santa-cruz",
+    "barangay": "Maharlika Pob.",
+    "source": "https://overturemaps.org/"
+  },
+  {
+    "kind": "health",
+    "name": "Alipio Ultrasound Clinic",
+    "town": "boac",
+    "barangay": "Santol",
+    "source": "https://www.facebook.com/275229224327562"
+  },
+  {
+    "kind": "health",
+    "name": "Isentro Medical Clinic",
+    "town": "boac",
+    "barangay": "Santol",
+    "source": "https://www.facebook.com/998862466643898"
+  },
+  {
+    "kind": "health",
+    "name": "Lazarus Medical and Diagnostic Clinic",
+    "town": "boac",
+    "lat": 13.44809,
+    "lon": 121.8385,
+    "source": "https://www.facebook.com/504208612776526",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Marinduque Clinique",
+    "town": "boac",
+    "barangay": "Balaring",
+    "source": "https://www.facebook.com/101408392622722"
+  },
+  {
+    "kind": "health",
+    "name": "Marinduque Public Dental Health",
+    "town": "boac",
+    "lat": 13.44871,
+    "lon": 121.83624,
+    "source": "https://www.facebook.com/MarinduquePublicDental/?ref=pages_you_manage",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Precision Diagnostics and Medical Clinic",
+    "town": "boac",
+    "lat": 13.44873,
+    "lon": 121.84018,
+    "source": "https://www.facebook.com/267007933680548",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Ancheta Medical Clinic",
+    "town": "mogpog",
+    "lat": 13.46976,
+    "lon": 121.86366,
+    "source": "https://www.facebook.com/110831138512988",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Kamandugan Health Center",
+    "town": "santa-cruz",
+    "lat": 13.50786,
+    "lon": 121.99387,
+    "source": "https://www.facebook.com/866485373694785",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Lusok Health Center",
+    "town": "santa-cruz",
+    "barangay": "Lusok",
+    "source": "https://www.facebook.com/320874321943460"
+  },
+  {
+    "kind": "health",
+    "name": "Raissa’s Pharmacy and General Merchandise",
+    "town": "santa-cruz",
+    "lat": 13.47613,
+    "lon": 122.02856,
+    "source": "https://www.facebook.com/1617537378507374",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Zaratan’s Pediatricare Clinic",
+    "town": "santa-cruz",
+    "lat": 13.47753,
+    "lon": 122.02777,
+    "source": "https://www.facebook.com/1008031872740837",
+    "approximate": true
+  },
+  {
+    "kind": "health",
+    "name": "Smile Dental Clinic - Torrijos Branch",
+    "town": "torrijos",
+    "lat": 13.32127,
+    "lon": 122.08557,
+    "source": "https://www.facebook.com/108513734890924",
+    "approximate": true
+  },
+  {
+    "kind": "money",
+    "name": "CARD Bank",
+    "town": "gasan",
+    "lat": 13.32684,
+    "lon": 121.84698,
+    "source": "https://www.facebook.com/316205348793904",
+    "approximate": true
+  },
+  {
+    "kind": "money",
+    "name": "Melchi Pawnshop",
+    "town": "santa-cruz",
+    "lat": 13.47558,
+    "lon": 122.02889,
+    "source": "https://www.facebook.com/100964899209782",
+    "approximate": true
+  },
+  {
+    "kind": "money",
+    "name": "PNB Santa Cruz",
+    "town": "santa-cruz",
+    "lat": 13.47687,
+    "lon": 122.02808,
+    "source": "https://www.facebook.com/247413325418140",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "BIR Boac",
+    "town": "boac",
+    "lat": 13.44873,
+    "lon": 121.84001,
+    "source": "https://www.bir.gov.ph/",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Bantad Barangay Hall",
+    "town": "boac",
+    "barangay": "Bantad",
+    "source": "https://www.facebook.com/1977920775764448"
+  },
+  {
+    "kind": "office",
+    "name": "Boac Municipal Agriculture Office",
+    "town": "boac",
+    "barangay": "Tabi",
+    "source": "https://www.facebook.com/107472852138753"
+  },
+  {
+    "kind": "office",
+    "name": "Boac Diesel Power Plant",
+    "town": "boac",
+    "lat": 13.45605,
+    "lon": 121.84848,
+    "source": "https://www.facebook.com/113102513794037",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Apitong Barangay Hall",
+    "town": "boac",
+    "barangay": "Apitong",
+    "source": "https://www.facebook.com/1204509419710954"
+  },
+  {
+    "kind": "office",
+    "name": "Balogo Barangay Hall",
+    "town": "boac",
+    "lat": 13.46613,
+    "lon": 121.82613,
+    "source": "https://www.facebook.com/2124636710955582",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Cawit Barangay Hall",
+    "town": "boac",
+    "lat": 13.38271,
+    "lon": 121.83724,
+    "source": "https://www.facebook.com/342897653249078",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Mercado Barangay Hall",
+    "town": "boac",
+    "lat": 13.44747,
+    "lon": 121.83734,
+    "source": "https://www.facebook.com/1993730440735775",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Tabigue Barangay Hall",
+    "town": "boac",
+    "barangay": "Tabigue",
+    "source": "https://www.facebook.com/2310943085846830"
+  },
+  {
+    "kind": "office",
+    "name": "Comelec Boac",
+    "town": "boac",
+    "lat": 13.44686,
+    "lon": 121.84147,
+    "source": "https://www.facebook.com/102411701908998",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "DICT Mimaropa - Marinduque",
+    "town": "boac",
+    "barangay": "Bangbangalon",
+    "source": "https://dict.gov.ph/"
+  },
+  {
+    "kind": "office",
+    "name": "PESO Marinduque (LMD)",
+    "town": "boac",
+    "lat": 13.44325,
+    "lon": 121.82744,
+    "source": "https://www.facebook.com/638229779941756",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Boac Market Office",
+    "town": "boac",
+    "lat": 13.44768,
+    "lon": 121.8381,
+    "source": "https://www.facebook.com/1961136980775660",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "National Food Authority (NFA)",
+    "town": "boac",
+    "lat": 13.43775,
+    "lon": 121.81754,
+    "source": "https://www.facebook.com/195157141380690",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Negosyo Center Boac",
+    "town": "boac",
+    "barangay": "Isok I",
+    "source": "https://www.facebook.com/105187230960045"
+  },
+  {
+    "kind": "office",
+    "name": "PSWDO Marinduque",
+    "town": "boac",
+    "barangay": "Santol",
+    "source": "https://www.facebook.com/106983354968794"
+  },
+  {
+    "kind": "office",
+    "name": "Philippine Statistics Authority - Marinduque",
+    "town": "boac",
+    "barangay": "Tampus",
+    "source": "https://sites.google.com/psa.gov.ph/psa-marinduquepso/for-public"
+  },
+  {
+    "kind": "office",
+    "name": "Provincial Government of Marinduque, HRMO",
+    "town": "boac",
+    "lat": 13.44312,
+    "lon": 121.82715,
+    "source": "https://www.facebook.com/101300132413003",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Bahi Barangay Hall",
+    "town": "gasan",
+    "lat": 13.36749,
+    "lon": 121.82752,
+    "source": "https://www.facebook.com/294435840986083",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Tiguion Barangay Hall",
+    "town": "gasan",
+    "lat": 13.33508,
+    "lon": 121.86082,
+    "source": "https://www.facebook.com/326536104709563",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Municipal Trial Court of Gasan",
+    "town": "gasan",
+    "lat": 13.32588,
+    "lon": 121.84633,
+    "source": "https://www.facebook.com/1039018546231268",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Anapog-Sibucao Barangay Hall",
+    "town": "mogpog",
+    "lat": 13.46824,
+    "lon": 121.8574,
+    "source": "https://www.facebook.com/1789399171162026",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Villa Mendez Barangay Hall",
+    "town": "mogpog",
+    "barangay": "Villa Mendez",
+    "source": "https://www.facebook.com/372760033339737"
+  },
+  {
+    "kind": "office",
+    "name": "Malusak Barangay Hall",
+    "town": "mogpog",
+    "lat": 13.47631,
+    "lon": 121.90176,
+    "source": "https://www.facebook.com/441624772879120",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Philippine Ports Authority, Balanacan",
+    "town": "mogpog",
+    "lat": 13.53423,
+    "lon": 121.86465,
+    "source": "https://www.facebook.com/419572485242482",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Baguidbirin Barangay Hall",
+    "town": "santa-cruz",
+    "lat": 13.45219,
+    "lon": 122.04696,
+    "source": "https://www.facebook.com/2351730178405514",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Morales Barangay Hall",
+    "town": "santa-cruz",
+    "lat": 13.46002,
+    "lon": 122.10181,
+    "source": "https://www.facebook.com/845068185846435",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Maharlika Multi-Purpose Hall",
+    "town": "santa-cruz",
+    "lat": 13.47648,
+    "lon": 122.02856,
+    "source": "https://www.facebook.com/157023408092475",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Pag-asa Barangay Hall",
+    "town": "santa-cruz",
+    "lat": 13.47523,
+    "lon": 122.02785,
+    "source": "https://www.facebook.com/439945526579968",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Santa Cruz Municipal Assessor’s Office",
+    "town": "santa-cruz",
+    "lat": 13.47541,
+    "lon": 122.02953,
+    "source": "https://www.facebook.com/721487111245872",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Bayakbakin Barangay Hall",
+    "town": "torrijos",
+    "lat": 13.3282,
+    "lon": 122.0528,
+    "source": "https://www.facebook.com/2292005284374819",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Cagpo Barangay Hall",
+    "town": "torrijos",
+    "lat": 13.34004,
+    "lon": 122.11426,
+    "source": "https://www.facebook.com/300273407591235",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Buangan Barangay Hall",
+    "town": "torrijos",
+    "lat": 13.31177,
+    "lon": 122.06859,
+    "source": "https://www.facebook.com/1838936476432453",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Nangka Barangay Hall",
+    "town": "torrijos",
+    "lat": 13.36648,
+    "lon": 122.04928,
+    "source": "https://www.facebook.com/294368934826403",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Buliasnin Basketball Court",
+    "town": "boac",
+    "lat": 13.46009,
+    "lon": 121.83697,
+    "source": "https://www.facebook.com/306700443197478",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Ihatub Covered Court",
+    "town": "boac",
+    "lat": 13.42559,
+    "lon": 121.82185,
+    "source": "https://www.facebook.com/423522798010166",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Gasan Municipal Covered Court",
+    "town": "gasan",
+    "lat": 13.32401,
+    "lon": 121.84689,
+    "source": "https://www.facebook.com/115518102494578",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Pinggan Covered Court",
+    "town": "gasan",
+    "lat": 13.28107,
+    "lon": 121.87859,
+    "source": "https://www.facebook.com/1694337877249646",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Dolores Covered Court",
+    "town": "santa-cruz",
+    "lat": 13.49174,
+    "lon": 121.9744,
+    "source": "https://www.facebook.com/285015591956069",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Napo Covered Court",
+    "town": "santa-cruz",
+    "lat": 13.43656,
+    "lon": 122.07707,
+    "source": "https://www.facebook.com/274133543219881",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Sta. Cruz Gymnasium",
+    "town": "santa-cruz",
+    "lat": 13.4762,
+    "lon": 122.02758,
+    "source": "https://www.facebook.com/198124317473356",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Tawiran Covered Court",
+    "town": "santa-cruz",
+    "lat": 13.45145,
+    "lon": 122.071,
+    "source": "https://www.facebook.com/674560436048706",
+    "approximate": true
+  },
+  {
+    "kind": "office",
+    "name": "Malinao Covered Court",
+    "town": "torrijos",
+    "lat": 13.38298,
+    "lon": 122.11265,
+    "source": "https://www.facebook.com/116607315555620",
+    "approximate": true
+  },
+  {
+    "kind": "visit",
+    "name": "TLP Beach Camp",
+    "town": "boac",
+    "lat": 13.47326,
+    "lon": 121.8292,
+    "source": "https://www.facebook.com/2070014273235949",
+    "approximate": true
+  },
+  {
+    "kind": "visit",
+    "name": "Aroma Beach, Pinggan",
+    "town": "gasan",
+    "barangay": "Pinggan",
+    "source": "https://www.facebook.com/221138308069276"
+  },
+  {
+    "kind": "visit",
+    "name": "Blue Castle Beach",
+    "town": "gasan",
+    "barangay": "Banuyo",
+    "source": "https://www.facebook.com/224207904269528"
+  },
+  {
+    "kind": "visit",
+    "name": "Padre Emong Beach",
+    "town": "gasan",
+    "barangay": "Dawis",
+    "source": "https://www.facebook.com/244423732831829"
+  },
+  {
+    "kind": "visit",
+    "name": "Guingona Park",
+    "town": "gasan",
+    "lat": 13.32573,
+    "lon": 121.84635,
+    "source": "https://www.facebook.com/125585240904864",
+    "approximate": true
+  },
+  {
+    "kind": "visit",
+    "name": "Bagtasan Beach",
+    "town": "mogpog",
+    "lat": 13.52793,
+    "lon": 121.86742,
+    "source": "https://www.facebook.com/106773284501318",
+    "approximate": true
+  },
+  {
+    "kind": "visit",
+    "name": "Dapdap Beach",
+    "town": "santa-cruz",
+    "lat": 13.44985,
+    "lon": 122.12808,
+    "source": "https://www.facebook.com/2322785661332580",
+    "approximate": true
+  },
+  {
+    "kind": "visit",
+    "name": "Del Mundo Beach",
+    "town": "torrijos",
+    "barangay": "Cagpo",
+    "source": "https://www.facebook.com/856392317740092"
+  },
+  {
+    "kind": "visit",
+    "name": "Freedom Park",
+    "town": "torrijos",
+    "lat": 13.31821,
+    "lon": 122.08844,
+    "source": "https://www.facebook.com/647817981899640",
+    "approximate": true
+  },
+  {
+    "kind": "visit",
+    "name": "Luneta Park",
+    "town": "torrijos",
+    "lat": 13.31862,
+    "lon": 122.08759,
+    "source": "https://www.facebook.com/1259520604161080",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Everbright International Academy",
+    "town": "boac",
+    "lat": 13.43982,
+    "lon": 121.8214,
+    "source": "https://www.facebook.com/231928427554415",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Little Stars Preschool",
+    "town": "boac",
+    "lat": 13.446,
+    "lon": 121.84074,
+    "source": "https://www.littlestars.org",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Lumawig Learning Institute",
+    "town": "boac",
+    "lat": 13.38187,
+    "lon": 121.82504,
+    "source": "https://www.facebook.com/115983081438148",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "MarSU College of Environmental Studies",
+    "town": "boac",
+    "lat": 13.45326,
+    "lon": 121.8438,
+    "source": "https://sites.google.com/mscmarinduque.edu.ph/marsu-ces/about-us?authuser=0",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Mercado Day Care Center",
+    "town": "boac",
+    "lat": 13.44747,
+    "lon": 121.83734,
+    "source": "https://www.facebook.com/330398284334755",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Minido Preschool",
+    "town": "boac",
+    "lat": 13.44652,
+    "lon": 121.83887,
+    "source": "https://www.facebook.com/1808061816112360",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Holy Child Learning Center",
+    "town": "buenavista",
+    "lat": 13.25487,
+    "lon": 121.94238,
+    "source": "https://www.facebook.com/332561100526420",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque Victorians College",
+    "town": "buenavista",
+    "lat": 13.25367,
+    "lon": 121.94379,
+    "source": "https://www.facebook.com/198328293542162",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Cerca La Playa Learning Center Inc.",
+    "town": "gasan",
+    "lat": 13.33173,
+    "lon": 121.84176,
+    "source": "https://www.facebook.com/648172531861762",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Dawis Daycare Center",
+    "town": "gasan",
+    "barangay": "Dawis",
+    "source": "https://www.facebook.com/1201920769981736"
+  },
+  {
+    "kind": "school",
+    "name": "Eagle Air Academy Inc.",
+    "town": "gasan",
+    "lat": 13.35937,
+    "lon": 121.82793,
+    "source": "https://www.eagleairacademyinc.net/",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque Christian Academy",
+    "town": "gasan",
+    "lat": 13.28396,
+    "lon": 121.89008,
+    "source": "https://www.facebook.com/161857013873601",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Marinduque Midwest College",
+    "town": "gasan",
+    "lat": 13.32963,
+    "lon": 121.84476,
+    "source": "https://www.facebook.com/1473410122961762",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "St. Bernard Of Clairvaux Parochial School",
+    "town": "gasan",
+    "lat": 13.32287,
+    "lon": 121.84795,
+    "source": "https://www.facebook.com/354273054439371",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Mogpog International Culinary School",
+    "town": "mogpog",
+    "lat": 13.47745,
+    "lon": 121.85843,
+    "source": "https://www.facebook.com/250367028854574",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Escuela de Gratia Plena",
+    "town": "santa-cruz",
+    "lat": 13.47696,
+    "lon": 122.02711,
+    "source": "https://www.facebook.com/450111755091914",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Holy Infant Parochial School",
+    "town": "santa-cruz",
+    "lat": 13.47605,
+    "lon": 122.02774,
+    "source": "https://www.facebook.com/976258392397512",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "SCGC Learning Center",
+    "town": "santa-cruz",
+    "lat": 13.47649,
+    "lon": 122.02746,
+    "source": "https://www.facebook.com/476783939144382",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "MarSU College of Agriculture",
+    "town": "torrijos",
+    "lat": 13.32987,
+    "lon": 122.09974,
+    "source": "https://www.facebook.com/107998445610294",
+    "approximate": true
+  },
+  {
+    "kind": "school",
+    "name": "Our Mother of Perpetual Succor Academy",
+    "town": "torrijos",
+    "lat": 13.31963,
+    "lon": 122.08524,
+    "source": "https://www.facebook.com/108833659147484",
+    "approximate": true
+  },
+  {
+    "kind": "shop",
+    "name": "Corben MiniMart",
+    "town": "boac",
+    "barangay": "Isok I",
+    "source": "https://www.facebook.com/116267603087784"
+  },
+  {
+    "kind": "shop",
+    "name": "RJS Aqua Grocer KING",
+    "town": "boac",
+    "barangay": "Isok I",
+    "source": "https://www.facebook.com/635423093180967"
+  },
+  {
+    "kind": "shop",
+    "name": "Nunez Hardware and General Merchandise",
+    "town": "gasan",
+    "lat": 13.36733,
+    "lon": 121.82749,
+    "source": "https://www.facebook.com/247598649045459",
+    "approximate": true
+  },
+  {
+    "kind": "shop",
+    "name": "Bullido Convenience Store",
+    "town": "mogpog",
+    "lat": 13.47806,
+    "lon": 121.85654,
+    "source": "https://www.facebook.com/503990256123822",
+    "approximate": true
+  },
+  {
+    "kind": "shop",
+    "name": "Edna Mingi Store",
+    "town": "mogpog",
+    "barangay": "Laon",
+    "source": "https://www.facebook.com/110759394599034"
+  },
+  {
+    "kind": "shop",
+    "name": "J.Y.J Outlet Store",
+    "town": "mogpog",
+    "barangay": "Gitnang Bayan",
+    "source": "https://www.facebook.com/111656747043672"
+  },
+  {
+    "kind": "shop",
+    "name": "Samu’t Samo General Merchandise",
+    "town": "mogpog",
+    "barangay": "Market Site",
+    "source": "https://www.facebook.com/101759044509695"
+  },
+  {
+    "kind": "shop",
+    "name": "Cipriano’s Convenience Store",
+    "town": "santa-cruz",
+    "lat": 13.47798,
+    "lon": 122.02846,
+    "source": "https://www.facebook.com/103488698660454",
+    "approximate": true
+  },
+  {
+    "kind": "shop",
+    "name": "Star Honda",
+    "town": "santa-cruz",
+    "lat": 13.47809,
+    "lon": 122.02852,
+    "source": "https://www.facebook.com/motorcentral.stacruz",
+    "approximate": true
+  },
+  {
+    "kind": "shop",
+    "name": "2-Eleven Consumer’s Store",
+    "town": "torrijos",
+    "lat": 13.32079,
+    "lon": 122.08543,
+    "source": "https://www.facebook.com/105946314470752",
+    "approximate": true
+  },
+  {
+    "kind": "shop",
+    "name": "Matuyatuya Market",
+    "town": "torrijos",
+    "lat": 13.39456,
+    "lon": 122.10607,
+    "source": "https://www.facebook.com/2322649144613274",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Balay sa Isok",
+    "town": "boac",
+    "lat": 13.44531,
+    "lon": 121.84282,
+    "source": "https://www.facebook.com/275860593296030",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Camp Amoingon",
+    "town": "boac",
+    "lat": 13.39877,
+    "lon": 121.82549,
+    "source": "https://www.facebook.com/353182578583694",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Casa Elisea",
+    "town": "boac",
+    "lat": 13.38994,
+    "lon": 121.8264,
+    "source": "https://www.facebook.com/105395045574388",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Casita de Flocerfida",
+    "town": "boac",
+    "lat": 13.42593,
+    "lon": 121.82184,
+    "source": "https://www.facebook.com/109459615061156",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Chateau Du Mer",
+    "town": "boac",
+    "lat": 13.39599,
+    "lon": 121.82495,
+    "source": "https://www.facebook.com/107506882640637",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Kastilyo Inn",
+    "town": "boac",
+    "barangay": "Caganhao",
+    "source": "https://www.facebook.com/904882086261082"
+  },
+  {
+    "kind": "stay",
+    "name": "Villa Florentina New Wave Resort",
+    "town": "boac",
+    "lat": 13.46641,
+    "lon": 121.8324,
+    "source": "https://www.facebook.com/176799448840494",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Rosa’s Transient House",
+    "town": "gasan",
+    "lat": 13.29552,
+    "lon": 121.85989,
+    "source": "https://www.facebook.com/261856810345810",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Marketpoint Hotel",
+    "town": "mogpog",
+    "barangay": "Mendez",
+    "source": "https://www.facebook.com/110436048803536"
+  },
+  {
+    "kind": "stay",
+    "name": "Wawa Village, Balanacan Mogpog",
+    "town": "mogpog",
+    "lat": 13.52946,
+    "lon": 121.86833,
+    "source": "https://www.facebook.com/149867335160725",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Fun Island Regencias Hotel and Resort",
+    "town": "santa-cruz",
+    "lat": 13.48414,
+    "lon": 122.01876,
+    "source": "https://www.facebook.com/1895075340813161",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Poland Beach Resort and Lagoon Adventure",
+    "town": "santa-cruz",
+    "barangay": "Polo",
+    "source": "https://www.facebook.com/871609969898157"
+  },
+  {
+    "kind": "stay",
+    "name": "R Hotel Centro",
+    "town": "santa-cruz",
+    "lat": 13.47694,
+    "lon": 122.02805,
+    "source": "https://www.facebook.com/853260728189454",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Amara Resort and Villas",
+    "town": "torrijos",
+    "lat": 13.32698,
+    "lon": 122.10057,
+    "source": "https://www.facebook.com/110010405179368",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Beach Escape",
+    "town": "torrijos",
+    "lat": 13.33977,
+    "lon": 122.11469,
+    "source": "https://www.facebook.com/166028543424502",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Bienvenido de Torrijos",
+    "town": "torrijos",
+    "lat": 13.32987,
+    "lon": 122.09974,
+    "source": "https://bienvenidodetorrijostravellersinn.simdif.com/page-11131532.html",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Casa Maria",
+    "town": "torrijos",
+    "lat": 13.33977,
+    "lon": 122.11469,
+    "source": "https://www.facebook.com/106496525801279",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Coco Beach",
+    "town": "torrijos",
+    "lat": 13.32987,
+    "lon": 122.09974,
+    "source": "https://www.facebook.com/1079819555212304",
+    "approximate": true
+  },
+  {
+    "kind": "stay",
+    "name": "Marina Duke Beach Resort",
+    "town": "torrijos",
+    "barangay": "Poctoy",
+    "source": "https://www.facebook.com/1630972087156255"
+  },
+  {
+    "kind": "stay",
+    "name": "Paquito’s Transient House",
+    "town": "torrijos",
+    "barangay": "Malibago",
+    "source": "https://www.facebook.com/101602452605828"
+  },
+  {
+    "kind": "stay",
+    "name": "WOW Hanep White Beach Resort",
+    "town": "torrijos",
+    "barangay": "Poctoy",
+    "source": "https://www.facebook.com/1707464869510695"
   }
 ]

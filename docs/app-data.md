@@ -43,7 +43,8 @@ by itself. There is no app update and no deploy.
   `hospital`, `health`, `school`, `church`, `money`, `fuel`, `terminal`, `port` or
   `transport`. Never a new word: older apps would refuse the whole file.
 - **`"approximate": true`**: add it when you are not sure of the exact spot. The app says so.
-- **`source`**: the page of the place or its office. Do not copy lists from Google Maps.
+- **`source`**: the page of the place or its office. Do not copy lists from Google Maps
+  itself: take the page of the place, or a local directory that tells about it.
 - Never add a private home, also when it is mapped as a guest house.
 - For an island or a spot far from land, also add `"town": "mogpog"`.
 
