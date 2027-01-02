@@ -10,7 +10,7 @@ All residents who want timely typhoon, flood, and other hazard warnings for Mari
 
 - **PDRRMO Marinduque Official** — [facebook.com/PDRRMOMarinduqueOfficial](https://facebook.com/PDRRMOMarinduqueOfficial). Provincial advisories, bulletins, and preparedness information. Office: 0968-226-5727 (verify).
 - **Provincial Government of Marinduque** — [marinduque.gov.ph](https://marinduque.gov.ph) and [facebook.com/provincialgovernmentofmarinduque](https://facebook.com/provincialgovernmentofmarinduque).
-- **Your municipality and barangay** — MDRRMO advisories, barangay announcements, and megaphone/bandilyo warnings are the most direct local channel. Santa Cruz MDRRMO: 0920-455-4034 (verify).
+- **Your municipality and barangay** — MDRRMO advisories, barangay announcements, and megaphone/bandilyo warnings are the most direct local channel. Santa Cruz MDRRMO: 0949-996-7911 (verify).
 - **Local radio** — Radyo Natin DZVH 105.7 FM (Boac), DWMD 104.5 FM (Santa Cruz), 100.1 FM (Torrijos), and Radyo Kamalindig DZNS 94.1 FM (community radio).
 - **Marinduque News Network** — online local news.
 

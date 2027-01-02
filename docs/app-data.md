@@ -55,6 +55,15 @@ Phones have the same rule and no box to tick: they refuse a file with that many
 guides or places gone, and then also miss every later correction. So avoid it.
 Replace old guides, or plan a big removal together with an app update.
 
+## When someone reports a mistake
+
+"Report wrong information" in the app opens a form on GitHub. Each report becomes an
+issue with the label `wrong-info`.
+
+1. Check it at the office's own page, or call. Never change a number from a report alone.
+2. Change the file as above, and write the source in `docs/marinduque-facts.md`.
+3. Thank the person in the issue, say what you changed, and close it.
+
 ## When a source changes
 
 The Data Watchdog looks every day at the ferry company's fares. When one changes,

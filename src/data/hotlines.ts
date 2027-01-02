@@ -1,5 +1,5 @@
 // Province-wide emergency lines and public hospitals. Numbers come from public
-// directories and the offices' own posts (checked November 2026); see
+// directories and the offices' own pages (checked January 2027); see
 // docs/marinduque-facts.md. Always show them with a "verify" note.
 
 export interface Hotline {
@@ -35,7 +35,7 @@ export const provincialHotlines: Hotline[] = [
     description: 'Provincial disaster response and rescue, Capitol, Boac',
     number: '0968-226-5727',
     tone: 'default',
-    source: 'https://thedirectory.ph/marinduque/',
+    source: 'https://marinduque.gov.ph/emergency-contacts/',
     checked: '2027-01',
   },
   {
@@ -43,6 +43,8 @@ export const provincialHotlines: Hotline[] = [
     description: 'Local chapter for blood services and relief',
     number: '0917-826-1395',
     tone: 'default',
+    source: 'https://marinduque.gov.ph/emergency-contacts/',
+    checked: '2027-01',
   },
   {
     name: 'MARELCO power outages',
@@ -50,6 +52,8 @@ export const provincialHotlines: Hotline[] = [
       'Marinduque Electric Cooperative, Ihatub, Boac. Landline (042) 332-2266',
     number: '0998-868-2476',
     tone: 'default',
+    source: 'https://marelco.org.ph/contact_us',
+    checked: '2027-01',
   },
 ];
 

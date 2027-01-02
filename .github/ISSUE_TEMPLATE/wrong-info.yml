@@ -1,0 +1,39 @@
+name: I-report ang maling info / Report wrong information
+description: Maling numero, pamasahe, gabay, o lugar sa app o website. A wrong number, fare, guide, or place.
+title: 'Maling info: '
+labels: [wrong-info]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **May emergency? Tumawag sa 911.** Hindi ito binabantayan oras-oras.
+
+        Salamat sa pagtulong! Makikita ng lahat ang report na ito, kaya huwag maglagay ng sariling numero, tirahan, o ibang pribadong detalye. Puwedeng Filipino o English.
+
+        *Emergency? Call 911. This report is public, so leave out private details. Filipino or English is fine.*
+  - type: input
+    id: where
+    attributes:
+      label: Saan mo nakita? / Where is it?
+      description: Halimbawa, Hotlines ng Boac, o pangalan ng gabay.
+      placeholder: Hotlines, Boac
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Ano ang mali? / What is wrong?
+      placeholder: Hindi na gumagana ang numero ng istasyon.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: Ano ang tama? / What is correct?
+      description: Kung alam mo. Kung hindi, iwanang blangko.
+  - type: input
+    id: source
+    attributes:
+      label: Paano mo nalaman? / How do you know?
+      description: Link ng opisyal na page, o kung kailan ka tumawag o pumunta sa opisina. Mas mabilis naming maitatama kapag mayroon nito.
+      placeholder: Tumawag ako sa opisina noong Enero 2

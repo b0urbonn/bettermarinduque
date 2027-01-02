@@ -12,7 +12,7 @@ Families affected by typhoons, floods, fires, or other disasters and emergencies
 - **MSWDO (Municipal Hall)** — municipal relief distribution and cash aid.
 - **PSWDO** — Capitol Compound, Brgy. Santol, Boac, for province-coordinated relief.
 - **DSWD** — **AICS** (Assistance to Individuals in Crisis Situations) can provide cash aid for disaster, medical, and other crises; accessed through the welfare offices.
-- **MDRRMO / PDRRMO** — for evacuation and disaster reporting. PDRRMO: 0968-226-5727; Santa Cruz MDRRMO: 0920-455-4034 (verify before relying; if unreachable, dial 911).
+- **MDRRMO / PDRRMO** — for evacuation and disaster reporting. PDRRMO: 0968-226-5727; Santa Cruz MDRRMO: 0949-996-7911 (verify before relying; if unreachable, dial 911).
 
 ## What to bring
 

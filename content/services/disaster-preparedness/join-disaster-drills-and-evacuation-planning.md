@@ -11,7 +11,7 @@ All residents, schools, businesses, and barangay volunteers who want to join dri
 ## Where to go
 
 - **Marinduque PDRRMO** — Provincial Capitol, Boac. 0968-226-5727; Facebook: [PDRRMO Marinduque Official](https://facebook.com/PDRRMOMarinduqueOfficial).
-- **Your municipal DRRMO** — at the Municipal Hall. Santa Cruz MDRRMO: 0920-455-4034; for other towns, ask at your Municipal Hall.
+- **Your municipal DRRMO** — at the Municipal Hall. Santa Cruz MDRRMO: 0949-996-7911; for other towns, ask at your Municipal Hall.
 - **Your barangay hall** — barangays run their own drills and keep the local evacuation plan.
 
 Numbers come from public directories and office pages (November 2026) — verify before relying on them.

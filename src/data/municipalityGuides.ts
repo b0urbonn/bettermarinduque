@@ -13,17 +13,33 @@ export const localGovernmentDirectory =
 export const electedOfficialsDirectory =
   'https://www.foi.gov.ph/agencies/dilg/list-of-elected-local-officials/';
 
+// Where the phone numbers of the towns below were checked in January 2027. The
+// offices' own lists come first: see docs/marinduque-facts.md.
+export const townNumberSources = [
+  {
+    name: 'Philippine National Police',
+    covers: 'police',
+    url: 'https://pnp.gov.ph/wp-content/uploads/2026/07/PNP-TELEPHONE-DIRECTORY-As-of-JUNE-2026.pdf',
+  },
+  {
+    name: 'Province of Marinduque',
+    covers: 'fire and disaster response',
+    url: provincialWebsite + '/emergency-contacts/',
+  },
+  {
+    name: 'DILG MIMAROPA',
+    covers: 'municipal halls',
+    url: localGovernmentDirectory,
+  },
+];
+
 interface MunicipalityGuide {
   festival: string;
   places: { name: string; description: string; source: string }[];
   municipalOffice: string;
   fireStation: string;
   localResponse: { label: string; number: string };
-  // PNP municipal police station mobile line (directory and station posts).
   police: string;
-  // Page that shows the police number (a directory not run by the government,
-  // checked January 2027). The fire and response numbers have none yet.
-  policeSource?: string;
 }
 
 export const municipalityGuides = {
@@ -48,11 +64,9 @@ export const municipalityGuides = {
     fireStation: '(042) 332-0255',
     localResponse: {
       label: 'Police station landline',
-      number: '(042) 332-0166',
+      number: '(042) 311-1547',
     },
     police: '0998-598-5802',
-    policeSource:
-      'https://police.contactnumbersph.com/boac-municipal-police-station/',
   },
   buenavista: {
     festival: 'Tubaan Festival',
@@ -78,8 +92,6 @@ export const municipalityGuides = {
       number: '0918-441-0544',
     },
     police: '0998-598-5804',
-    policeSource:
-      'https://police.contactnumbersph.com/buenavista-municipal-police-station-2/',
   },
   gasan: {
     festival: 'Gasang-gasang Festival',
@@ -104,8 +116,6 @@ export const municipalityGuides = {
       number: '(042) 332-0833',
     },
     police: '0998-598-5803',
-    policeSource:
-      'https://police.contactnumbersph.com/gasan-municipal-police-station/',
   },
   mogpog: {
     festival: 'Kangga Festival',
@@ -131,8 +141,6 @@ export const municipalityGuides = {
       number: '0917-813-7880',
     },
     police: '0998-598-5807',
-    policeSource:
-      'https://police.contactnumbersph.com/mogpog-municipal-police-station/',
   },
   'santa-cruz': {
     festival: 'Seafood Festival',
@@ -155,11 +163,9 @@ export const municipalityGuides = {
     // MDRRMO emergency hotline as posted by the office (November 2026).
     localResponse: {
       label: 'Municipal disaster response',
-      number: '0920-455-4034',
+      number: '0949-996-7911',
     },
     police: '0998-598-5806',
-    policeSource:
-      'https://police.contactnumbersph.com/sta-cruz-municipal-police-station-3/',
   },
   torrijos: {
     festival: 'Torrijos Festival',
@@ -185,7 +191,5 @@ export const municipalityGuides = {
       number: '0919-523-7119',
     },
     police: '0998-598-5805',
-    policeSource:
-      'https://police.contactnumbersph.com/torrijos-municipal-police-station/',
   },
 } satisfies Record<string, MunicipalityGuide>;

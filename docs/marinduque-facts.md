@@ -148,69 +148,59 @@ Torrijos municipal government mobile: 0908-608-4894 (DILG directory; verify befo
   [Provincial emergency directory](https://marinduque.gov.ph/emergency-contacts/)
 - Marinduque PDRRMO (Provincial Capitol, Boac): 0968-226-5727 (from the office's public
   page listing; verify). Facebook: facebook.com/PDRRMOMarinduqueOfficial
-- PNP municipal police stations (PNP mobile series; directory + station posts, verify):
+- PNP municipal police stations (PNP directory, June 2026):
   Boac 0998-598-5802, Gasan 0998-598-5803, Buenavista 0998-598-5804,
   Torrijos 0998-598-5805, Santa Cruz 0998-598-5806 (confirmed on the station's own posts),
   Mogpog 0998-598-5807.
-- Santa Cruz MDRRMO: 0920-455-4034 (from MDRRMO's public posts; verify).
+- Santa Cruz MDRRMO: 0949-996-7911 (provincial emergency directory). Until January 2027
+  the site showed 0920-455-4034, from MDRRMO's public posts.
 - Boac MDRRMO: no official source found for a number (checked 2027-01-01). One travel
   guide lists one; do not publish it until the office confirms it.
 - MARELCO, Ihatub, Boac: mobile 0998-868-2476, landline (042) 332-2266, Monday to
   Friday, 8 am to 5 pm (checked 2027-01-01). Sources:
   [contact page](https://marelco.org.ph/contact_us),
   [privacy notice](https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf),
-  which lists both as hotlines. The site refuses automated reading, so both numbers
-  were read from search results of those pages: call to confirm. Older directories list
-  (042) 332-1837.
+  which lists both as hotlines. Older directories list (042) 332-1837.
 
 ## Sources of the phone numbers (checked 2027-01-02)
 
-"Opened" means the page was opened and shows that number for that office. No number was
-changed. Most of these pages are directories not run by the government and show no date:
-call the office to be sure.
+Each page was opened in a browser and shows the number for that office. When two
+official lists differ, the office's own list wins, then the province's. A page does not
+prove that someone answers: call the offices before a public release.
 
 - 911: [eGov hotlines](https://ehotlines.e.gov.ph/). 143:
-  [Philippine Red Cross](https://redcross.org.ph/contact-us/). Opened.
-- PDRRMO 0968-226-5727: [TheDirectory.ph](https://thedirectory.ph/marinduque/). Opened.
-- Santa Cruz District Hospital:
-  [ClinicFinder PH](https://www.clinicfinderph.com/clinic/santa-cruz-sta-cruz-district-hospital).
-  Torrijos Municipal Hospital:
-  [MentalHealthPH](https://mentalhealthph.org/directory/listing/torrijos-municipal-hospital/). Opened.
-- Mobile numbers of the six police stations:
-  [Police Stations Philippines](https://police.contactnumbersph.com/category/marinduque/). Opened.
-- Ferry ports: [Starhorse route page](https://starhorse.com.ph/routes/lucena-to-balanacan)
-  shows both numbers. Opened.
-- Not opened, because these sites refuse automated reading: the
-  [provincial emergency directory](https://marinduque.gov.ph/emergency-contacts/),
-  [DILG MIMAROPA](https://mimaropa.dilg.gov.ph/contact-us/field-office/),
+  [Philippine Red Cross](https://redcross.org.ph/contact-us/).
+- PDRRMO, Red Cross Marinduque Chapter, all six fire stations, and the disaster offices
+  of Buenavista, Gasan, Mogpog, Santa Cruz and Torrijos:
+  [provincial emergency directory](https://marinduque.gov.ph/emergency-contacts/) (no date).
+- Mobile numbers of the six police stations and the landline in Boac:
   [PNP directory, June 2026](https://pnp.gov.ph/wp-content/uploads/2026/07/PNP-TELEPHONE-DIRECTORY-As-of-JUNE-2026.pdf),
-  [BFP MIMAROPA](https://region4b.bfp.gov.ph/bfp-directory/bfp-mimaropa-directory/),
-  [Torrijos](https://hamossatorrijos.gov.ph/contact-us/) and
-  [MARELCO](https://marelco.org.ph/contact_us). A person should open them in a browser.
-- So these have no source yet: Red Cross Marinduque Chapter, MARELCO, all six fire
-  stations, and all six local response numbers.
+  printed page 74.
+- Municipal halls: [DILG MIMAROPA](https://mimaropa.dilg.gov.ph/contact-us/field-office/) (no date).
+- MARELCO: [contact page](https://marelco.org.ph/contact_us).
+- Ferry ports: [Starhorse route page](https://starhorse.com.ph/routes/lucena-to-balanacan).
+- Santa Cruz District Hospital and Torrijos Municipal Hospital: only directories that the
+  government does not run, [ClinicFinder PH](https://www.clinicfinderph.com/clinic/santa-cruz-sta-cruz-district-hospital)
+  and [MentalHealthPH](https://mentalhealthph.org/directory/listing/torrijos-municipal-hospital/).
 
-Conflicts for the owner to settle by calling. "Search" means the other number was only
-seen in search results of that page:
+Changed on 2027-01-02:
 
-- Santa Cruz MDRRMO: ours 0920-455-4034, also on
-  [Marinduque Guide](https://www.marinduqueguide.com/places/amara-sands) (opened). The
-  provincial directory lists 0949-996-7911 (search).
-- Torrijos MDRRMO: ours 0919-523-7119, as in the provincial directory (search). The town's
-  own site lists 0917-570-7825 and 0938-252-5227 (search); Marinduque Guide 0967-306-7372.
-- Torrijos fire: ours 0948-633-1549, as in the provincial directory (search). The town's
-  own site lists 0999-102-8059 and 0915-603-1549 (search).
-- Torrijos police: ours 0998-598-5805, also on the town's own site (search). The provincial
-  directory lists 0948-473-8803 (search).
-- Mogpog, Buenavista and Gasan MDRRMO: ours are as in the provincial directory (search).
-  Marinduque Guide lists 0917-164-3068, 0947-761-3187 and 0909-109-9922. It gives that
-  last number to the Coast Guard too, so be careful with this list.
-- Boac police landline: ours (042) 332-0166, as in the provincial directory (search).
-  Police Stations Philippines lists (042) 311-1547.
-- Boac fire: ours (042) 332-0255, as in the provincial directory (search). Marinduque News
-  lists 332-0160 (search).
-- Red Cross Marinduque Chapter: ours 0917-826-1395, as in the provincial directory
-  (search). Marinduque Guide lists 0947-164-8130, the same as its veterinary office.
+- Santa Cruz MDRRMO: 0920-455-4034 to 0949-996-7911 (province).
+- Boac police landline: (042) 332-0166 to (042) 311-1547 (PNP). The province still lists
+  the old one.
+
+Still to settle by calling:
+
+- Torrijos MDRRMO and fire: ours are as in the provincial directory. In search results,
+  the [town's own site](https://hamossatorrijos.gov.ph/contact-us/) lists 0917-570-7825
+  and 0938-252-5227 for MDRRMO, and 0999-102-8059 and 0915-603-1549 for fire. The page
+  asks visitors to prove that they are human, so a person must open it.
+- Torrijos police: ours is the PNP's. The province lists 0948-473-8803.
+- Mogpog, Buenavista and Gasan MDRRMO: [Marinduque Guide](https://www.marinduqueguide.com/places/amara-sands)
+  lists 0917-164-3068, 0947-761-3187 and 0909-109-9922. It also gives the last one to the
+  Coast Guard, so be careful with that list.
+- The province gives the police of Gasan and Mogpog the same landline. The PNP lists
+  (042) 332-0668 for Gasan and (042) 332-0168 for Mogpog.
 
 ## Sources of the service guides (checked 2027-01-02)
 

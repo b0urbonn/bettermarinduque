@@ -13,7 +13,7 @@ Everyone in Marinduque — keep this page handy before typhoon season and know y
 | National Emergency Hotline                   | 911           |
 | Philippine Red Cross                         | 143           |
 | Marinduque PDRRMO (Provincial Capitol, Boac) | 0968-226-5727 |
-| Santa Cruz MDRRMO                            | 0920-455-4034 |
+| Santa Cruz MDRRMO                            | 0949-996-7911 |
 
 | PNP municipal station | Mobile        |
 | --------------------- | ------------- |
